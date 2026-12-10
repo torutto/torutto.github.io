@@ -420,7 +420,7 @@ figcaption {
 .b3 { flex: 3; }
 .b5 { flex: 4; }
 .b10 { flex: 7; }
-/* 話すところ（A・話す）は止めるまで撮れるので、一番長い区画。数字は分:秒、「話す」は上に置く */
+/* 長回しは止めるまで撮れるので、一番長い区画。数字は分:秒、「長回し」は上に置く */
 .btalk { flex: 11; }
 .blocks .btalk {
   flex-direction: column;
