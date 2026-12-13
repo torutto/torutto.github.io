@@ -360,7 +360,6 @@ figcaption {
   position: relative;
   width: 100%;
   height: 100%;
-  overflow: hidden;
   border-radius: calc(var(--pw) * 0.135);
   background: var(--surface);
   isolation: isolate;
@@ -378,7 +377,8 @@ figcaption {
   background: #0b0b0c;
 }
 .phone.land .scr::after { top: 34.5%; left: 1.4%; width: 4.3%; height: 31%; }
-/* 中の絵は画面いっぱい。画面写真は上をそろえ、映像は切らずに収める（はみ出す所は黒） */
+/* 中の絵は画面いっぱい。画面写真は上をそろえ、映像は切らずに収める（はみ出す所は黒）。
+   映像の止まった絵も映像と同じ置き方にする（ずれると、再生中に映像の外の黒い所から止まった絵が見える） */
 .scr .media,
 .scr .slot {
   position: absolute;
@@ -386,7 +386,8 @@ figcaption {
   width: 100%;
   height: 100%;
   margin: 0;
-  border-radius: 0;
+  overflow: hidden;
+  border-radius: inherit;
   aspect-ratio: auto !important;
 }
 .scr .media { background: #0b0b0c; }
@@ -394,7 +395,7 @@ figcaption {
 .scr .media picture { display: block; height: 100%; }
 .scr .media img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
 .scr .media video,
-.scr .video-still img { width: 100%; height: 100%; object-fit: contain; }
+.scr .video-still img { width: 100%; height: 100%; object-fit: contain; object-position: center; }
 .scr .slot { border: 0; padding: 22% 9% 12%; gap: 4px; }
 .phone.land .scr .slot { padding: 7% 12%; }
 .scr .slot-tag { left: 11%; top: 6.5%; }
@@ -402,21 +403,27 @@ figcaption {
 .scr .slot-title { font-size: 0.75rem; line-height: 1.55; }
 .scr .slot-ask { font-size: 0.6875rem; line-height: 1.5; }
 .scr .slot-file { font-size: 0.625rem; }
-/* 映像の一時停止・音: 画面の右下に小さく重ねる */
+/* 映像の一時停止・音: 枠のすぐ下に右寄せで置く（画面の中に重ねると字幕を隠す）。
+   画面の外へ出すため .scr は切らず、中の絵（.media・.slot）が角を丸めて切る。
+   場面で枠を縮めても（--s）、ボタンは元の大きさのまま */
 .scr .video-controls {
   position: absolute;
   z-index: 4;
-  right: 6%;
-  bottom: 8%;
+  top: calc(100% + var(--pw) * 0.036 + 8px);
+  right: calc(var(--pw) * -0.036);
   display: flex;
   gap: 6px;
+  transform: scale(calc(1 / var(--s, 1)));
+  transform-origin: top right;
 }
+.dev:has(.video-controls) { margin-bottom: 52px; }
 .scr .video-toggle {
   min-height: 36px;
   padding: 6px 12px;
+  white-space: nowrap;
   border-radius: 999px;
-  background: rgba(250, 250, 252, 0.9);
-  color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
   font-size: 0.75rem;
 }
 
