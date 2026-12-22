@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TORUTTO+（トルットプラス）｜TORUTTO</title>
-<meta name="description" content="TORUTTO+は買い切りです。4Kでの書き出し、10分を超える書き出し、カスタムLUTの読み込み、テーマ「映画」「旅のしおり」が使えます。月額や年額の支払いはありません。">
+<meta name="description" content="TORUTTO+は買い切りです。4K書き出し、10分を超える書き出し、自分のLUTの読み込み、テーマ「映画」「旅のしおり」が使えます。月額や年額の支払いはありません。">
 <link rel="canonical" href="https://torutto.github.io/plus/">
 <meta name="color-scheme" content="light">
-<meta name="theme-color" content="#E8E8EA">
+<meta name="theme-color" content="#FBF8F4">
 <meta name="format-detection" content="telephone=no">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="TORUTTO（トルット）">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:title" content="TORUTTO+（トルットプラス）｜TORUTTO">
-<meta property="og:description" content="TORUTTO+は買い切りです。4Kでの書き出し、10分を超える書き出し、カスタムLUTの読み込み、テーマ「映画」「旅のしおり」が使えます。月額や年額の支払いはありません。">
+<meta property="og:description" content="TORUTTO+は買い切りです。4K書き出し、10分を超える書き出し、自分のLUTの読み込み、テーマ「映画」「旅のしおり」が使えます。月額や年額の支払いはありません。">
 <meta property="og:url" content="https://torutto.github.io/plus/">
 <meta property="og:image" content="https://torutto.github.io/og/plus.png">
 <meta property="og:image:width" content="1200">
@@ -24,15 +24,19 @@
 <link rel="icon" href="../favicon.svg?v=c53edf8c" type="image/svg+xml">
 <link rel="icon" href="../favicon-32.png?v=c53edf8c" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=c53edf8c">
-<link rel="preload" href="../fonts/MPLUSRounded1c-Regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../fonts/MPLUSRounded1c-Black.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=ea179dc8">
+<link rel="preload" href="../fonts/site-Medium.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/site-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/site-Black.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=832adbcb">
 </head>
 <body>
+<script>
+if(!window.TORUTTO_STILL&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window)document.documentElement.classList.add('anim');
+</script>
 <a class="skip-link" href="#main">本文へ移動</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="../"><img class="brand-wordmark" src="../assets/wordmark.svg?v=c53edf8c" width="1452" height="232" alt="TORUTTO"></a>
+    <a class="brand" href="../"><picture><source type="image/avif" srcset="../media/slot-top-icon-256.avif 256w" sizes="42px"><img class="media" src="../media/slot-top-icon-256.jpg" srcset="../media/slot-top-icon-256.jpg 256w" sizes="42px" width="256" height="256" alt="" fetchpriority="high" decoding="async"></picture><b>TORUTTO<small>トルット</small></b></a>
     <nav class="site-nav" aria-label="おもな案内">
       <ul>
         <li><a href="../plus/" aria-current="page">TORUTTO+</a></li>
@@ -42,90 +46,130 @@
   </div>
 </header>
 <main id="main">
-<section class="page-head" aria-labelledby="page-title">
-  <div class="wrap">
-    <p class="page-kana">トルットプラス</p>
-    <h1 id="page-title" class="wordmark-heading"><img src="../assets/wordmark-plus.svg?v=c53edf8c" width="1636" height="232" alt="TORUTTO+"></h1>
-    <p class="lead">一度の購入で使い続けられる、<wbr>買い切りです。<wbr>月額や年額の支払いはありません。</p>
+<section class="hero" aria-labelledby="page-title">
+  <picture><source type="image/avif" srcset="../media/slot-torun-sunset-480.avif 480w, ../media/slot-torun-sunset-960.avif 960w, ../media/slot-torun-sunset-1440.avif 1440w, ../media/slot-torun-sunset-1512.avif 1512w" sizes="(min-width: 900px) 62vw, 100vw"><img class="hero-pic" src="../media/slot-torun-sunset-960.jpg" srcset="../media/slot-torun-sunset-480.jpg 480w, ../media/slot-torun-sunset-960.jpg 960w, ../media/slot-torun-sunset-1440.jpg 1440w, ../media/slot-torun-sunset-1512.jpg 1512w" sizes="(min-width: 900px) 62vw, 100vw" width="1512" height="1780" alt="夕焼けの町を見下ろす丘で、iPhoneを構えるオレンジ色の粘土のトルン" fetchpriority="high" decoding="async"></picture>
+  <div class="hero-text">
+    <p class="kana">トルットプラス</p>
+    <h1 id="page-title" class="wordmark"><img src="../assets/wordmark-plus.svg?v=c53edf8c" width="1636" height="232" alt="TORUTTO+"></h1>
+    <p class="price"><b>980<small>円</small></b><span class="bold">買い切り<wbr>（一度の<wbr>支払い）</span></p>
+    
+    <p class="sub">一度の<wbr>購入で<wbr>ずっと<wbr>使える<wbr>買い切りです。<br>月額や年額の<wbr>支払いは<wbr>ありません。</p>
+    <span class="cta soon">もうすぐ公開</span>
+    <p class="meta">iOS 26以上のiPhone</p>
   </div>
 </section>
 
-<section class="section price" aria-labelledby="price-title">
+<section class="more" aria-labelledby="more-title">
   <div class="wrap">
-    <h2 id="price-title" class="visually-hidden">価格</h2>
-    <div class="price-block">
-      
-      <p class="price-value mincho">980<span class="price-unit">円</span></p>
-      <p class="price-kind">買い切り（一度の支払い）</p>
+    <h2 id="more-title" class="rv">増えること</h2>
+    <div class="themes rv">
+      <div class="themes-text">
+        <h3><span class="p">テーマ</span><span class="p">「映画」</span><span class="p">「旅のしおり」</span></h3>
+        <p>横長の<wbr>画面で<wbr>始まり、<wbr>クレジットと<wbr>「終」で<wbr>終わる<wbr>「映画」と、<wbr>点線の<wbr>道をたどる<wbr>演出の<wbr>「旅のしおり」が<wbr>使えます。<wbr>購入前でも<wbr>見本を<wbr>見られます。</p>
+      </div>
+      <div class="pair" data-videos>
+        <figure><div class="phone"><picture><source type="image/avif" srcset="../media/slot-theme-eiga-480.avif 480w, ../media/slot-theme-eiga-600.avif 600w" sizes="(min-width: 900px) 336px, 56vw"><img class="media" src="../media/slot-theme-eiga-600.jpg" srcset="../media/slot-theme-eiga-480.jpg 480w, ../media/slot-theme-eiga-600.jpg 600w" sizes="(min-width: 900px) 336px, 56vw" width="600" height="1067" alt="" loading="lazy" decoding="async"></picture><video muted loop playsinline preload="none" src="../slots/theme-eiga.mp4" aria-label="映画のテーマ。真ん中に明朝の文字、黒い画面に日付"></video></div><figcaption class="bold">映画</figcaption></figure>
+        <figure><div class="phone"><picture><source type="image/avif" srcset="../media/slot-theme-tabi-route-480.avif 480w, ../media/slot-theme-tabi-route-540.avif 540w" sizes="(min-width: 900px) 336px, 56vw"><img class="media" src="../media/slot-theme-tabi-route-540.jpg" srcset="../media/slot-theme-tabi-route-480.jpg 480w, ../media/slot-theme-tabi-route-540.jpg 540w" sizes="(min-width: 900px) 336px, 56vw" width="540" height="960" alt="" loading="lazy" decoding="async"></picture><video muted loop playsinline preload="none" src="../slots/theme-tabi.mp4" aria-label="旅のしおりのテーマ。点線の道に行き先が並び、場所の名前と時刻が出る"></video></div><figcaption class="bold">旅のしおり</figcaption></figure>
+        <button type="button" class="hush" hidden aria-label="動画を再生"><svg viewBox="0 0 24 24" data-pause hidden><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg><svg viewBox="0 0 24 24" data-play><path d="M8 5v14l11-7z"/></svg></button>
+      </div>
     </div>
-    <p class="fine">購入するときにAppleの確認画面に表示される金額が、実際の金額です。</p>
+    <ul class="cards">
+      <li class="rv"><p class="big bold" aria-hidden="true">4K</p><h3>4Kでの<wbr>書き出し</h3><p>完成した<wbr>Vlogを<wbr>4K画質で<wbr>書き出せます。</p></li>
+      <li class="rv" style="--d:.1s"><p class="big bold" aria-hidden="true"><svg viewBox="0 0 120 60"><path d="M60 30C48 12 38 6 28 6a24 24 0 0 0 0 48c10 0 20-6 32-24S82 6 92 6a24 24 0 0 1 0 48C82 54 72 48 60 30z"/></svg></p><h3>長さの<wbr>上限なし</h3><p>10分を<wbr>超える<wbr>Vlogも<wbr>書き出せます。<wbr>何日も<wbr>撮った<wbr>旅行や、<wbr>日を<wbr>空けて<wbr>撮りためた<wbr>Vlogなど、<wbr>長い動画にも<wbr>使えます。</p></li>
+      <li class="rv" style="--d:.2s"><p class="big dots" aria-hidden="true"><i></i><i></i><i></i></p><h3>自分の<wbr>LUTの<wbr>読み込み</h3><p>動画の<wbr>色味を<wbr>変える<wbr>LUTファイル<wbr>（.cube）<wbr>を<wbr>すでに<wbr>お持ちなら、<wbr>読み込んで<wbr>アプリの<wbr>色設定として<wbr>使えます。<wbr>「色だけ」と<wbr>「<span class="nowrap">Apple Log</span>変換込み」から<wbr>選べます。</p></li>
+    </ul>
   </div>
 </section>
 
-<section class="section" aria-labelledby="more-title">
+<section class="free" aria-labelledby="free-title">
+  <div class="wrap duo">
+    <div class="duo-pic rv"><picture><source type="image/avif" srcset="../media/slot-torun-cafe-480.avif 480w, ../media/slot-torun-cafe-960.avif 960w, ../media/slot-torun-cafe-1440.avif 1440w, ../media/slot-torun-cafe-1512.avif 1512w" sizes="(min-width: 900px) 520px, 100vw"><img class="media" src="../media/slot-torun-cafe-960.jpg" srcset="../media/slot-torun-cafe-480.jpg 480w, ../media/slot-torun-cafe-960.jpg 960w, ../media/slot-torun-cafe-1440.jpg 1440w, ../media/slot-torun-cafe-1512.jpg 1512w" sizes="(min-width: 900px) 520px, 100vw" width="1512" height="1800" alt="カフェの席で、カフェラテとクロワッサンをiPhoneで撮るトルン" loading="lazy" decoding="async"></picture></div>
+    <div class="duo-text rv">
+      <h2 id="free-title"><span class="p">無料でも、</span><span class="p">ロゴなしで</span><span class="p">何本でも<wbr>作れる。</span></h2>
+      <p>TORUTTO+を<wbr>買わなくても、<wbr>撮影から<wbr>書き出しまで<wbr>無料で<wbr>使えます。<wbr>1080p・<wbr>10分まで<wbr>書き出せて、<wbr>完成した<wbr>動画に<wbr>ロゴ<wbr>（透かし）<wbr>は<wbr>入りません。</p>
+      <p>内蔵BGM 12曲、<wbr>自分の<wbr>曲、<wbr>標準と<wbr>7つの<wbr>色、<wbr>フィルム表現、<wbr>3つの<wbr>テーマ<wbr>（スタンダード・<wbr>記録・<wbr>フィルム）、<wbr>字幕も<wbr>無料です。</p>
+    </div>
+  </div>
+</section>
+
+<section class="restore" aria-labelledby="restore-title">
   <div class="wrap">
-    <h2 id="more-title">増えること</h2>
-    <dl class="term-rows">
-      <div><dt>4Kでの書き出し</dt><dd>仕上げた一本のVlogを、4K解像度で書き出せます。</dd></div>
-      <div><dt>長さの上限なし</dt><dd>10分を超える一本のVlogも書き出せます。旅行や、撮影日が飛んだ期間のまとめVlogにも。</dd></div>
-      <div><dt>カスタムLUT</dt><dd>お持ちのLUT（.cube）を「色だけ」または「Apple Log変換込み」として読み込み、カラープリセットとして使えます。</dd></div>
-      <div><dt>テーマ「映画」「旅のしおり」</dt><dd>横長の画面が開いて始まり、クレジットと「終」で閉じる「映画」と、紙に描いた点線の道をたどるように仕上げる「旅のしおり」を使えます。購入前でも、見本を確認できます。</dd></div>
-    </dl>
+    <h2 id="restore-title">購入の<wbr>復元</h2>
+    <div>
+      <p>iPhoneを<wbr>買い替えたときや<wbr>アプリを<wbr>入れ直したときは、<wbr>購入を<wbr>復元すれば<wbr>もう一度<wbr>支払わずに<wbr>使えます。</p>
+      <ol class="nums">
+        <li>トルットの<wbr>「設定」を<wbr>開きます。</li>
+        <li>「TORUTTO+」の<wbr>「購入・<wbr>復元」を<wbr>選びます。</li>
+        <li>「復元」を<wbr>選びます。</li>
+      </ol>
+      <p class="fine">購入したときと<wbr>同じ<wbr>Apple Accountで、<wbr>App Storeに<wbr>サインインしている<wbr>必要が<wbr>あります。<wbr>復元できない<wbr>ときは、<wbr><a href="../support/#contact">サポート</a>へ<wbr>お知らせください。</p>
+      <p class="fine">購入するときに<wbr>Appleの<wbr>確認画面に<wbr>表示される<wbr>金額が、<wbr>実際の<wbr>金額です。</p>
+    </div>
   </div>
 </section>
 
-<section class="section" aria-labelledby="free-title">
-  <div class="wrap narrow">
-    <h2 id="free-title">無料でも、<wbr>ロゴなしで一本完成。</h2>
-    <p>TORUTTO+を購入しなくても、撮影から書き出し・完成まで、すべての流れを使えます。1080p・10分までの一本を書き出せて、完成した動画にロゴ（透かし）は入りません。</p>
-    <p>内蔵のBGM 12曲、自分の曲、標準と7つの色（カラープリセット）、フィルム表現、テーマ3つ（スタンダード・記録・フィルム）、字幕も、無料で使えます。</p>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="restore-title">
-  <div class="wrap narrow">
-    <h2 id="restore-title">購入の復元</h2>
-    <p>iPhoneを買い替えたときや、アプリを入れ直したときは、購入を復元すると、もう一度支払わずにTORUTTO+を使えます。</p>
-    <ol class="steps">
-      <li>トルットの「設定」を開きます。</li>
-      <li>「TORUTTO+」の「購入・復元」を選びます。</li>
-      <li>「購入を復元する」を選びます。</li>
-    </ol>
-    <p>購入したときと同じApple Accountで、App Storeにサインインしている必要があります。復元できないときは、<a href="../support/#contact">サポート</a>へお知らせください。</p>
-  </div>
-</section>
-
-<section class="section closing" aria-labelledby="closing-title">
-  <div class="wrap">
-    <div class="store-cta"><p class="store-soon">App Storeで近日公開</p><p class="availability"><span>iPhone（iOS 26以上）</span><span>本体無料</span></p></div>
-    <p id="closing-title" class="closing-line mincho">撮ると、一本になる。</p>
-  </div>
+<section class="last" aria-labelledby="closing-title">
+  <div class="wrap"><div class="last-in">
+    <div class="rest-pic"><picture><source type="image/avif" srcset="../media/slot-top-hero-480.avif 480w, ../media/slot-top-hero-960.avif 960w, ../media/slot-top-hero-1440.avif 1440w, ../media/slot-top-hero-1920.avif 1920w" sizes="(min-width: 900px) 1040px, 178vw"><img class="media" src="../media/slot-top-hero-960.jpg" srcset="../media/slot-top-hero-480.jpg 480w, ../media/slot-top-hero-960.jpg 960w, ../media/slot-top-hero-1440.jpg 1440w, ../media/slot-top-hero-1920.jpg 1920w" sizes="(min-width: 900px) 1040px, 178vw" width="1920" height="1080" alt="海辺で貝がらを撮るトルンと、その横で眠るねこのトルン" loading="lazy" decoding="async"></picture></div>
+    <div class="last-text">
+      <h2 id="closing-title"><span class="p">撮ると、</span><span class="p">一本になる。</span></h2>
+      <span class="cta soon">もうすぐ公開</span>
+    <p class="meta">iOS 26以上のiPhone</p>
+    </div>
+  </div></div>
 </section>
 </main>
-<footer class="site-footer">
-  <div class="wrap">
-    <nav aria-label="TORUTTOの公式アカウント">
-      <ul>
-        <li><a href="https://www.youtube.com/@torutto_app">YouTube</a></li>
-        <li><a href="https://x.com/torutto_app">X</a></li>
-        <li><a href="https://note.com/torutto">note</a></li>
-      </ul>
-    </nav>
-    <nav aria-label="サイトの案内">
-      <ul>
-        <li><a href="../">トップ</a></li>
-        <li><a href="../plus/" aria-current="page">TORUTTO+</a></li>
-        <li><a href="../support/">サポート</a></li>
-        <li><a href="../privacy/">プライバシーポリシー</a></li>
-        <li><a href="../terms/">利用規約</a></li>
-        <li><a href="../tokushoho/">特定商取引法に基づく表記</a></li>
-        <li><a href="../press/">プレスキット</a></li>
-      </ul>
-    </nav>
-    <p>Apple、iPhone、iPadは、米国および他の国々で登録されたApple Inc.の商標です。App StoreはApple Inc.のサービスマークです。</p>
-    <p>© 2026 TORUTTO</p>
-  </div>
-</footer>
+<footer><div class="wrap">
+  <nav aria-label="サイトの案内">
+    <a href="../support/">よくある質問</a>
+    <a href="../plus/" aria-current="page">TORUTTO+</a>
+    <a href="../privacy/">プライバシーポリシー</a>
+    <a href="../terms/">利用規約</a>
+    <a href="../tokushoho/">特定商取引法に基づく表記</a>
+    <a href="../press/">プレスキット</a>
+    <a href="https://x.com/torutto_app">X</a>
+    <a href="https://www.youtube.com/@torutto_app">YouTube</a>
+    <a href="https://note.com/torutto">note</a>
+  </nav>
+  <p>© Junpei Hamada</p>
+  <p class="tm">Apple、iPhone、iPadは、米国および他の国々で登録されたApple Inc.の商標です。App StoreはApple Inc.のサービスマークです。</p>
+</div></footer>
+<script>
+// トップ以外のページの動き。ビルドがページの最後に埋め込む
+(()=>{
+  const anim=document.documentElement.classList.contains('anim');
+  // よくある質問: 行き先（#q-3 など）の答えを開いてから、そこへ動かす
+  const faq=[...document.querySelectorAll('.faq details')],all=document.querySelector('.open-all button');
+  if(faq.length){
+    const show=()=>{const el=location.hash.length>1&&document.getElementById(decodeURIComponent(location.hash.slice(1))),d=el&&el.closest('details');if(d){d.open=true;d.scrollIntoView()}};
+    addEventListener('hashchange',show);show();
+    // 「すべて開く」。閉じた答えをページ内検索で見つけられないブラウザでも、開けば探せる
+    const label=()=>{all.textContent=faq.every(d=>d.open)?'質問をすべて閉じる':'質問をすべて開く'};
+    all.parentNode.hidden=false;label();
+    all.onclick=()=>{const open=!faq.every(d=>d.open);faq.forEach(d=>{d.open=open})};
+    faq.forEach(d=>d.addEventListener('toggle',label));
+    if(!('onbeforematch' in document.body))addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='f')faq.forEach(d=>{d.open=true})});
+  }
+  // 左の行き先（広い画面）: いま読んでいる分類に印を付ける
+  const links=[...document.querySelectorAll('.faq-page .toc a')].map(a=>[a,document.getElementById(a.hash.slice(1))]).filter(x=>x[1]);
+  if(links.length){let q=0;const mark=()=>{q=0;let now=links[0];for(const x of links)if(x[1].getBoundingClientRect().top<innerHeight*.35)now=x;links.forEach(x=>x===now?x[0].setAttribute('aria-current','true'):x[0].removeAttribute('aria-current'))};addEventListener('scroll',()=>{q||(q=requestAnimationFrame(mark))},{passive:true});mark()}
+  // 紹介文のコピー（プレスキット）
+  document.querySelectorAll('.blurb').forEach(box=>{
+    if(!navigator.clipboard)return;const b=document.createElement('button'),name=box.querySelector('h3').textContent;b.type='button';b.className='copy';b.textContent='コピー';b.setAttribute('aria-label',name+'をコピー');
+    b.onclick=()=>navigator.clipboard.writeText(box.querySelector('p').textContent).then(()=>{b.textContent='コピーしました';setTimeout(()=>{b.textContent='コピー'},2000)}).catch(()=>{});box.append(b);
+  });
+  // 動画: 見えている間だけ流す。動きを減らす設定では止まった絵のまま、ボタンを押したときだけ流す
+  document.querySelectorAll('[data-videos]').forEach(box=>{
+    const vs=[...box.querySelectorAll('video')],b=box.querySelector('button');let on=anim,near=!('IntersectionObserver' in window);
+    const go=()=>{vs.forEach(v=>{on&&near?v.play().catch(e=>{if(on&&e.name==='NotAllowedError'){on=false;go()}}):v.pause()});b.querySelector('[data-pause]').toggleAttribute('hidden',!on);b.querySelector('[data-play]').toggleAttribute('hidden',on);b.setAttribute('aria-label',on?'動画を止める':'動画を再生')};
+    vs.forEach(v=>v.addEventListener('playing',()=>v.classList.add('on')));
+    b.hidden=false;b.onclick=()=>{on=!on;go()};
+    if(!near)new IntersectionObserver(e=>{near=e[0].isIntersecting;go()},{threshold:.25}).observe(box);
+    go();
+  });
+  if(anim){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.1});document.querySelectorAll('.rv').forEach(el=>io.observe(el))}
+})();
+</script>
 
 </body>
 </html>

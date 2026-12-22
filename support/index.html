@@ -7,7 +7,7 @@
 <meta name="description" content="トルットのよくある質問と、お問い合わせの方法です。">
 <link rel="canonical" href="https://torutto.github.io/support/">
 <meta name="color-scheme" content="light">
-<meta name="theme-color" content="#E8E8EA">
+<meta name="theme-color" content="#FBF8F4">
 <meta name="format-detection" content="telephone=no">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta property="og:type" content="website">
@@ -24,15 +24,19 @@
 <link rel="icon" href="../favicon.svg?v=c53edf8c" type="image/svg+xml">
 <link rel="icon" href="../favicon-32.png?v=c53edf8c" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=c53edf8c">
-<link rel="preload" href="../fonts/MPLUSRounded1c-Regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../fonts/MPLUSRounded1c-Black.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=ea179dc8">
+<link rel="preload" href="../fonts/site-Medium.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/site-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/site-Black.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=832adbcb">
 </head>
 <body>
+<script>
+if(!window.TORUTTO_STILL&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window)document.documentElement.classList.add('anim');
+</script>
 <a class="skip-link" href="#main">本文へ移動</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="../"><img class="brand-wordmark" src="../assets/wordmark.svg?v=c53edf8c" width="1452" height="232" alt="TORUTTO"></a>
+    <a class="brand" href="../"><picture><source type="image/avif" srcset="../media/slot-top-icon-256.avif 256w" sizes="42px"><img class="media" src="../media/slot-top-icon-256.jpg" srcset="../media/slot-top-icon-256.jpg 256w" sizes="42px" width="256" height="256" alt="" fetchpriority="high" decoding="async"></picture><b>TORUTTO<small>トルット</small></b></a>
     <nav class="site-nav" aria-label="おもな案内">
       <ul>
         <li><a href="../plus/">TORUTTO+</a></li>
@@ -42,480 +46,186 @@
   </div>
 </header>
 <main id="main">
-<section class="page-head" aria-labelledby="page-title">
-  <div class="wrap narrow">
-    <div class="page-head-row">
+<section class="head" aria-labelledby="page-title">
+  <div class="wrap"><div class="head-in">
+    <div class="head-pic"><picture><source type="image/avif" srcset="../media/slot-torun-living-480.avif 480w, ../media/slot-torun-living-960.avif 960w, ../media/slot-torun-living-1440.avif 1440w, ../media/slot-torun-living-1512.avif 1512w" sizes="(min-width: 900px) 520px, 100vw"><img class="media" src="../media/slot-torun-living-960.jpg" srcset="../media/slot-torun-living-480.jpg 480w, ../media/slot-torun-living-960.jpg 960w, ../media/slot-torun-living-1440.jpg 1440w, ../media/slot-torun-living-1512.jpg 1512w" sizes="(min-width: 900px) 520px, 100vw" width="1512" height="1660" alt="ソファに座って、iPhoneを見るトルン" fetchpriority="high" decoding="async"></picture></div>
+    <div class="head-text">
       <h1 id="page-title">サポート</h1>
-      <span class="torun-spot" style="--torun:72px" aria-hidden="true"><canvas class="torun" width="144" height="144"></canvas></span>
+      <p class="sub">困ったときは、<wbr>まずよくある質問を<wbr>ご覧ください。<wbr>解決しないときは、<a href="#contact">メールで<wbr>お問い合わせ</a>ください。</p>
     </div>
-    <p class="lead">困ったときは、まずよくある質問をご覧ください。<wbr>解決しないときは、メールでお問い合わせください。</p>
-    <nav class="toc" aria-label="このページの中身">
-      <ul><li><a href="#faq-1">はじめに</a></li><li><a href="#faq-2">撮る</a></li><li><a href="#faq-3">調整・編集</a></li><li><a href="#faq-4">書き出しと保存</a></li><li><a href="#faq-5">TORUTTO+</a></li><li><a href="#faq-6">データとプライバシー</a></li><li><a href="#faq-7">困ったとき</a></li><li><a href="#contact">お問い合わせ</a></li><li><a href="#operator">運営者情報</a></li></ul>
-    </nav>
-  </div>
+  </div></div>
 </section>
 
-<div class="wrap narrow prose faq">
-  <section aria-labelledby="faq-1"><h2 id="faq-1">はじめに</h2><h3 id="q-1">トルットはどんなアプリですか？</h3><p>長回しもショートも撮った順のまま、オープニングからエンディングまで入った一本のVlogに仕上げるiPhoneのカメラアプリです。話す場面や短い景色を撮りためると、アプリが撮った順に並べ、選んだテーマの見た目で一本に整えます。BGMや字幕も重ねられます。並べ替えや細かな編集をしなくても、見返したくなる一本のVlogが完成します。</p>
-<h3 id="q-2">無料でどこまでできますか？</h3><p>撮影から書き出し・完成まで、すべての流れを無料で使えます。書き出せる動画は1080p、10分までで、<strong>透かし（ロゴ）は入りません</strong>。画面比率は横16:9・横4:3・縦9:16から選べます。内蔵のBGM 12曲、自分の曲、7つの色（青磁・常磐・若葉・黄昏・浅葱・翡翠・平成）と標準、フィルム表現、テーマ「スタンダード」「記録」「フィルム」、字幕、顔を隠す機能、あとから声を足す機能、まとめVlogも無料です。</p>
-<p>TORUTTO+を購入すると、4Kでの書き出し、10分を超える書き出し（長さの上限なし）、カスタムLUT（.cube）の読み込み、テーマ「映画」「旅のしおり」が使えるようになります。</p>
-<h3 id="q-3">どのiPhoneで使えますか？</h3><p>iOS 26以上が動くiPhoneで使えます。</p>
-<h3 id="q-4">アカウントの登録は必要ですか？</h3><p>不要です。アプリを入れたら、すぐに撮り始められます。</p></section>
-<section aria-labelledby="faq-2"><h2 id="faq-2">撮る</h2><h3 id="q-5">どのくらいの長さで撮れますか？</h3><p>撮影モードは2種類です。話す場面やじっくり残したいときは「長回し」で、止めるまで録画を続けられます。話しているあいだはBGMが自動で小さくなります。書き出せる動画の長さは、無料では10分までです。景色や手元を軽快に残したいときは「ショート（3〜15秒）」で、選んだ長さ（3秒・5秒・10秒・15秒）に達すると自動で止まります。どちらのモードでもタイマー撮影が使えます。</p>
-<h3 id="q-6">縦に持って撮ってもいいですか？</h3><p>大丈夫です。縦に持つと縦9:16、横に持つと横16:9で撮れます。書き出すVlogの画面比率は、撮った向きとは別に、横16:9・横4:3・縦9:16から選べます。縦で撮ったクリップだけのVlogは、はじめから縦9:16になります。</p>
-<h3 id="q-7">写真アプリにある動画も使えますか？</h3><p>使えます。写真アプリの動画をクリップとして取り込めます。設定で、写真アプリに新しい動画が増えたときに、Vlogタブで知らせることもできます。取り込むのは知らせを見て「取り込む」を押したときだけです。この知らせを使うには、iPhoneの設定で「写真」へのアクセスを「フルアクセス」にする必要があります。取り込んだ動画も、撮影した日時の順に並びます。縦向きの動画は、横のVlogでは映像全体を切らずに中央に置き、左右の余白は同じ映像のぼかしで埋めます（黒い帯にはなりません）。縦9:16のVlogでは画面いっぱいに表示します。</p>
-<h3 id="q-8">Apple Logが選べません</h3><p>Apple Logで撮れるのは、Apple Logに対応したiPhone（Proモデル）だけです。対応していないiPhoneでは、通常の色で撮影します。通常の色で撮った動画でも、7つの色（カラープリセット）で同じように仕上げられます。</p>
-<h3 id="q-9">AirPodsやイヤホンのマイクで録れますか？</h3><p>有線のマイクと、高音質の録音に対応したAirPodsなら、そのマイクで録音します（撮影画面の上にマイクの名前が表示されます）。AirPodsのマイクで録った音はモノラルです。ほかのBluetoothイヤホンでは、音はイヤホンから聞こえ、声はiPhoneのマイクで録音します。マイクの名前をタップすると「iPhoneのマイクに切り替える」を選べ、そのマイクでは次からもiPhoneのマイクで録音します。</p></section>
-<section aria-labelledby="faq-3"><h2 id="faq-3">調整・編集</h2><h3 id="q-10">撮った順番を並べ替えられますか？</h3><p>並べ替えはできません。トルットは「撮った順のまま一本のVlogにする」ことで、編集の手間をなくすアプリです。使いたくないクリップは「使わない」で外せます。外したクリップも削除されずに残るので、あとから戻せます。</p>
-<p>細かく並べ替えたり作り込んだりしたいときは、完成した動画を写真アプリへ保存して、お使いの編集アプリで続けてください。</p>
-<h3 id="q-11">縦のVlog（ショート動画）は作れますか？</h3><p>作れます。Vlogを開いた「基本」画面の「画面比率」で「縦 9:16」を選んでください。縦で撮ったクリップだけのVlogは、はじめから縦9:16です。横で撮った映像は縦の画面の幅いっぱいに置き、上下を同じ映像のぼかしで埋めます。縦向きで取り込んだ動画は画面いっぱいになります。サムネイルは横16:9のままです。</p>
-<h3 id="q-12">字幕はどうやって付けますか？</h3><p>Vlogを開いた「基本」画面の「字幕」でオンにします。初期状態ではオフです。オンにすると、話している声とナレーションをiPhoneの中で文字に起こし、完成した動画に字幕として入れます。音声も文字もiPhoneの外へは送りません。誤変換は編集でき、1枚ずつ削除することもできます。字幕にできるのは、アプリの表示が日本語なら日本語、それ以外なら英語の音声です。</p>
-<p>「ショート」で撮ったクリップには、まわりの人の声が字幕にならないよう、初期状態では字幕を出しません。出したいクリップはそのクリップの「声からの字幕」をオンにしてください。すべてのVlogに字幕を付けたいときは、アプリの「設定」＞「字幕」で「声からの字幕を付ける」をオンにします。</p>
-<p>より正確に文字にしたいときは、「設定」＞「高精度の字幕」で、文字起こしのモデル（約2.1GB）を入れられます（メモリ8GB以上のiPhoneのみ）。モデルはHugging Faceから受け取り、文字起こしはiPhoneの中で行います。音声や字幕は外へ送りません。</p>
-<p>書き出しを始めるときに文字起こしがまだ終わっていなければ、「字幕を準備しています」と表示して待ち、終わりしだい書き出しを始めます。</p>
-<h3 id="q-13">映っている人の顔を隠せますか？</h3><p>隠せます。iPhoneの中で顔の位置を見つけてぼかします。見つけられなかった顔は、手で範囲を追加して隠せます。ただ、すべての顔を確実に見つけられるとは限りません。人に見せる前に、完成した動画を必ず自分の目で確かめてください。</p>
-<h3 id="q-14">内蔵のBGMを使った動画をYouTubeに投稿してもいいですか？</h3><p>大丈夫です。内蔵のBGMは、完成した動画での利用（YouTubeなどへの投稿や収益化を含む）が認められている曲だけを入れています。ただ、動画サイトの自動判定で、誤って著作権の申し立てが起きることが絶対にないとは言い切れません。もし起きたら、どの曲だったかを添えてサポートへご連絡ください。</p>
-<h3 id="q-15">BGMを増やせますか？</h3><p>増やせます。BGMを選ぶ画面の「フリーBGMのサイト」から、騒音のない世界とOpenTracksをSafariで開けます。保存した曲は「自分の音楽」で読み込めます。自分の曲は無料版でも使えます。使える範囲は、それぞれのサイトの規約で確かめてください。</p></section>
-<section aria-labelledby="faq-4"><h2 id="faq-4">書き出しと保存</h2><h3 id="q-16">完成した動画はどこに保存されますか？</h3><p>完成した動画は、アプリの中に保存されます。写真アプリへの保存や、ほかのアプリへの共有もできます。人に渡したり、ほかのアプリで続けたりするときは、写真アプリへ保存してください。</p>
-<h3 id="q-17">書き出しの途中で止まってしまいました</h3><p>書き出しの途中でアプリを閉じたり、iPhoneが止まったりしても、元のクリップと設定は残っています。「同じ内容でもう一度書き出す」を押すと、やり直せます。何度も止まるときは、iPhoneの空き容量を確かめてください（下の「空き容量が足りないと出ます」）。</p>
-<h3 id="q-18">10分を超えると、無料では書き出せませんか？</h3><p>無料で書き出せるのは、オープニングとエンディングを含めて10分までの一本です。超えるときは、書き出しの直前に「あと◯分◯秒外すと、無料で書き出せます」と、外す長さをお知らせします。使わないクリップを外せば、そのまま無料で書き出せます。TORUTTO+（買い切り）なら、長さの上限なく一本に書き出せます。勝手に短くカットされることはありません。</p>
-<h3 id="q-19">書き出し中はアプリを開いたままにする必要がありますか？</h3><p>はい。現在は、書き出しが終わるまでトルットを開いたままにしてください。ほかのアプリへ移ったり、画面を消したりすると、書き出しが途中で止まることがあります。止まったときは、もう一度書き出しを始めるとやり直せます。書き出しを中止したいときは、画面の「書き出しを中止」から止められます。</p></section>
-<section aria-labelledby="faq-5"><h2 id="faq-5">TORUTTO+</h2><h3 id="q-20">TORUTTO+は買い切りですか？</h3><p>はい、買い切りです。一度購入すれば、月ごと・年ごとの支払いはありません。価格はApp Storeの購入画面に表示される金額です。TORUTTO+で増えるのは、4Kでの書き出し、10分を超える書き出し（長さの上限なし）、カスタムLUT（.cube）の読み込み、テーマ「映画」「旅のしおり」の4つです。内蔵の色・フィルム表現・字幕・自分の曲は無料版でも使えます。</p>
-<p>「映画」と「旅のしおり」は、購入前でもVlog画面の「テーマ」で見本を確認できます。</p>
-<h3 id="q-21">新しいiPhoneに変えたら、TORUTTO+はどうなりますか？</h3><p>同じApple Accountでサインインしていれば、もう一度購入する必要はありません。アプリの「設定」＞「購入・復元」の右上にある「復元」を押してください。</p>
-<h3 id="q-22">「復元」を押しても戻りません</h3><p>次のことを確かめてください。</p>
+<div class="wrap faq-page">
+  <nav class="toc" aria-label="このページの中身">
+    <ul><li><a href="#faq-1">はじめに</a></li><li><a href="#faq-2">撮る</a></li><li><a href="#faq-3">調整・編集</a></li><li><a href="#faq-4">書き出しと保存</a></li><li><a href="#faq-5">TORUTTO+</a></li><li><a href="#faq-6">データとプライバシー</a></li><li><a href="#faq-7">困ったとき</a></li><li><a href="#contact">お問い合わせ</a></li><li><a href="#operator">運営者情報</a></li></ul>
+  </nav>
+  <div class="faq">
+    <p class="open-all" hidden><button type="button"></button></p>
+    <section aria-labelledby="faq-1"><h2 id="faq-1">はじめに</h2><details id="q-1"><summary><h3>トルットは<wbr>どんな<wbr>アプリですか？</h3></summary><div class="answer"><p>撮るだけでVlogになるiPhoneのカメラアプリです。話す場面や短い景色を撮りためると、長回しもショートも撮った順のまま並び、選んだテーマでオープニングからエンディングまで入った1本のVlogに整います。</p>
+<p>BGMや字幕も重ねられます。並べ替えや細かな編集をしなくても、1本のVlogが完成します。</p></div></details>
+<details id="q-2"><summary><h3>無料でどこまでできますか？</h3></summary><div class="answer"><p>撮影から書き出し・完成まで、すべての流れを無料で使えます。書き出せる動画は1080p・10分までで、<strong>透かし（ロゴ）は入りません</strong>。</p>
+<p>無料で使える機能は次のとおりです。</p>
+<ul><li>画面比率：横16:9・横4:3・縦9:16</li><li>音楽：内蔵のBGM 12曲、自分の曲</li><li>色と見た目：7つの色（青磁・常磐・若葉・黄昏・浅葱・翡翠・平成）と標準、フィルム表現</li><li>テーマ：「スタンダード」「記録」「フィルム」</li><li>そのほか：字幕、顔を隠す機能、あとから声を足す機能、まとめVlog</li></ul>
+<p>TORUTTO+を購入すると、次の機能が使えるようになります。</p>
+<ul><li>4Kでの書き出し</li><li>10分を超える書き出し（長さの上限なし）</li><li>自分のLUT（色を変える.cubeファイル）の読み込み</li><li>テーマ「映画」「旅のしおり」</li></ul></div></details>
+<details id="q-3"><summary><h3>どの<wbr>iPhoneで<wbr>使えますか？</h3></summary><div class="answer"><p>iOS 26以上が動くiPhoneで使えます。</p></div></details>
+<details id="q-4"><summary><h3>アカウントの<wbr>登録は<wbr>必要ですか？</h3></summary><div class="answer"><p>不要です。アプリを入れたら、すぐに撮り始められます。</p></div></details></section>
+<section aria-labelledby="faq-2"><h2 id="faq-2">撮る</h2><details id="q-5"><summary><h3>どのくらいの<wbr>長さで<wbr>撮れますか？</h3></summary><div class="answer"><p>「長回し」なら止めるまで録画でき、「ショート（3〜15秒）」なら選んだ長さで自動で止まります。</p>
+<ul><li><strong>「長回し」</strong>：話す場面やじっくり残したいときに使います。話しているあいだはBGMが自動で小さくなります。</li><li><strong>「ショート（3〜15秒）」</strong>：景色や手元を手早く残したいときに使います。3秒・5秒・10秒・15秒から選べます。</li></ul>
+<p>どちらのモードでもタイマー撮影が使えます。書き出せる動画の長さは、無料では10分までです。</p></div></details>
+<details id="q-6"><summary><h3>縦に<wbr>持って<wbr>撮ってもいいですか？</h3></summary><div class="answer"><p>はい、大丈夫です。縦に持つと縦9:16、横に持つと横16:9で撮れます。</p>
+<p>書き出すVlogの画面比率は、撮った向きとは別に、横16:9・横4:3・縦9:16から選べます。縦で撮ったクリップ（1本ずつの動画）だけのVlogは、はじめから縦9:16になります。</p></div></details>
+<details id="q-7"><summary><h3>写真アプリにある動画も<wbr>使えますか？</h3></summary><div class="answer"><p>はい、使えます。写真アプリの動画をクリップとして取り込め、ほかの動画と同じように撮影した日時の順に並びます。</p>
+<p>設定で、写真アプリに新しい動画が増えたときにVlogタブで知らせることもできます。</p>
+<ul><li>取り込むのは、知らせを見て「取り込む」を押したときだけです。</li><li>この知らせを使うには、iPhoneの設定で「写真」へのアクセスを「フルアクセス」にする必要があります。</li></ul>
+<p>縦向きの動画を取り込んだときの表示は次のとおりです。</p>
+<ul><li>横のVlog：映像全体を切らずに中央に置き、左右の余白を同じ映像のぼかしで埋めます（黒い帯にはなりません）。</li><li>縦9:16のVlog：画面いっぱいに表示します。</li></ul></div></details>
+<details id="q-8"><summary><h3>Apple Logが<wbr>選べません</h3></summary><div class="answer"><p>Apple Logで撮れるのは、Apple Logに対応したiPhone（Proモデル）だけです。</p>
+<p>対応していないiPhoneでは通常の色で撮影しますが、その動画にも7つの色（カラープリセット）を使えます。</p></div></details>
+<details id="q-9"><summary><h3>AirPodsやイヤホンの<wbr>マイクで<wbr>録れますか？</h3></summary><div class="answer"><p>有線のマイクと、高音質の録音に対応したAirPodsなら、そのマイクで録音します。</p>
+<ul><li>対応するマイクを使っているときは、撮影画面の上にマイクの名前が表示されます。</li><li>AirPodsのマイクで録った音はモノラル（左右の区別のない音）です。</li><li>ほかのBluetoothイヤホンでは、音はイヤホンから聞こえ、声はiPhoneのマイクで録音します。</li></ul>
+<p>撮影画面の上にあるマイクの名前をタップして「iPhoneのマイクに切り替える」を選ぶと、そのマイクでは次からもiPhoneのマイクで録音します。</p></div></details></section>
+<section aria-labelledby="faq-3"><h2 id="faq-3">調整・<wbr>編集</h2><details id="q-10"><summary><h3>撮った<wbr>順番を<wbr>並べ替えられますか？</h3></summary><div class="answer"><p>並べ替えはできません。撮った順のまま1本のVlogにして、編集の手間をなくすためです。</p>
+<p>使いたくないクリップは「使わない」で外せます。外したクリップも削除されずに残るので、あとから戻せます。</p>
+<p>細かく並べ替えたり作り込んだりしたいときは、完成した動画を写真アプリへ保存して、お使いの編集アプリで続けてください。</p></div></details>
+<details id="q-11"><summary><h3>縦の<wbr>Vlog<wbr>（ショート動画）<wbr>は<wbr>作れますか？</h3></summary><div class="answer"><p>はい、作れます。Vlogを開き、「基本」画面の「画面比率」で「縦 9:16」を選んでください。</p>
+<ul><li>縦で撮ったクリップだけのVlogは、はじめから縦9:16です。</li><li>横で撮った映像は縦の画面の幅いっぱいに置き、上下を同じ映像のぼかしで埋めます。</li><li>縦向きで取り込んだ動画は画面いっぱいになります。</li><li>サムネイルは横16:9のままです。</li></ul></div></details>
+<details id="q-12"><summary><h3>字幕は<wbr>どうやって<wbr>付けますか？</h3></summary><div class="answer"><p>Vlogを開いた「基本」画面の「字幕」をオンにします（初期状態はオフです）。オンにすると、話している声とナレーションをiPhoneの中で文字に起こし、完成した動画に字幕として入れます。</p>
+<ul><li><strong>編集と対応言語</strong>：誤変換は編集でき、1枚ずつ削除することもできます。字幕にできるのは、アプリの表示が日本語なら日本語、それ以外なら英語の音声です。</li><li><strong>「ショート」で撮ったクリップ</strong>：まわりの人の声が字幕にならないよう、初期状態では字幕を出しません。出したいクリップは、そのクリップの「このクリップに声から字幕を付ける」をオンにしてください。</li><li><strong>すべてのVlogに付けたいとき</strong>：アプリの「設定」＞「字幕」で「声からの字幕を付ける」をオンにします。</li><li><strong>より正確に文字にしたいとき</strong>：「設定」＞「高精度の字幕」で、文字起こしのモデル（約2.1GBのデータ）を入れられます（メモリ8GB以上のiPhoneのみ）。モデルはHugging Faceから受け取ります。</li><li><strong>プライバシー</strong>：文字起こしは通常も高精度もiPhoneの中で行い、音声や字幕はiPhoneの外へ送りません。</li><li><strong>書き出し時の動作</strong>：文字起こしがまだ終わっていないまま書き出しを始めると、「字幕を準備しています」と表示して待ち、終わりしだい書き出しを始めます。</li></ul></div></details>
+<details id="q-13"><summary><h3>映っている人の<wbr>顔を<wbr>隠せますか？</h3></summary><div class="answer"><p>はい、隠せます。iPhoneの中で顔の位置を見つけてぼかします。見つけられなかった顔は、手で範囲を追加して隠せます。</p>
+<p>ただし、すべての顔を確実に見つけられるとは限りません。人に見せる前に、完成した動画を必ず自分の目で確かめてください。</p></div></details>
+<details id="q-14"><summary><h3>内蔵の<wbr>BGMを<wbr>使った<wbr>動画を<wbr>YouTubeに<wbr>投稿してもいいですか？</h3></summary><div class="answer"><p>はい、大丈夫です。内蔵のBGMは、完成した動画での利用（YouTubeなどへの投稿や収益化を含む）が認められている曲だけを入れています。</p>
+<p>ただし、動画サイトの自動判定で、誤って著作権の申し立てが起きることが絶対にないとは言い切れません。もし起きたら、どの曲だったかを添えてサポートへご連絡ください。</p></div></details>
+<details id="q-15"><summary><h3>BGMを<wbr>増やせますか？</h3></summary><div class="answer"><p>はい、増やせます。BGMを選ぶ画面の「フリーBGMのサイト」から、「騒音のない世界」と「OpenTracks」のページをSafariで開けます。</p>
+<p>保存した曲は「自分の音楽」で読み込め、無料版でも使えます。使える範囲は、それぞれのサイトの規約で確かめてください。</p></div></details></section>
+<section aria-labelledby="faq-4"><h2 id="faq-4">書き出しと<wbr>保存</h2><details id="q-16"><summary><h3>完成した<wbr>動画は<wbr>どこに<wbr>保存されますか？</h3></summary><div class="answer"><p>アプリの中に保存されます。写真アプリへの保存や、ほかのアプリへの共有もできます。</p>
+<p>人に渡したり、ほかのアプリで続けたりするときは、写真アプリへ保存してください。</p></div></details>
+<details id="q-17"><summary><h3>書き出しの<wbr>途中で<wbr>止まってしまいました</h3></summary><div class="answer"><p>「同じ内容でもう一度書き出す」を押すと、やり直せます。途中でアプリを閉じたり、iPhoneが止まったりしても、元のクリップと設定は残っています。</p>
+<p>何度も止まるときは、iPhoneの空き容量を確かめてください（下の「空き容量が足りないと出ます」）。</p></div></details>
+<details id="q-18"><summary><h3>10分を<wbr>超えると、<wbr>無料では<wbr>書き出せませんか？</h3></summary><div class="answer"><p>無料では書き出せません。本数の制限はなく、1本につきオープニングとエンディングを含めて10分まで書き出せます。勝手に短くカットされることはありません。</p>
+<p>10分を超えるときは、書き出しの直前に「あと◯◯短くすると無料で書き出せます。」と短くする長さをお知らせします。使わないクリップを外せば、そのまま無料で書き出せます。</p>
+<p>TORUTTO+（買い切り）なら、長さの上限なく1本に書き出せます。</p></div></details>
+<details id="q-19"><summary><h3>書き出し中は<wbr>アプリを<wbr>開いたままに<wbr>する必要が<wbr>ありますか？</h3></summary><div class="answer"><p>はい。現在は、書き出しが終わるまでトルットを開いたままにしてください。</p>
+<p>ほかのアプリへ移ったり、画面を消したりすると、書き出しが途中で止まることがあります。止まったときは、もう一度書き出しを始めるとやり直せます。書き出しを中止したいときは、画面の「書き出しを中止」から止められます。</p></div></details></section>
+<section aria-labelledby="faq-5"><h2 id="faq-5">TORUTTO+</h2><details id="q-20"><summary><h3>TORUTTO+は<wbr>買い切りですか？</h3></summary><div class="answer"><p>はい、買い切りです。一度購入すれば、月ごと・年ごとの支払いはありません。価格はApp Storeの購入画面に表示される金額です。</p>
+<p>TORUTTO+で増えるのは次の4つです。</p>
+<ul><li>4Kでの書き出し</li><li>10分を超える書き出し（長さの上限なし）</li><li>自分のLUT（色を変える.cubeファイル）の読み込み</li><li>テーマ「映画」「旅のしおり」</li></ul>
+<p>内蔵の色・フィルム表現・字幕・自分の曲は無料版でも使えます。「映画」と「旅のしおり」は、購入前でもVlog画面の「テーマ」で見本を確認できます。</p></div></details>
+<details id="q-21"><summary><h3>新しいiPhoneに<wbr>変えたら、<wbr>TORUTTO+は<wbr>どうなりますか？</h3></summary><div class="answer"><p>同じApple Accountでサインインしていれば、もう一度購入する必要はありません。アプリの「設定」＞「購入・復元」の右上にある「復元」を押してください。</p></div></details>
+<details id="q-22"><summary><h3>「復元」を<wbr>押しても<wbr>戻りません</h3></summary><div class="answer"><p>まずは次のことを確かめてください。</p>
 <ol><li>購入したときと同じApple Accountで、App Storeにサインインしているか。</li><li>インターネットにつながっているか。</li><li>アプリを一度終了して、もう一度開いてから試したか。</li></ol>
-<p>それでも戻らないときは、Appleから届いた購入の領収書メールを手元に用意して、サポートへご連絡ください。領収書の内容をそのまま転送していただく必要はありません。</p>
-<h3 id="q-23">返金してほしいです</h3><p>TORUTTO+の購入と返金は、Appleが扱っています。運営者の側では返金の手続きができません。Appleの<a href="https://reportaproblem.apple.com/">返金の窓口（reportaproblem.apple.com）</a>から申し込んでください。可否はAppleの基準により判断されます。返金されると、TORUTTO+の機能は使えなくなりますが、クリップや設定は削除されません。</p></section>
-<section aria-labelledby="faq-6"><h2 id="faq-6">データとプライバシー</h2><h3 id="q-24">撮った動画はどこに保存されますか？</h3><p>撮った動画はこのiPhoneの中だけに保存されます。音声・コメント・字幕も端末内で処理し、運営者のサーバーも外部のAIサービスも使っていません。広告や、利用状況を追いかける仕組み（トラッキング）もありません。</p>
+<p>それでも戻らないときは、Appleから届いた購入の領収書メールを手元に用意して、サポートへご連絡ください。領収書の内容をそのまま転送していただく必要はありません。</p></div></details>
+<details id="q-23"><summary><h3>返金してほしいです</h3></summary><div class="answer"><p>Appleの<a href="https://reportaproblem.apple.com/">返金の窓口（reportaproblem.apple.com）</a>から申し込んでください。TORUTTO+の購入と返金はAppleが扱っているため、運営者の側では返金の手続きができません。</p>
+<p>可否はAppleの基準により判断されます。返金されるとTORUTTO+の機能は使えなくなりますが、クリップや設定は削除されません。</p></div></details></section>
+<section aria-labelledby="faq-6"><h2 id="faq-6">データと<wbr>プライバシー</h2><details id="q-24"><summary><h3>撮った<wbr>動画は<wbr>どこに<wbr>保存されますか？</h3></summary><div class="answer"><p>撮った動画はこのiPhoneの中だけに保存されます。音声・コメント・字幕も端末内で処理し、運営者のサーバーも外部のAIサービスも使っていません。広告や、利用状況を追いかける仕組み（トラッキング）もありません。</p>
 <p>完成したVlogは、初期設定では写真アプリへ自動で保存します。iCloud写真をオンにしていると、写真アプリの動画はAppleの仕組みで同期されます。</p>
-<p>映像に場所の名前を載せているときは、名前を調べるために、撮影場所の<strong>座標</strong>をAppleの地図サービスへ問い合わせます。初期テーマの「スタンダード」がはじめに載せるのは日付だけで、場所の名前は自分でオンにしたときだけ載せます。テーマ「記録」「フィルム」「映画」「旅のしおり」を選ぶと、はじめから載せる設定になります。オフにすると問い合わせません。名前の細かさはアプリの「設定」＞「場所」で、町まで・市区町村・都道府県から選べます（すべてのVlogで共通、初期値は市区町村）。細かさを変えても、問い合わせは増えません。家の近くなど「非表示エリア」で撮ったクリップも問い合わせません。動画そのものは送りません。</p>
-<p>テーマ「旅のしおり」の「載せる情報」で移動ルートを載せているときは、Vlogを通して見るとき、書き出しを始めるとき、アプリがその準備をするときに、ルートの下に敷く地図画像をAppleの地図サービスから取得します。初期設定ではオフです。送るのは地図を描く範囲（緯度と経度で囲んだ四角）だけで、撮影場所の座標そのもの、撮影日時、動画そのものは送りません。「非表示エリア」で撮ったクリップの場所は、範囲にも入れません。</p>
-<p>映像に天気を載せているときは、Vlogの画面を開いたとき、通して見るとき、書き出しを始めるときに、撮影日時と、撮影場所をおよそ5km四方にぼかした位置を、Appleの天気サービスへ問い合わせます。テーマ「フィルム」「旅のしおり」を選ぶと、はじめから載せる設定になります。一度取れた答えはアプリを開いているあいだ覚えておき、同じ問い合わせをくり返しません。「非表示エリア」で撮ったクリップも、ぼかした位置で問い合わせます。正確な座標や動画そのものは送りません。天気の答えはクリップに保存しません。完成したVlogを地図で見返すときも、Appleの地図を読み込みます。くわしくは<a href="../privacy/">プライバシーポリシー</a>をご覧ください。</p>
-<h3 id="q-25">ヘルスケアの記録はどう使われますか？</h3><p>テーマ「スタンダード」の「載せる情報」で歩数・睡眠・ワークアウトを（「旅のしおり」では歩数を）載せるようにしたときだけ、使う動画を撮った日の記録（歩数・睡眠・ワークアウト）をヘルスケアから読み取り、完成するVlogの映像に文字で載せます。読み取った値はクリップには保存せず、アプリからiPhoneの外へ送ることもありません。値を載せた完成動画と書き出しの記録は、iCloudバックアップに含めません。初期設定はオフです。歩数が出ないときは、iPhoneの「設定」＞「プライバシーとセキュリティ」＞「ヘルスケア」＞「トルット」で、読み取りを許可しているかを確かめてください。睡眠とワークアウトは、Apple Watchや記録アプリがヘルスケアに記録を残した日にだけ表示されます。</p>
-<h3 id="q-26">撮影した場所が動画に残りますか？</h3><p>位置情報を許可していると、撮影場所が動画に記録されます。iPhoneの「カメラ」アプリと同じ仕組みです。位置情報の許可は、最初の1本を撮り終えたとき（先に動画を取り込んでいれば、次にカメラを開いたとき）に一度だけ確認します。撮影したクリップをそのまま写真アプリへ保存すると、場所も一緒に保存されます。そこから人に送ると、相手が場所を見られることがあります。色を当てて保存したコピーと、完成したVlogには、場所を付けません。</p>
-<ul><li>場所を記録したくないときは、アプリの設定で「撮影場所を記録」をオフにしてください。</li><li>完成した動画に場所の名前を載せる機能では、家の近くなど「非表示エリア」にした場所の名前は表示されません。</li><li>写真アプリから人に送る前に場所を削除する方法は、<a href="https://support.apple.com/ja-jp/guide/personal-safety/ips0d7a5df82/web">Appleの案内</a>をご覧ください。</li></ul>
-<h3 id="q-27">機種変更のとき、クリップを新しいiPhoneへ移せますか？</h3><p>アプリには、クリップを別のiPhoneへ移す機能はありません。大切なクリップや完成した動画は、写真アプリへ保存しておいてください。写真アプリへ保存したものは、iPhoneの写真の引っ越しと同じ方法で新しいiPhoneへ持っていけます。新しいiPhoneでは、写真アプリから動画を取り込めば、またクリップとして使えます。</p>
-<h3 id="q-28">削除してしまったクリップを戻せますか？</h3><p>削除したクリップは「最近削除した項目」へ移り、30日間は元に戻せます。アプリの「設定」＞「保存・通知」＞「保存と容量」から開けます。戻すと、元の動画と、削除したときの色・音・採用範囲・コメントも一緒に戻ります。</p>
-<p>アプリそのものを削除した場合は、アプリの中のデータも削除され、元に戻せません。</p></section>
-<section aria-labelledby="faq-7"><h2 id="faq-7">困ったとき</h2><h3 id="q-29">空き容量が足りないと出ます</h3><p>動画はiPhoneの容量を多く使います。次の方法で空きを作ってください。</p>
+<p>なお、次の機能を使うときはAppleのサービスと通信します。</p>
+<ul><li><strong>映像に場所の名前を載せるとき</strong><br>名前を調べるため、撮影場所の<strong>座標</strong>をAppleの地図サービスへ問い合わせます。動画そのものは送りません。初期テーマの「スタンダード」がはじめに載せるのは日付だけで、場所の名前は自分でオンにしたときだけ載せます。テーマ「記録」「フィルム」「映画」「旅のしおり」を選ぶと、はじめから載せる設定になります。オフにすると問い合わせません。名前の細かさはアプリの「設定」＞「場所」で、「町まで」「市区町村」「都道府県まで」から選べます（すべてのVlogで共通、初期値は市区町村）。細かさを変えても、問い合わせは増えません。家の近くなど「非表示エリア」で撮ったクリップも問い合わせません。</li><li><strong>移動ルートを載せるとき（テーマ「旅のしおり」の「載せる情報」）</strong><br>初期設定ではオフです。オンにしているときは、Vlogを通して見るとき、書き出しを始めるとき、アプリがその準備をするときに、ルートの下に敷く地図画像をAppleの地図サービスから取得します。送るのは地図を描く範囲（緯度と経度で囲んだ四角）だけで、撮影場所の座標そのもの、撮影日時、動画そのものは送りません。「非表示エリア」で撮ったクリップの場所は、範囲にも入れません。</li><li><strong>映像に天気を載せるとき</strong><br>テーマ「フィルム」「旅のしおり」を選ぶと、はじめから載せる設定になります。オンにしているときは、Vlogの画面を開いたとき、通して見るとき、書き出しを始めるときに、撮影日時と、撮影場所をおよそ5km四方にぼかした位置をAppleの天気サービスへ問い合わせます。一度取れた答えはアプリを開いているあいだ覚えておき、同じ問い合わせをくり返しません。「非表示エリア」で撮ったクリップも、ぼかした位置で問い合わせます。正確な座標や動画そのものは送りません。天気の答えはクリップに保存しません。</li><li><strong>完成したVlogを地図で見返すとき</strong><br>Appleの地図を読み込みます。</li></ul>
+<p>くわしくは<a href="../privacy/">プライバシーポリシー</a>をご覧ください。</p></div></details>
+<details id="q-25"><summary><h3>ヘルスケアの<wbr>記録は<wbr>どう使われますか？</h3></summary><div class="answer"><p>映像に文字で載せる設定をオンにしたときだけ、使う動画を撮った日の記録（歩数・睡眠・ワークアウト）をヘルスケアから読み取り、完成するVlogに表示します（初期設定はオフです）。</p>
+<ul><li><strong>対象となる設定</strong>：テーマ「スタンダード」の「載せる情報」で歩数・睡眠・ワークアウトを、テーマ「旅のしおり」では歩数を載せるようにしたときだけ使います。</li><li><strong>保存・送信・バックアップ</strong>：読み取った値はクリップには保存せず、アプリからiPhoneの外へ送ることもありません。値を載せた完成動画と書き出しの記録は、iCloudバックアップに含めません。</li><li><strong>表示されないとき</strong>：歩数が出ないときは、iPhoneの「設定」＞「プライバシーとセキュリティ」＞「ヘルスケア」＞「トルット」で、読み取りを許可しているかを確かめてください。睡眠とワークアウトは、Apple Watchや記録アプリがヘルスケアに記録を残した日にだけ表示されます。</li></ul></div></details>
+<details id="q-26"><summary><h3>撮影した<wbr>場所が<wbr>動画に<wbr>残りますか？</h3></summary><div class="answer"><p>位置情報を許可していると、撮影した動画には場所が記録されますが、色を当てて保存したコピーと完成したVlogには場所を付けません。</p>
+<ul><li><strong>記録の仕組み</strong>：iPhoneの「カメラ」アプリと同じ仕組みです。位置情報の許可は、最初の1本を撮り終えたとき（先に動画を取り込んでいれば、次にカメラを開いたとき）に一度だけ確認します。</li><li><strong>そのまま保存したときの注意</strong>：撮影したクリップをそのまま写真アプリへ保存すると、場所も一緒に保存されます。そこから人に送ると、相手が場所を見られることがあります。</li><li><strong>記録したくないとき</strong>：アプリの「設定」＞「位置情報」で「撮影場所を記録」をオフにしてください。</li><li><strong>場所の名前を載せる機能</strong>：家の近くなど「非表示エリア」にした場所の名前は表示されません。</li><li><strong>写真アプリから送る前に場所を削除する方法</strong>：<a href="https://support.apple.com/ja-jp/guide/personal-safety/ips0d7a5df82/web">Appleの案内</a>をご覧ください。</li></ul></div></details>
+<details id="q-27"><summary><h3>機種変更のとき、<wbr>クリップを<wbr>新しいiPhoneへ<wbr>移せますか？</h3></summary><div class="answer"><p>アプリには、クリップを別のiPhoneへ移す機能はありません。</p>
+<p>大切なクリップや完成した動画は、写真アプリへ保存しておいてください。写真アプリへ保存したものは、iPhoneの写真の引っ越しと同じ方法で新しいiPhoneへ持っていけます。新しいiPhoneでは、写真アプリから動画を取り込めば、またクリップとして使えます。</p></div></details>
+<details id="q-28"><summary><h3>削除してしまった<wbr>クリップを<wbr>戻せますか？</h3></summary><div class="answer"><p>30日間は元に戻せます。削除したクリップは「最近削除した項目」へ移り、アプリの「設定」＞「保存・通知」＞「保存と容量」から開けます。</p>
+<p>戻すと、元の動画と、削除したときの色・音・採用範囲・コメントも一緒に戻ります。ただし、アプリそのものを削除した場合は、アプリの中のデータも削除され、元に戻せません。</p></div></details></section>
+<section aria-labelledby="faq-7"><h2 id="faq-7">困ったとき</h2><details id="q-29"><summary><h3>空き容量が<wbr>足りないと<wbr>出ます</h3></summary><div class="answer"><p>動画はiPhoneの容量を多く使います。次の方法で空きを作ってください。</p>
 <ol><li>アプリの「設定」＞「保存・通知」＞「保存と容量」で、使っている容量と一時データ（キャッシュ）を確かめる。</li><li>一時データ（キャッシュ）を削除する、または不要なクリップを削除する。「最近削除した項目」に残っているものを完全に削除すると、空きが増えます。</li><li>iPhoneの「設定」＞「一般」＞「iPhoneストレージ」で、ほかのアプリや写真の容量を見直す。</li></ol>
-<p>空きができたら、止まった作業をもう一度試してください。元のクリップは失われていません。</p>
-<h3 id="q-30">カメラやマイクの許可を、あとから変えたいです</h3><p>iPhoneの「設定」＞「アプリ」＞「トルット」を開くと、カメラ、マイク、写真、位置情報などの許可を変更できます。許可を変えたら、トルットを開き直してください。</p>
-<h3 id="q-31">撮影画面が真っ暗です</h3><p>カメラの許可がオフになっている可能性があります。上の方法で、iPhoneの「設定」＞「アプリ」＞「トルット」の「カメラ」をオンにしてください。ほかのアプリがカメラを使っているときも映らないことがあります。ほかのアプリを閉じてから、トルットを開き直してください。</p>
-<h3 id="q-32">不具合を見つけました</h3><p>お手数ですが、サポート（<a href="mailto:torutto.support@gmail.com">torutto.support@gmail.com</a>）までメールでお知らせください。次のことを書いていただけると、早く調べられます。</p>
+<p>空きができたら、止まった作業をもう一度試してください。元のクリップは失われていません。</p></div></details>
+<details id="q-30"><summary><h3>カメラやマイクの<wbr>許可を、<wbr>あとから変えたいです</h3></summary><div class="answer"><p>iPhoneの「設定」＞「アプリ」＞「トルット」から、カメラ、マイク、写真、位置情報などの許可を変更できます。許可を変えたら、トルットを開き直してください。</p></div></details>
+<details id="q-31"><summary><h3>撮影画面が<wbr>真っ暗です</h3></summary><div class="answer"><p>カメラの許可がオフになっているか、ほかのアプリがカメラを使っている可能性があります。次の2つを試してください。</p>
+<ul><li>iPhoneの「設定」＞「アプリ」＞「トルット」の「カメラ」をオンにする。</li><li>ほかのアプリを閉じてから、トルットを開き直す。</li></ul></div></details>
+<details id="q-32"><summary><h3>不具合を<wbr>見つけました</h3></summary><div class="answer"><p>お手数ですが、サポート（<a href="mailto:torutto.support@gmail.com">torutto.support@gmail.com</a>）までメールでお知らせください。次のことを書いていただけると、早く調べられます。</p>
 <ol><li>iPhoneの機種（例: iPhone 15 Pro）</li><li>iOSのバージョン（iPhoneの「設定」＞「一般」＞「情報」）</li><li>トルットのバージョン（アプリの「設定」＞「情報・サポート」）</li><li>何をしたら、何が起きたか</li></ol>
-<p><strong>動画を送っていただく必要はありません。</strong> 画面の写真（スクリーンショット）があると助かりますが、映っている人や場所が気になるときは送らなくて大丈夫です。</p></section>
+<p><strong>動画を送っていただく必要はありません。</strong> 画面の写真（スクリーンショット）があると助かりますが、映っている人や場所が気になるときは送らなくて大丈夫です。</p></div></details></section>
+  </div>
 </div>
 
-<section class="section" id="contact" aria-labelledby="contact-title">
-  <div class="wrap narrow">
-    <h2 id="contact-title">お問い合わせ</h2>
-    <p class="contact-mail"><a href="mailto:torutto.support@gmail.com?subject=%E3%83%88%E3%83%AB%E3%83%83%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B&amp;body=iPhone%E3%81%AE%E6%A9%9F%E7%A8%AE%EF%BC%9A%0AiOS%E3%81%AE%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%EF%BC%9A%0A%E3%83%88%E3%83%AB%E3%83%83%E3%83%88%E3%81%AE%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%EF%BC%9A%0A%0A%E4%BD%95%E3%82%92%E3%81%97%E3%81%9F%E3%82%89%E3%80%81%E4%BD%95%E3%81%8C%E8%B5%B7%E3%81%8D%E3%81%9F%E3%81%8B%EF%BC%9A%0A%0A">torutto.support@gmail.com</a></p>
-    <p>メールでお送りください。お返事まで数日かかることがあります。</p>
-    <h3>書いてほしいこと</h3>
-    <ul>
-      <li>お使いのiPhoneの機種（例: iPhone 15）</li>
-      <li>iOSのバージョン（iPhoneの「設定」→「一般」→「情報」）</li>
-      <li>トルットのバージョン（トルットの「設定」→「情報・サポート」）</li>
-      <li>何をしたら、何が起きたか</li>
-    </ul>
-    <p>動画そのものは送らなくて大丈夫です。画面の写真（スクリーンショット）があると、状況をつかみやすくなります。</p>
-  </div>
+<section class="band" id="contact" aria-labelledby="contact-title">
+  <div class="wrap"><div class="panel">
+    <div>
+      <h2 id="contact-title">お問い合わせ</h2>
+      <p>メールで<wbr>お送りください。<wbr>お返事まで<wbr>数日かかることが<wbr>あります。</p>
+      <p><a class="cta mail" href="mailto:torutto.support@gmail.com?subject=%E3%83%88%E3%83%AB%E3%83%83%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B&amp;body=iPhone%E3%81%AE%E6%A9%9F%E7%A8%AE%EF%BC%9A%0AiOS%E3%81%AE%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%EF%BC%9A%0A%E3%83%88%E3%83%AB%E3%83%83%E3%83%88%E3%81%AE%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%EF%BC%9A%0A%0A%E4%BD%95%E3%82%92%E3%81%97%E3%81%9F%E3%82%89%E3%80%81%E4%BD%95%E3%81%8C%E8%B5%B7%E3%81%8D%E3%81%9F%E3%81%8B%EF%BC%9A%0A%0A">torutto.support@gmail.com</a></p>
+    </div>
+    <div>
+      <h3>書いてほしいこと</h3>
+      <ul class="dotted">
+        <li>お使いの<wbr>iPhoneの<wbr>機種<wbr>（例: iPhone 15）</li>
+        <li>iOSの<wbr>バージョン<wbr>（iPhoneの<wbr>「設定」→<wbr>「一般」→<wbr>「情報」）</li>
+        <li>トルットの<wbr>バージョン<wbr>（トルットの<wbr>「設定」→<wbr>「情報・<wbr>サポート」）</li>
+        <li>何をしたら、<wbr>何が<wbr>起きたか</li>
+      </ul>
+      <p class="fine">動画そのものは<wbr>送らなくて<wbr>大丈夫です。<wbr>画面の<wbr>写真<wbr>（スクリーンショット）<wbr>が<wbr>あると、<wbr>状況をつかみやすくなります。</p>
+    </div>
+  </div></div>
 </section>
 
-<section class="section" id="operator" aria-labelledby="operator-title">
-  <div class="wrap narrow">
+<section class="band" id="operator" aria-labelledby="operator-title">
+  <div class="wrap">
     <h2 id="operator-title">運営者情報</h2>
     <dl class="facts">
       <div><dt>運営者</dt><dd>Junpei Hamada</dd></div>
       <div><dt>お問い合わせ</dt><dd><a href="mailto:torutto.support@gmail.com?subject=%E3%83%88%E3%83%AB%E3%83%83%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B&amp;body=iPhone%E3%81%AE%E6%A9%9F%E7%A8%AE%EF%BC%9A%0AiOS%E3%81%AE%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%EF%BC%9A%0A%E3%83%88%E3%83%AB%E3%83%83%E3%83%88%E3%81%AE%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%EF%BC%9A%0A%0A%E4%BD%95%E3%82%92%E3%81%97%E3%81%9F%E3%82%89%E3%80%81%E4%BD%95%E3%81%8C%E8%B5%B7%E3%81%8D%E3%81%9F%E3%81%8B%EF%BC%9A%0A%0A">torutto.support@gmail.com</a></dd></div>
       <div><dt>公式サイト</dt><dd><a href="https://torutto.github.io/">https://torutto.github.io/</a></dd></div>
     </dl>
-    <p class="fine"><a href="../privacy/">プライバシーポリシー</a>・<a href="../terms/">利用規約</a>・<a href="../tokushoho/">特定商取引法に基づく表記</a></p>
+    <p class="fine"><a href="../privacy/">プライバシーポリシー</a>・<a href="../terms/">利用規約</a>・<a href="../tokushoho/">特定商取引法に<wbr>基づく表記</a></p>
   </div>
 </section>
 </main>
-<footer class="site-footer">
-  <div class="wrap">
-    <nav aria-label="TORUTTOの公式アカウント">
-      <ul>
-        <li><a href="https://www.youtube.com/@torutto_app">YouTube</a></li>
-        <li><a href="https://x.com/torutto_app">X</a></li>
-        <li><a href="https://note.com/torutto">note</a></li>
-      </ul>
-    </nav>
-    <nav aria-label="サイトの案内">
-      <ul>
-        <li><a href="../">トップ</a></li>
-        <li><a href="../plus/">TORUTTO+</a></li>
-        <li><a href="../support/" aria-current="page">サポート</a></li>
-        <li><a href="../privacy/">プライバシーポリシー</a></li>
-        <li><a href="../terms/">利用規約</a></li>
-        <li><a href="../tokushoho/">特定商取引法に基づく表記</a></li>
-        <li><a href="../press/">プレスキット</a></li>
-      </ul>
-    </nav>
-    <p>Apple、iPhone、iPadは、米国および他の国々で登録されたApple Inc.の商標です。App StoreはApple Inc.のサービスマークです。</p>
-    <p>© 2026 TORUTTO</p>
-  </div>
-</footer>
+<footer><div class="wrap">
+  <nav aria-label="サイトの案内">
+    <a href="../support/" aria-current="page">よくある質問</a>
+    <a href="../plus/">TORUTTO+</a>
+    <a href="../privacy/">プライバシーポリシー</a>
+    <a href="../terms/">利用規約</a>
+    <a href="../tokushoho/">特定商取引法に基づく表記</a>
+    <a href="../press/">プレスキット</a>
+    <a href="https://x.com/torutto_app">X</a>
+    <a href="https://www.youtube.com/@torutto_app">YouTube</a>
+    <a href="https://note.com/torutto">note</a>
+  </nav>
+  <p>© Junpei Hamada</p>
+  <p class="tm">Apple、iPhone、iPadは、米国および他の国々で登録されたApple Inc.の商標です。App StoreはApple Inc.のサービスマークです。</p>
+</div></footer>
 <script>
-/*
- * トルン（HIKARI、2026-10-24）の描き方。正本は
- * TORUTTO/App/DesignSystem/HikariFigure.swift。数値はアプリと同じにする（姿・色・動きをずらさない）。
- *
- *   Hikari.draw(ctx, side, state)   1辺 side の正方形に体を描く（原点は正方形の左上）
- *   Hikari.mount(canvas)            canvas に置く（data-mood="done" / data-look="down" を読む）
- *   Hikari.mountAll(selector)       当てはまる canvas を全部 mount
- *   Hikari.outline(form, time)      5つの形の輪郭点（TorunOutline.swift と同じ式。単位正方形、96点）
- *
- * mount の動き: 見えているあいだだけ描く。ふだんは呼吸・まばたき・視線。さわると一度だけ潰れ、
- * 0.8秒以内に3回さわると一回転。data-mood="done" は初めて見えたときに一度だけ跳ねて▶へ傾き、
- * 目を細めて光る（約3秒でふだんへ戻る）。動きを減らす設定では止まった1コマ。
- * data-forms="round,wave,spiky" は形を順に変える（約0.45秒で輪郭を滑らかに混ぜ、途中で少しぷにっと縮む。
- * spiky は出たままにせず、驚いた一瞬だけトゲが出て戻る＝アプリの startle）。data-form-every は1つの形の秒数。
- * data-form="round" は形を1つに決める。
- */
-(function (root) {
-  'use strict';
-
-  var C = {
-    light: 'rgb(255,179,115)',
-    body: '#FF7A28',
-    deep: 'rgb(227,97,26)',
-    eye: 'rgb(41,26,15)',
-    rim: 'rgba(184,64,10,0.055)'
-  };
-
-  var ROTATION_SECONDS = 3.6;
-  var DONE_SECONDS = 3.2;
-
-  function clamp(x, a, b) { return Math.min(Math.max(x, a), b); }
-  function ease(x) { var p = clamp(x, 0, 1); return p * p * (3 - 2 * p); }
-
-  function blinkAt(t) {
-    var phase = (t % 4.8) / 4.8;
-    if (phase <= 0.91 || phase >= 0.97) return 1;
-    return Math.abs((phase - 0.91) / 0.06 * 2 - 1) * 0.92 + 0.08;
+// トップ以外のページの動き。ビルドがページの最後に埋め込む
+(()=>{
+  const anim=document.documentElement.classList.contains('anim');
+  // よくある質問: 行き先（#q-3 など）の答えを開いてから、そこへ動かす
+  const faq=[...document.querySelectorAll('.faq details')],all=document.querySelector('.open-all button');
+  if(faq.length){
+    const show=()=>{const el=location.hash.length>1&&document.getElementById(decodeURIComponent(location.hash.slice(1))),d=el&&el.closest('details');if(d){d.open=true;d.scrollIntoView()}};
+    addEventListener('hashchange',show);show();
+    // 「すべて開く」。閉じた答えをページ内検索で見つけられないブラウザでも、開けば探せる
+    const label=()=>{all.textContent=faq.every(d=>d.open)?'質問をすべて閉じる':'質問をすべて開く'};
+    all.parentNode.hidden=false;label();
+    all.onclick=()=>{const open=!faq.every(d=>d.open);faq.forEach(d=>{d.open=open})};
+    faq.forEach(d=>d.addEventListener('toggle',label));
+    if(!('onbeforematch' in document.body))addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='f')faq.forEach(d=>{d.open=true})});
   }
-
-  function lookAt(t) {
-    var phase = (t % 9) / 9;
-    if (phase >= 0.44 && phase < 0.70) return 1;
-    if (phase >= 0.38 && phase < 0.44) return (phase - 0.38) / 0.06;
-    if (phase >= 0.70 && phase < 0.76) return 1 - (phase - 0.70) / 0.06 * 1.6;
-    if (phase >= 0.76 && phase < 0.86) return -0.6;
-    if (phase >= 0.86 && phase < 0.9) return -0.6 + (phase - 0.86) / 0.04 * 0.6;
-    return 0;
-  }
-
-  // 一本できたときの▶への傾き（度）。跳ね終わってから90度まで傾き、少し置いて戻る。
-  function playTiltAt(age) {
-    if (age < 0.75) return 0;
-    if (age < 1.2) return 90 * ease((age - 0.75) / 0.45);
-    if (age < 2.6) return 90;
-    if (age < 3.1) return 90 * (1 - ease((age - 2.6) / 0.5));
-    return 0;
-  }
-
-  // 丸みのある三角の小石（上が細く、下がふくらむ）。
-  function shape(ctx, s) {
-    ctx.beginPath();
-    ctx.moveTo(s * 0.5, s * 0.08);
-    ctx.bezierCurveTo(s * 0.70, s * 0.08, s * 0.93, s * 0.53, s * 0.93, s * 0.72);
-    ctx.bezierCurveTo(s * 0.93, s * 0.88, s * 0.77, s * 0.95, s * 0.5, s * 0.95);
-    ctx.bezierCurveTo(s * 0.23, s * 0.95, s * 0.07, s * 0.88, s * 0.07, s * 0.72);
-    ctx.bezierCurveTo(s * 0.07, s * 0.53, s * 0.30, s * 0.08, s * 0.5, s * 0.08);
-    ctx.closePath();
-  }
-
-  // ── 5つの形（TORUTTO/App/DesignSystem/TorunOutline.swift と同じ式） ──
-  var N = 96, OC = { x: 0.5, y: 0.56 };
-  var PEBBLE = (function () {
-    var curves = [
-      [[0.5, 0.08], [0.70, 0.08], [0.93, 0.53], [0.93, 0.72]],
-      [[0.93, 0.72], [0.93, 0.88], [0.77, 0.95], [0.5, 0.95]],
-      [[0.5, 0.95], [0.23, 0.95], [0.07, 0.88], [0.07, 0.72]],
-      [[0.07, 0.72], [0.07, 0.53], [0.30, 0.08], [0.5, 0.08]]
-    ];
-    var out = [];
-    curves.forEach(function (c) {
-      for (var i = 0; i < N / 4; i++) {
-        var t = i / (N / 4), u = 1 - t, a = u * u * u, b = 3 * u * u * t, cc = 3 * u * t * t, d = t * t * t;
-        out.push([a * c[0][0] + b * c[1][0] + cc * c[2][0] + d * c[3][0], a * c[0][1] + b * c[1][1] + cc * c[2][1] + d * c[3][1]]);
-      }
-    });
-    return out;
-  })();
-  function outline(form, time) {
-    if (!form || form === 'pebble') return PEBBLE;
-    return PEBBLE.map(function (p) {
-      var th = Math.atan2(p[0] - OC.x, OC.y - p[1]), r;
-      if (form === 'round') r = 0.39;
-      else if (form === 'square') r = 0.37 / Math.pow(Math.pow(Math.abs(Math.sin(th)), 5) + Math.pow(Math.abs(Math.cos(th)), 5), 1 / 5);
-      else if (form === 'wave') r = 0.37 + 0.035 * Math.sin(7 * th + 3 * time);
-      else if (form === 'spiky') r = 0.31 + 0.11 * Math.pow(Math.abs(Math.cos(4.5 * th)), 3);
-      else return p;
-      return [OC.x + r * Math.sin(th), OC.y - r * Math.cos(th)];
-    });
-  }
-  function blend(a, b, t) {
-    t = clamp(t, 0, 1);
-    if (t === 0) return a;
-    if (t === 1) return b;
-    return a.map(function (p, i) { return [p[0] + (b[i][0] - p[0]) * t, p[1] + (b[i][1] - p[1]) * t]; });
-  }
-  // 閉じた Catmull-Rom 曲線を3次ベジェで（TorunOutline.path と同じ）
-  function outlinePath(ctx, s, pts) {
-    var n = pts.length;
-    ctx.beginPath();
-    ctx.moveTo(pts[0][0] * s, pts[0][1] * s);
-    for (var i = 0; i < n; i++) {
-      var p0 = pts[(i + n - 1) % n], p1 = pts[i], p2 = pts[(i + 1) % n], p3 = pts[(i + 2) % n];
-      ctx.bezierCurveTo((p1[0] + (p2[0] - p0[0]) / 6) * s, (p1[1] + (p2[1] - p0[1]) / 6) * s,
-        (p2[0] - (p3[0] - p1[0]) / 6) * s, (p2[1] - (p3[1] - p1[1]) / 6) * s, p2[0] * s, p2[1] * s);
-    }
-    ctx.closePath();
-  }
-
-  function eyes(ctx, s, st) {
-    var w = s * 0.085;
-    ctx.fillStyle = C.eye;
-    ctx.strokeStyle = C.eye;
-    if (st.face === 'happy' && !st.working) {
-      var ew = w * 1.7, eh = s * 0.09, gap = s * 0.099, cy = s * 0.5 + s * 0.08;
-      ctx.lineWidth = s * 0.05;
-      ctx.lineCap = 'round';
-      [-1, 1].forEach(function (k) {
-        var cx = s * 0.5 + k * (ew / 2 + gap / 2);
-        var x0 = cx - ew / 2, x1 = cx + ew / 2, y0 = cy - eh / 2, y1 = cy + eh / 2;
-        ctx.beginPath();
-        ctx.moveTo(x0, y1);
-        ctx.quadraticCurveTo(cx, y0 - eh * 0.6, x1, y1);
-        ctx.stroke();
-      });
-      return;
-    }
-    var h = Math.max(s * (st.working ? 0.075 : st.face === 'open' ? 0.22 : 0.18) * blinkAt(st.time), s * 0.02);
-    var gap2 = s * 0.11;
-    var dx = clamp(st.gaze, -1, 1) * s * 0.03;
-    var cy2 = s * 0.5 + s * (st.lookingDown ? 0.13 : 0.06);
-    [-1, 1].forEach(function (k) {
-      var cx = s * 0.5 + dx + k * (w / 2 + gap2 / 2);
-      var r = w / 2, x = cx - w / 2, y = cy2 - h / 2, rr = Math.min(r, h / 2);
-      ctx.beginPath();
-      ctx.moveTo(x + rr, y);
-      ctx.arcTo(x + w, y, x + w, y + h, rr);
-      ctx.arcTo(x + w, y + h, x, y + h, rr);
-      ctx.arcTo(x, y + h, x, y, rr);
-      ctx.arcTo(x, y, x + w, y, rr);
-      ctx.closePath();
-      ctx.fill();
-    });
-  }
-
-  /*
-   * state: { time, face, working, gaze, lookingDown, done, jump, squish, spin, tilt, breatheWeight, outline, formSquash }
-   * 角度は度。jump・squish は 0〜1。
-   */
-  function draw(ctx, s, st) {
-    var body = st.outline ? function () { outlinePath(ctx, s, st.outline); } : function () { shape(ctx, s); };
-    var fsq = st.formSquash || 0;
-    var breathe = Math.sin(st.time * 2 * Math.PI / 5.5) * (st.breatheWeight == null ? 1 : st.breatheWeight);
-
-    // 薄い接地影。回っても跳ねても地面に残る（体と一緒に回さない）。
-    ctx.save();
-    ctx.translate(s * 0.5, s * 0.96);
-    ctx.scale(1 - 0.25 * st.jump, (1 - 0.25 * st.jump) * (0.12 / 0.78));
-    var g = ctx.createRadialGradient(0, 0, 0, 0, 0, s * 0.36);
-    g.addColorStop(0, 'rgba(0,0,0,0.22)');
-    g.addColorStop(1, 'rgba(0,0,0,0)');
-    ctx.fillStyle = g;
-    ctx.beginPath();
-    ctx.arc(0, 0, s * 0.39, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.restore();
-
-    if (st.done) {
-      var glow = ctx.createRadialGradient(s * 0.5, s * 0.5, 0, s * 0.5, s * 0.5, s * 0.65);
-      glow.addColorStop(0, 'rgba(255,122,40,0.28)');
-      glow.addColorStop(1, 'rgba(255,122,40,0)');
-      ctx.fillStyle = glow;
-      ctx.beginPath();
-      ctx.arc(s * 0.5, s * 0.5, s * 0.7, 0, Math.PI * 2);
-      ctx.fill();
-    }
-
-    ctx.save();
-    // 外側から: 跳ね → 中心で回る → 下を支点に潰れる・伸びる → 呼吸
-    ctx.translate(0, -s * 0.16 * st.jump);
-    ctx.translate(s * 0.5, s * 0.5);
-    ctx.rotate((st.spin + st.tilt) * Math.PI / 180);
-    ctx.translate(-s * 0.5, -s * 0.5);
-    ctx.translate(s * 0.5, s);
-    ctx.scale((1 + 0.12 * st.squish) * (1 + fsq), (1 - 0.16 * st.squish) * (1 - fsq));
-    ctx.translate(0, -breathe * s * 0.015);
-    ctx.rotate(breathe * 2.5 * Math.PI / 180);
-    ctx.translate(-s * 0.5, -s);
-
-    var fill = ctx.createRadialGradient(s * 0.38, s * 0.3, 0, s * 0.38, s * 0.3, s * 0.85);
-    fill.addColorStop(0, C.light);
-    fill.addColorStop(0.5, C.body);
-    fill.addColorStop(1, C.deep);
-    body();
-    ctx.fillStyle = fill;
-    ctx.fill();
-
-    // 縁の陰影: しっとりした半つや。アプリはぼかした線を体で切り抜く。ブラウザ差を避け、
-    // 幅の違う薄い線を重ねて同じ見え方にする（縁が濃く、内へなだらかに薄れる）。
-    ctx.save();
-    body();
-    ctx.clip();
-    ctx.strokeStyle = C.rim;
-    ctx.lineJoin = 'round';
-    for (var k = 0; k < 8; k++) {
-      ctx.lineWidth = s * (0.024 + k * 0.028);
-      body();
-      ctx.stroke();
-    }
-    ctx.restore();
-
-    eyes(ctx, s, st);
-    ctx.restore();
-  }
-
-  function mount(canvas) {
-    var ctx = canvas.getContext('2d');
-    if (!ctx) return null;
-    var reduce = !!(root.matchMedia && root.matchMedia('(prefers-reduced-motion: reduce)').matches);
-    var wantsDone = canvas.getAttribute('data-mood') === 'done';
-    var lookingDown = canvas.getAttribute('data-look') === 'down';
-    var fixedForm = canvas.getAttribute('data-form') || 'pebble';
-    var forms = (canvas.getAttribute('data-forms') || '').split(',').filter(Boolean);
-    var every = parseFloat(canvas.getAttribute('data-form-every')) || 3.2;
-    var phase = parseFloat(canvas.getAttribute('data-form-phase')) || 0;
-    var st = { on: false, raf: 0, dead: false, pokedAt: -1, spunAt: -1, pokes: [], doneAt: -1, played: false };
-    var t0 = performance.now();
-    var now = function () { return (performance.now() - t0) / 1000; };
-
-    function frame() {
-      var W = canvas.width, H = canvas.height;
-      // 正方形の体を下寄せで置く。上は跳ね、下は接地影のぶんを空ける。
-      var s = Math.min(W / 1.15, H / 1.22);
-      var t = reduce ? 0 : now();
-      var pokeAge = st.pokedAt < 0 ? 1 : t - st.pokedAt;
-      var spinAge = st.spunAt < 0 ? Infinity : t - st.spunAt;
-      var doneAge = st.doneAt < 0 ? Infinity : t - st.doneAt;
-      var done = !reduce && doneAge < DONE_SECONDS;
-      ctx.setTransform(1, 0, 0, 1, 0, 0);
-      ctx.clearRect(0, 0, W, H);
-      ctx.translate((W - s) / 2, H - s * 1.04);
-      var f = formAt(t, done ? doneAge : Infinity);
-      draw(ctx, s, {
-        outline: f.outline,
-        formSquash: f.squash,
-        time: t,
-        face: done ? 'happy' : 'base',
-        working: spinAge < 0.8,
-        gaze: reduce ? 0 : lookAt(t),
-        lookingDown: lookingDown,
-        done: done,
-        jump: done && doneAge < 0.7 ? Math.sin(Math.PI * doneAge / 0.7) : 0,
-        squish: pokeAge < 0.4 ? Math.sin(Math.PI * Math.max(0, pokeAge) / 0.4) : 0,
-        spin: 360 * clamp(spinAge / 0.8, 0, 1) % 360,
-        tilt: done ? playTiltAt(doneAge) : 0,
-        breatheWeight: 1
-      });
-    }
-
-    // 形: data-forms を順に。spiky の番は、前の形のまま一瞬だけトゲが出て戻る（startle、0.9秒）。
-    // 動きを減らす設定では、形を変える途中を見せず最初の形の止め絵。
-    function formAt(t, doneAge) {
-      var out = { outline: null, squash: 0 };
-      if (!forms.length) {
-        if (fixedForm !== 'pebble') out.outline = outline(fixedForm, t);
-      } else if (reduce) {
-        out.outline = outline(forms[0] === 'spiky' ? 'pebble' : forms[0], 0);
-      } else {
-        var tt = t + phase, n = forms.length, k = Math.floor(tt / every), age = tt - k * every;
-        var shown = function (i) {
-          for (var j = 0; j < n; j++) { var fm = forms[((i - j) % n + n) % n]; if (fm !== 'spiky') return fm; }
-          return 'pebble';
-        };
-        var cur = forms[((k % n) + n) % n], now = shown(k), prev = shown(k - 1);
-        var pts = outline(now, t);
-        if (now !== prev && age < 0.45) {
-          var p = age / 0.45;
-          pts = blend(outline(prev, t), pts, p * p * (3 - 2 * p));
-          out.squash = 0.06 * Math.sin(Math.PI * p);
-        }
-        if (cur === 'spiky' && age < 0.9) {
-          var mix = age < 0.12 ? ease(age / 0.12) : age < 0.5 ? 1 : 1 - ease((age - 0.5) / 0.4);
-          pts = blend(pts, outline('spiky', t), mix);
-        }
-        out.outline = pts;
-      }
-      // 完成の跳ねの頂点で一瞬丸くなる（HikariMotion.doneRoundMix）
-      if (doneAge < 0.7) out.outline = blend(out.outline || PEBBLE, outline('round', t), 0.8 * Math.sin(Math.PI * doneAge / 0.7));
-      return out;
-    }
-
-    function loop() {
-      st.raf = 0;
-      if (st.dead) return;
-      frame();
-      if (!reduce && st.on && !document.hidden) st.raf = requestAnimationFrame(loop);
-    }
-    function wake() { if (!st.raf && !st.dead) st.raf = requestAnimationFrame(loop); }
-
-    function onDown() {
-      if (reduce) return;
-      var t = now();
-      st.pokedAt = t;
-      st.pokes = st.pokes.filter(function (p) { return t - p <= 0.8; });
-      st.pokes.push(t);
-      if (st.pokes.length >= 3) { st.pokes = []; st.spunAt = t; }
-      wake();
-    }
-    canvas.addEventListener('pointerdown', onDown);
-
-    var io = null;
-    if ('IntersectionObserver' in root) {
-      io = new IntersectionObserver(function (es) {
-        es.forEach(function (e) {
-          st.on = e.isIntersecting;
-          // 完成の演技は、半分以上見えたときに一度だけ
-          if (wantsDone && !st.played && e.intersectionRatio >= 0.5) { st.played = true; st.doneAt = now(); }
-          if (st.on) wake();
-        });
-      }, { threshold: [0, 0.5] });
-      io.observe(canvas);
-    } else {
-      st.on = true;
-    }
-    document.addEventListener('visibilitychange', wake);
-    frame();
-    wake();
-
-    return {
-      destroy: function () {
-        st.dead = true;
-        if (st.raf) cancelAnimationFrame(st.raf);
-        if (io) io.disconnect();
-        canvas.removeEventListener('pointerdown', onDown);
-        document.removeEventListener('visibilitychange', wake);
-      }
-    };
-  }
-
-  function mountAll(selector) {
-    return Array.prototype.map.call(document.querySelectorAll(selector), function (c) { return mount(c); });
-  }
-
-  root.Hikari = { version: '1.1.0', draw: draw, outline: outline, mount: mount, mountAll: mountAll, blinkAt: blinkAt, colors: C };
-})(typeof window !== 'undefined' ? window : this);
-Hikari.mountAll('canvas.torun');
+  // 左の行き先（広い画面）: いま読んでいる分類に印を付ける
+  const links=[...document.querySelectorAll('.faq-page .toc a')].map(a=>[a,document.getElementById(a.hash.slice(1))]).filter(x=>x[1]);
+  if(links.length){let q=0;const mark=()=>{q=0;let now=links[0];for(const x of links)if(x[1].getBoundingClientRect().top<innerHeight*.35)now=x;links.forEach(x=>x===now?x[0].setAttribute('aria-current','true'):x[0].removeAttribute('aria-current'))};addEventListener('scroll',()=>{q||(q=requestAnimationFrame(mark))},{passive:true});mark()}
+  // 紹介文のコピー（プレスキット）
+  document.querySelectorAll('.blurb').forEach(box=>{
+    if(!navigator.clipboard)return;const b=document.createElement('button'),name=box.querySelector('h3').textContent;b.type='button';b.className='copy';b.textContent='コピー';b.setAttribute('aria-label',name+'をコピー');
+    b.onclick=()=>navigator.clipboard.writeText(box.querySelector('p').textContent).then(()=>{b.textContent='コピーしました';setTimeout(()=>{b.textContent='コピー'},2000)}).catch(()=>{});box.append(b);
+  });
+  // 動画: 見えている間だけ流す。動きを減らす設定では止まった絵のまま、ボタンを押したときだけ流す
+  document.querySelectorAll('[data-videos]').forEach(box=>{
+    const vs=[...box.querySelectorAll('video')],b=box.querySelector('button');let on=anim,near=!('IntersectionObserver' in window);
+    const go=()=>{vs.forEach(v=>{on&&near?v.play().catch(e=>{if(on&&e.name==='NotAllowedError'){on=false;go()}}):v.pause()});b.querySelector('[data-pause]').toggleAttribute('hidden',!on);b.querySelector('[data-play]').toggleAttribute('hidden',on);b.setAttribute('aria-label',on?'動画を止める':'動画を再生')};
+    vs.forEach(v=>v.addEventListener('playing',()=>v.classList.add('on')));
+    b.hidden=false;b.onclick=()=>{on=!on;go()};
+    if(!near)new IntersectionObserver(e=>{near=e[0].isIntersecting;go()},{threshold:.25}).observe(box);
+    go();
+  });
+  if(anim){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.1});document.querySelectorAll('.rv').forEach(el=>io.observe(el))}
+})();
 </script>
+
 </body>
 </html>

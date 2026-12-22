@@ -7,7 +7,7 @@
 <meta name="description" content="トルット（TORUTTO）のプライバシーポリシーです。">
 <link rel="canonical" href="https://torutto.github.io/privacy/">
 <meta name="color-scheme" content="light">
-<meta name="theme-color" content="#E8E8EA">
+<meta name="theme-color" content="#FBF8F4">
 <meta name="format-detection" content="telephone=no">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta property="og:type" content="website">
@@ -24,15 +24,19 @@
 <link rel="icon" href="../favicon.svg?v=c53edf8c" type="image/svg+xml">
 <link rel="icon" href="../favicon-32.png?v=c53edf8c" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=c53edf8c">
-<link rel="preload" href="../fonts/MPLUSRounded1c-Regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../fonts/MPLUSRounded1c-Black.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=ea179dc8">
+<link rel="preload" href="../fonts/site-Medium.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/site-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/site-Black.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=832adbcb">
 </head>
 <body>
+<script>
+if(!window.TORUTTO_STILL&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window)document.documentElement.classList.add('anim');
+</script>
 <a class="skip-link" href="#main">本文へ移動</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="../"><img class="brand-wordmark" src="../assets/wordmark.svg?v=c53edf8c" width="1452" height="232" alt="TORUTTO"></a>
+    <a class="brand" href="../"><picture><source type="image/avif" srcset="../media/slot-top-icon-256.avif 256w" sizes="42px"><img class="media" src="../media/slot-top-icon-256.jpg" srcset="../media/slot-top-icon-256.jpg 256w" sizes="42px" width="256" height="256" alt="" fetchpriority="high" decoding="async"></picture><b>TORUTTO<small>トルット</small></b></a>
     <nav class="site-nav" aria-label="おもな案内">
       <ul>
         <li><a href="../plus/">TORUTTO+</a></li>
@@ -42,23 +46,23 @@
   </div>
 </header>
 <main id="main">
-<article class="wrap narrow prose legal">
+<article class="wrap prose">
   <h1>プライバシーポリシー</h1>
 <p>施行日: 2026年12月1日<br>運営者: Junpei Hamada（個人で開発・運営しています）</p>
 <p>このポリシーは、iPhoneアプリ「TORUTTO（トルット）」（以下「アプリ」）と、公式サイト、サポートのメールで、あなたの情報をどう扱うかを説明するものです。</p>
 <h2 id="s-1">3行でいうと</h2>
 <ol><li>撮った動画はこのiPhoneの中だけに保存されます。音声・コメント・字幕も端末内だけで扱い、運営者のもとへ届くことはありません。</li><li>アカウント登録、広告、利用状況を追いかける仕組み（トラッキング）、分析ツールは一切ありません。</li><li>運営者が受け取るのは、あなたがサポートへメールで送ってくれた内容だけです。返信と不具合の調査のためだけに使います。</li></ol>
 <p>ただし「何もiPhoneの外へ出ない」わけではありません。場所の名前や天気を映像に載せる設定をオンにしたときの問い合わせ、App Storeでの購入など、<strong>Appleのサービス</strong>がかかわる部分があります。また、「高精度の字幕」を有効にするときは、文字起こしのモデルを<strong>Hugging Face</strong>から受け取ります。初めて使うときのテーマ「スタンダード」が映像に載せるのは、はじめは日付だけです。場所の名前と天気は、自分でオンにしたときだけ載ります。テーマ「フィルム」「旅のしおり」を選ぶと両方が、「記録」「映画」を選ぶと場所の名前が、はじめからオンになります。下の「Appleが扱う情報」と「Hugging Faceから受け取るもの」に正直に書きました。</p>
-<h2 id="s-2">アプリが外部へ送らないもの</h2>
+<h2 id="s-2">アプリが<wbr>外部へ<wbr>送らないもの</h2>
 <p>アプリには、運営者のサーバーへ情報を送る仕組みがありません。運営者はサーバーを持たず、文字起こしなどを外部のAIサービスに任せることもしていません。次のものは、運営者が見ることも受け取ることもできません。</p>
 <ul><li>撮影したクリップ、取り込んだ動画、完成した動画</li><li>動画の音声、あとから録ったナレーション</li><li>入力したコメント、字幕の文字、タイトル</li><li>顔を隠すための解析結果</li><li>撮影した日時と場所</li><li>ヘルスケアから読み取った記録</li><li>アプリの設定や、利用状況の記録</li></ul>
-<h2 id="s-3">iPhoneの中で行う処理</h2>
+<h2 id="s-3">iPhoneの<wbr>中で<wbr>行う処理</h2>
 <p>次の処理は、すべてあなたのiPhoneの中で行います。結果もiPhoneの中にだけ保存されます。</p>
 <ul><li><strong>字幕の文字起こし:</strong> 動画の音声を、iPhoneに入っている音声認識の仕組みで文字にします。音声も文字も外へ送りません。はじめて使うときなどに、iPhoneが日本語の認識用データをAppleから取り込むことがあります（あなたの音声が送られるわけではありません）。設定で「高精度の字幕」を有効にしたときは、Hugging Faceから受け取った文字起こしのモデルを使い、これもiPhoneの中で文字にします。</li><li><strong>顔を隠す:</strong> 動画に映った顔の位置を、iPhoneの中で見つけてぼかします。隠さない顔を人ごとに選べるよう、見つけた顔を人ごとの丸にまとめるときは、iPhoneの中で顔の特徴を計算して見比べます。この特徴は見比べるあいだだけメモリに置き、ファイルには保存せず、iPhoneの外へも送りません。丸に表示する顔の小さな画像も、その画面を開いているあいだだけメモリに置きます。誰の顔かを名前や本人と結び付けることもしません。あとに残るのは、どの顔を隠さないかという選択だけです。</li><li><strong>音の解析:</strong> 話している場面でBGMを下げるために、音の大きさをiPhoneの中で調べます。</li><li><strong>お知らせ（通知）:</strong> 書き出しが完了したときなどのお知らせは、iPhoneの中で出しています。通知のために外へ情報を送ることはありません。</li><li><strong>ヘルスケアの記録を映像に載せる:</strong> テーマ「スタンダード」の「載せる情報」で歩数・睡眠・ワークアウトを（「旅のしおり」では歩数を）載せるようにしたときだけ、使う動画を撮った日の記録をiPhoneのヘルスケアから読み取ります。読むのは、iPhoneやApple Watchなどが自動で記録したもの（歩数と歩いた距離、眠った長さと起きた時刻、ワークアウトの種類・距離・時間・消費カロリー・平均心拍）だけです。気分のように自分で入力する記録は読みません。歩数をオンにしているときは、読み取れるかを確かめるため、直近7日に歩数の記録があるかも見ます（この確認の結果は保存しません）。読み取った値は映像に載せる文字に変換し、その一本を書き出すための記録と完成した動画にだけ入れます。クリップには保存せず、アプリからiPhoneの外へ送ることもありません。ヘルスケアの記録を載せた完成動画と書き出しの記録は、iPhoneのiCloudバックアップに含めません。映像に載せる以外の目的（広告など）には使わず、ヘルスケアへ書き込むこともしません。どのテーマも、はじめはヘルスケアの記録を載せません。完成した動画を写真アプリへ保存すると、映像に載せた値も写真アプリの動画に残り、iCloud写真をオンにしていればAppleの仕組みで同期されます。完成した動画を人に渡すと、映像に載せた値も相手に見えます。</li></ul>
-<h2 id="s-4">使う権限と、その使い道</h2>
+<h2 id="s-4">使う権限と、<wbr>その<wbr>使い道</h2>
 <p>アプリは、次の権限を、使う場面になってからあなたに確認します（モーションだけは、iPhoneが確認の画面を出しません）。許可しなくても、その権限が要らない機能は使えます。あとからiPhoneの「設定」＞「アプリ」＞「トルット」で、いつでも変更できます。アプリの「設定」＞「アクセスの許可」から、先に自分で許可することもできます。</p>
-<div class="table-scroll"><table><thead><tr><th scope="col">権限</th><th scope="col">確認するとき</th><th scope="col">使い道</th></tr></thead><tbody><tr><td>カメラ</td><td>はじめに撮影画面を使うとき</td><td>Vlogの動画を撮って、iPhoneの中に保存するため</td></tr><tr><td>マイク</td><td>はじめて録画を始めるとき、または、はじめてナレーション（あとから足す声）を録るとき</td><td>動画の音声と、あとから足すナレーションを記録するため（許可しなくても、音なしで撮れます）</td></tr><tr><td>写真（読み取り）</td><td>写真アプリから動画を取り込むとき、設定で写真アプリの「新しい動画」をVlogタブに出すようにしたとき、または写真アプリにコピーを保存したクリップを削除するとき</td><td>写真アプリの動画を、クリップとして取り込むため。クリップを削除するときに、トルットが写真アプリへ保存したコピーも一緒に削除できるようにするため（削除する前にiPhoneが確認します）</td></tr><tr><td>写真（追加だけ）</td><td>はじめて書き出しを始めたとき（完成動画の自動保存をオフにしているときは、はじめて写真アプリへ保存するとき）、または撮影したクリップを写真アプリにも保存する設定をオンにしたとき</td><td>完成したVlogや撮影したクリップを、写真アプリへ保存するため</td></tr><tr><td>位置情報（使用中のみ）</td><td>最初の1本を撮り終えたとき（先に動画を取り込んでいれば、次にカメラを開いたとき）に一度だけ。非表示エリアを決めるときにも確認します</td><td>撮った動画に、写真アプリと同じように撮影場所を記録するため。映像に場所の名前や天気を載せる設定をオンにしたときは、それを調べるためにも、記録した撮影場所を使います（下の「Appleが扱う情報」）。非表示エリアを決めるときは、今いる場所を中心にするためにも使います</td></tr><tr><td>モーション</td><td>確認の画面は出ません</td><td>撮影のときに、iPhoneが水平かどうかを確かめるため</td></tr><tr><td>通知</td><td>はじめて書き出しを始めるとき、または設定で通知をオンにしたとき</td><td>書き出しが完了したことなどを、お知らせするため</td></tr><tr><td>ヘルスケア（読み取りだけ）</td><td>テーマ「スタンダード」の「載せる情報」で歩数・睡眠・ワークアウトを（「旅のしおり」では歩数を）はじめて載せるようにしたとき</td><td>歩数・睡眠・ワークアウトの記録を、完成するVlogの映像に文字で載せるため。確認するのは、オンにした項目に必要な種類だけです</td></tr></tbody></table></div>
-<h2 id="s-5">Appleが扱う情報</h2>
+<div class="table-scroll"><table><thead><tr><th scope="col">権限</th><th scope="col">確認するとき</th><th scope="col">使い道</th></tr></thead><tbody><tr><td class="bold">カメラ</td><td>はじめに<wbr>撮影画面を<wbr>使うとき</td><td>Vlogの<wbr>動画を<wbr>撮って、<wbr>iPhoneの<wbr>中に<wbr>保存するため</td></tr><tr><td class="bold">マイク</td><td>はじめて<wbr>録画を<wbr>始めるとき、<wbr>または、<wbr>はじめて<wbr>ナレーション<wbr>（あとから足す声）<wbr>を<wbr>録るとき</td><td>動画の<wbr>音声と、<wbr>あとから足すナレーションを<wbr>記録するため<wbr>（許可しなくても、<wbr>音なしで<wbr>撮れます）</td></tr><tr><td class="bold">写真<wbr>（読み取り）</td><td>写真アプリから動画を<wbr>取り込むとき、<wbr>設定で<wbr>写真アプリの<wbr>「新しい動画」を<wbr>Vlogタブに<wbr>出すようにしたとき、<wbr>または<wbr>写真アプリに<wbr>コピーを<wbr>保存した<wbr>クリップを<wbr>削除するとき</td><td>写真アプリの<wbr>動画を、<wbr>クリップとして<wbr>取り込むため。<wbr>クリップを<wbr>削除するときに、<wbr>トルットが<wbr>写真アプリへ<wbr>保存した<wbr>コピーも<wbr>一緒に<wbr>削除できるように<wbr>するため<wbr>（削除する前に<wbr>iPhoneが<wbr>確認します）</td></tr><tr><td class="bold">写真<wbr>（追加だけ）</td><td>はじめて<wbr>書き出しを<wbr>始めたとき<wbr>（完成動画の<wbr>自動保存を<wbr>オフにしているときは、<wbr>はじめて<wbr>写真アプリへ<wbr>保存するとき）、<wbr>または<wbr>撮影した<wbr>クリップを<wbr>写真アプリにも<wbr>保存する設定を<wbr>オンにしたとき</td><td>完成した<wbr>Vlogや撮影した<wbr>クリップを、<wbr>写真アプリへ<wbr>保存するため</td></tr><tr><td class="bold">位置情報<wbr>（使用中のみ）</td><td>最初の<wbr>1本を<wbr>撮り終えたとき<wbr>（先に<wbr>動画を<wbr>取り込んでいれば、<wbr>次に<wbr>カメラを<wbr>開いたとき）<wbr>に<wbr>一度だけ。<wbr>非表示エリアを<wbr>決めるときにも<wbr>確認します</td><td>撮った<wbr>動画に、<wbr>写真アプリと<wbr>同じように<wbr>撮影場所を<wbr>記録するため。<wbr>映像に<wbr>場所の<wbr>名前や天気を<wbr>載せる設定を<wbr>オンにしたときは、<wbr>それを<wbr>調べるためにも、<wbr>記録した<wbr>撮影場所を<wbr>使います<wbr>（下の<wbr>「Appleが<wbr>扱う情報」）。<wbr>非表示エリアを<wbr>決めるときは、<wbr>今いる場所を<wbr>中心に<wbr>するためにも<wbr>使います</td></tr><tr><td class="bold">モーション</td><td>確認の<wbr>画面は<wbr>出ません</td><td>撮影のときに、<wbr>iPhoneが<wbr>水平かどうかを<wbr>確かめるため</td></tr><tr><td class="bold">通知</td><td>はじめて<wbr>書き出しを<wbr>始めるとき、<wbr>または<wbr>設定で<wbr>通知を<wbr>オンにしたとき</td><td>書き出しが<wbr>完了したことなどを、<wbr>お知らせするため</td></tr><tr><td class="bold">ヘルスケア<wbr>（読み取りだけ）</td><td>テーマ<wbr>「スタンダード」の<wbr>「載せる情報」で<wbr>歩数・<wbr>睡眠・<wbr>ワークアウトを<wbr>（「旅のしおり」では<wbr>歩数を）<wbr>はじめて<wbr>載せるようにしたとき</td><td>歩数・<wbr>睡眠・<wbr>ワークアウトの<wbr>記録を、<wbr>完成するVlogの<wbr>映像に<wbr>文字で<wbr>載せるため。<wbr>確認するのは、<wbr>オンにした<wbr>項目に<wbr>必要な<wbr>種類だけです</td></tr></tbody></table></div>
+<h2 id="s-5">Appleが<wbr>扱う情報</h2>
 <p>アプリそのものは運営者へ情報を送りませんが、次の場面ではAppleのサービスがかかわります。これらの情報はAppleが扱い、Appleのプライバシーポリシーに従います。運営者があなた個人を特定できる形で受け取ることはありません。</p>
 <ul><li><strong>場所の名前の問い合わせ:</strong> 映像に場所の名前を載せる設定をオンにしているときだけ、撮影・取り込みした動画に位置情報があれば、アプリは「どの市区町村か」を調べるために、その<strong>座標をAppleの地図サービスへ問い合わせます</strong>。この設定は、テーマ「記録」「フィルム」「映画」「旅のしおり」でははじめからオンです。設定がオフのあいだは、座標をiPhoneの中のクリップに記録するだけで、問い合わせません。映像に出す名前の細かさ（町まで・市区町村・都道府県まで）は、同じ問い合わせの答えから作ります。細かさを変えても、問い合わせは増えません。家の近くなど「非表示エリア」で撮ったクリップや、自分で場所の名前を付けたクリップ・場所を出さないことにしたクリップも問い合わせません。送るのは座標だけで、動画・音声・コメントは送りません。答えはiPhoneの中のクリップに保存され、運営者には届きません。</li><li><strong>移動ルートの地図:</strong> 映像に移動ルートを載せる設定をオンにしているときだけ、Vlogを通して見るとき、書き出しを始めるとき、アプリがその準備をするときに、ルートの下に敷く地図画像を<strong>Appleの地図サービスから取得します</strong>。この設定は、はじめの設定ではオフです。そのとき送るのは、地図を描く範囲（緯度と経度で囲んだ四角）だけです。範囲はルートに描く撮影場所だけから決め、「非表示エリア」で撮ったクリップの場所は入れません。撮影場所の座標そのもの・撮影日時・動画・音声・コメントは送りません。取得した地図画像は、その一本を書き出すための記録と完成したVlogの映像に入ります。</li><li><strong>完成したVlogの地図:</strong> Vlogタブの「Vlog」を地図で見返すときは、画面に映す地図を<strong>Appleの地図サービスから読み込みます</strong>。そのとき、地図に映す範囲がAppleに伝わります。動画・音声・コメントは送りません。</li><li><strong>天気の問い合わせ:</strong> 映像に天気・気温を載せる設定をオンにしているときだけ、Vlogの画面を開いたとき、通して見るとき、書き出しを始めるときに、使う動画の撮影日時と、撮影場所をおよそ5km四方にぼかした位置を、<strong>Appleの天気サービス（WeatherKit）へ問い合わせます</strong>。この設定は、テーマ「フィルム」「旅のしおり」でははじめからオンです。一度取れた答えはアプリを開いているあいだ覚えておき、同じ問い合わせをくり返しません。「非表示エリア」で撮ったクリップも、同じようにぼかした位置で問い合わせます。正確な座標、動画・音声・コメントは送りません。天気の答えは、アプリを開いているあいだのメモリと、その一本を書き出すための記録にだけ入れてiPhoneの中で使い、クリップには保存しません。設定がオフのあいだは問い合わせません。</li><li><strong>App Storeと購入:</strong> アプリのダウンロード、TORUTTO+の購入・復元・返金は、Appleが扱います。運営者はあなたの名前、Apple Account、支払い方法を知りません。運営者が見るのは、Appleがまとめた売上の集計だけです。</li><li><strong>クラッシュなどの情報:</strong> iPhoneの「設定」＞「プライバシーとセキュリティ」＞「解析と改善」で「アプリデベロッパと共有」がオンのとき、アプリが突然終了した記録などをAppleが集め、個人が特定されない形で運営者に見せます。オフにすれば共有されません。詳しくは<a href="https://www.apple.com/legal/privacy/data/ja/app-analytics/">Appleの説明</a>をご覧ください。</li><li><strong>iPhoneのバックアップ:</strong> iCloudやパソコンでiPhoneのバックアップを取っている場合、アプリの中のデータもその仕組みで扱われることがあります。バックアップはあなたとAppleの管理のもとにあり、運営者は見られません。ただし、ヘルスケアの記録を載せた完成動画とその書き出しの記録は、バックアップに含めません。</li><li><strong>写真アプリとiCloud写真:</strong> はじめの設定では、完成したVlogを写真アプリにも保存します。この保存はアプリの「設定」＞「写真アプリ」にある「完成動画を写真アプリに自動保存」でオフにできます。iCloud写真をオンにしていると、写真アプリに保存した動画は、Appleの仕組みでiCloudへ同期されます。同期した動画はあなたとAppleの管理のもとにあり、運営者は見られません。</li><li><strong>同じApple Accountのほかの端末:</strong> 完成画面の「共有」でコピーする説明文には、コメントや場所の名前が入ることがあります。コピーした文はAppleの「ユニバーサルクリップボード」で、同じApple Accountの近くの端末でも貼り付けられることがあります。また、Macに「今日のVlog」のウィジェットを置くと、クリップの静止画がMacにも表示されます。</li></ul>
 <p>Appleのプライバシーポリシー: <a href="https://www.apple.com/jp/legal/privacy/"><a href="https://www.apple.com/jp/legal/privacy/">https://www.apple.com/jp/legal/privacy/</a></a></p>
@@ -67,9 +71,9 @@
 <p>Hugging Faceのプライバシーポリシー: <a href="https://huggingface.co/privacy"><a href="https://huggingface.co/privacy">https://huggingface.co/privacy</a></a></p>
 <h2 id="s-7">位置情報について</h2>
 <ul><li>位置情報を許可すると、撮った動画に撮影場所と、そのときの高度・速度が記録されます。iPhoneの「カメラ」アプリで撮った写真や動画と同じ仕組みです。位置情報の許可は、最初の1本を撮り終えたとき（先に動画を取り込んでいれば、次にカメラを開いたとき）に一度だけ確認します。あとから、アプリの設定の「位置情報」から許可することもできます。</li><li>アプリの設定の「撮影場所を記録」をオフにすると、これから撮る動画には記録しません。iPhoneの設定で位置情報を許可しなくても、撮影は続けられます。</li><li>完成した動画に場所の名前を文字で載せる機能があり、テーマ「記録」「フィルム」「映画」「旅のしおり」でははじめからオンです。名前の細かさは、「載せる情報」の「場所」の行から、町まで・市区町村・都道府県までを選べます（すべてのVlogで共通、初期値は市区町村）。家の近くなど出したくない場所は、アプリの「非表示エリア」で名前を出さないようにできます。</li><li><strong>動画を人に渡すときは注意してください。</strong> 撮影したクリップをそのまま写真アプリへ保存すると、撮影場所も一緒に保存されます（色を当てて保存したコピーには付きません）。完成したVlogには、自動保存でも手動保存でも撮影場所を付けません。写真アプリから動画を送ったり投稿したりすると、受け取った人が撮影場所を見られることがあります。</li><li>共有する前に場所を削除したいときは、写真アプリで場所を「位置情報なし」にしたり、共有画面の「オプション」で場所を含めないようにしたりできます。やり方は<a href="https://support.apple.com/ja-jp/guide/personal-safety/ips0d7a5df82/web">Appleの案内</a>をご覧ください。</li></ul>
-<h2 id="s-8">データの保管と削除</h2>
+<h2 id="s-8">データの<wbr>保管と<wbr>削除</h2>
 <ul><li>アプリの中のデータ（クリップ、コメント、設定など）は、このiPhoneの中だけに保存されます。</li><li>クリップを削除すると「最近削除した項目」へ移り、30日間は元に戻せます。すぐに容量を空けたいときは、そこから完全に削除できます。一時データ（キャッシュ）も、設定の「保存と容量」から整理できます。</li><li>アプリを削除すると、アプリの中のデータも削除されます。非表示エリアの設定だけはiPhoneの安全な保管場所（キーチェーン）に残ることがありますが、入れ直したあとの最初の起動で削除し、引き継ぎません。写真アプリへ保存した動画や、ほかのアプリへ送ったものは残ります。</li><li>運営者はあなたのデータを持っていないため、運営者の側から削除したり、取り出したりすることはできません。</li></ul>
-<h2 id="s-9">サポートへのお問い合わせ（メール）</h2>
+<h2 id="s-9">サポートへの<wbr>お問い合わせ<wbr>（メール）</h2>
 <p>運営者が個人情報を受け取るのは、あなたがサポートへメールを送ったときだけです。</p>
 <p><strong>受け取る情報:</strong> あなたのメールアドレス、メールに書かれた内容（お名前、お使いのiPhoneの機種、iOSとアプリのバージョン、困っていることなど）、添付していただいたもの。</p>
 <p><strong>使う目的:</strong> 次の目的だけに使います。</p>
@@ -78,44 +82,71 @@
 <p><strong>動画は送らなくて大丈夫です。</strong> 調査のために動画をお願いすることは、原則ありません。もし送っていただいた場合は、調査にだけ使い、調べ終わったら削除します。</p>
 <p><strong>保存する場所と期間:</strong> メールは、GoogleのGmail（運営会社はアメリカのGoogle LLC）に保存します。やり取りが終わってから1年たったメールは削除します。</p>
 <p><strong>第三者への提供:</strong> 法律で求められる場合を除き、あなたの同意なしに、ほかの人や会社へ渡すことはありません。不具合を記録するときは、名前、メールアドレス、動画の内容など、あなたが分かる情報を書き写しません。</p>
-<h2 id="s-10">個人情報保護法にもとづくお知らせ</h2>
+<h2 id="s-10">個人情報保護法に<wbr>もとづく<wbr>お知らせ</h2>
 <p>運営者は、サポートのメールで受け取った情報を、個人情報保護法に従って扱います。</p>
 <ul><li><strong>事業者の名前:</strong> Junpei Hamada（氏名の漢字表記は<a href="../tokushoho/">特定商取引法に基づく表記</a>のページに載せています）</li><li><strong>住所:</strong> ご請求があれば、遅滞なくメールでお知らせします。</li><li><strong>利用目的:</strong> 上の「使う目的」のとおりです。</li><li><strong>開示・訂正・削除・利用停止などの請求:</strong> 下のお問い合わせ先へメールでご連絡ください。ご本人であることを、やり取りしたメールアドレスなどで確かめたうえで対応します。手数料はいただきません。</li><li><strong>苦情や相談の窓口:</strong> 下のお問い合わせ先です。</li></ul>
-<h3 id="s-11">安全のための取り組み</h3>
+<h3 id="s-11">安全の<wbr>ための<wbr>取り組み</h3>
 <ul><li>扱いの方針を定め、このポリシーとして公開しています。</li><li>受け取ったメールを読むのは運営者1人だけです。</li><li>メールの保存期間を決め、期間を過ぎたものは削除します。</li><li>メールのアカウントには2段階認証を設定し、ほかの人が使えないようにしています。</li><li>メールを扱う機器には画面ロックをかけ、OSを最新に保っています。</li><li>メールはアメリカの事業者（Google LLC）のサービスに保存しています。アメリカの個人情報の保護の制度を確かめたうえで、上の取り組みを行っています。</li></ul>
-<h2 id="s-12">子どもの利用について</h2>
+<h2 id="s-12">子どもの<wbr>利用について</h2>
 <ul><li>アプリは、年齢を問わず使えるように作っています。子どもの情報を集める仕組みはありません。</li><li>未成年の方がTORUTTO+を購入するときは、保護者の方の同意を得てください。Appleの「承認と購入のリクエスト」などで、保護者の方が購入を管理できます。</li><li>未成年の方がサポートへメールを送るときは、保護者の方と一緒に送ってください。</li></ul>
-<h2 id="s-13">このポリシーの変更</h2>
+<h2 id="s-13">この<wbr>ポリシーの<wbr>変更</h2>
 <p>アプリの機能や法律が変わったときは、このポリシーを改定することがあります。大事な変更は、変更の前に公式サイトでお知らせします。変更後のポリシーは、公式サイトに載せた日から効力を持ちます。</p>
 <p>最新のポリシー: <a href="../privacy/"><a href="https://torutto.github.io/privacy/">https://torutto.github.io/privacy/</a></a></p>
 <h2 id="s-14">お問い合わせ先</h2>
 <p>Junpei Hamada（TORUTTOサポート）<br>メール: <a href="mailto:torutto.support@gmail.com">torutto.support@gmail.com</a></p>
 </article>
 </main>
-<footer class="site-footer">
-  <div class="wrap">
-    <nav aria-label="TORUTTOの公式アカウント">
-      <ul>
-        <li><a href="https://www.youtube.com/@torutto_app">YouTube</a></li>
-        <li><a href="https://x.com/torutto_app">X</a></li>
-        <li><a href="https://note.com/torutto">note</a></li>
-      </ul>
-    </nav>
-    <nav aria-label="サイトの案内">
-      <ul>
-        <li><a href="../">トップ</a></li>
-        <li><a href="../plus/">TORUTTO+</a></li>
-        <li><a href="../support/">サポート</a></li>
-        <li><a href="../privacy/" aria-current="page">プライバシーポリシー</a></li>
-        <li><a href="../terms/">利用規約</a></li>
-        <li><a href="../tokushoho/">特定商取引法に基づく表記</a></li>
-        <li><a href="../press/">プレスキット</a></li>
-      </ul>
-    </nav>
-    <p>Apple、iPhone、iPadは、米国および他の国々で登録されたApple Inc.の商標です。App StoreはApple Inc.のサービスマークです。</p>
-    <p>© 2026 TORUTTO</p>
-  </div>
-</footer>
+<footer><div class="wrap">
+  <nav aria-label="サイトの案内">
+    <a href="../support/">よくある質問</a>
+    <a href="../plus/">TORUTTO+</a>
+    <a href="../privacy/" aria-current="page">プライバシーポリシー</a>
+    <a href="../terms/">利用規約</a>
+    <a href="../tokushoho/">特定商取引法に基づく表記</a>
+    <a href="../press/">プレスキット</a>
+    <a href="https://x.com/torutto_app">X</a>
+    <a href="https://www.youtube.com/@torutto_app">YouTube</a>
+    <a href="https://note.com/torutto">note</a>
+  </nav>
+  <p>© Junpei Hamada</p>
+  <p class="tm">Apple、iPhone、iPadは、米国および他の国々で登録されたApple Inc.の商標です。App StoreはApple Inc.のサービスマークです。</p>
+</div></footer>
+<script>
+// トップ以外のページの動き。ビルドがページの最後に埋め込む
+(()=>{
+  const anim=document.documentElement.classList.contains('anim');
+  // よくある質問: 行き先（#q-3 など）の答えを開いてから、そこへ動かす
+  const faq=[...document.querySelectorAll('.faq details')],all=document.querySelector('.open-all button');
+  if(faq.length){
+    const show=()=>{const el=location.hash.length>1&&document.getElementById(decodeURIComponent(location.hash.slice(1))),d=el&&el.closest('details');if(d){d.open=true;d.scrollIntoView()}};
+    addEventListener('hashchange',show);show();
+    // 「すべて開く」。閉じた答えをページ内検索で見つけられないブラウザでも、開けば探せる
+    const label=()=>{all.textContent=faq.every(d=>d.open)?'質問をすべて閉じる':'質問をすべて開く'};
+    all.parentNode.hidden=false;label();
+    all.onclick=()=>{const open=!faq.every(d=>d.open);faq.forEach(d=>{d.open=open})};
+    faq.forEach(d=>d.addEventListener('toggle',label));
+    if(!('onbeforematch' in document.body))addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='f')faq.forEach(d=>{d.open=true})});
+  }
+  // 左の行き先（広い画面）: いま読んでいる分類に印を付ける
+  const links=[...document.querySelectorAll('.faq-page .toc a')].map(a=>[a,document.getElementById(a.hash.slice(1))]).filter(x=>x[1]);
+  if(links.length){let q=0;const mark=()=>{q=0;let now=links[0];for(const x of links)if(x[1].getBoundingClientRect().top<innerHeight*.35)now=x;links.forEach(x=>x===now?x[0].setAttribute('aria-current','true'):x[0].removeAttribute('aria-current'))};addEventListener('scroll',()=>{q||(q=requestAnimationFrame(mark))},{passive:true});mark()}
+  // 紹介文のコピー（プレスキット）
+  document.querySelectorAll('.blurb').forEach(box=>{
+    if(!navigator.clipboard)return;const b=document.createElement('button'),name=box.querySelector('h3').textContent;b.type='button';b.className='copy';b.textContent='コピー';b.setAttribute('aria-label',name+'をコピー');
+    b.onclick=()=>navigator.clipboard.writeText(box.querySelector('p').textContent).then(()=>{b.textContent='コピーしました';setTimeout(()=>{b.textContent='コピー'},2000)}).catch(()=>{});box.append(b);
+  });
+  // 動画: 見えている間だけ流す。動きを減らす設定では止まった絵のまま、ボタンを押したときだけ流す
+  document.querySelectorAll('[data-videos]').forEach(box=>{
+    const vs=[...box.querySelectorAll('video')],b=box.querySelector('button');let on=anim,near=!('IntersectionObserver' in window);
+    const go=()=>{vs.forEach(v=>{on&&near?v.play().catch(e=>{if(on&&e.name==='NotAllowedError'){on=false;go()}}):v.pause()});b.querySelector('[data-pause]').toggleAttribute('hidden',!on);b.querySelector('[data-play]').toggleAttribute('hidden',on);b.setAttribute('aria-label',on?'動画を止める':'動画を再生')};
+    vs.forEach(v=>v.addEventListener('playing',()=>v.classList.add('on')));
+    b.hidden=false;b.onclick=()=>{on=!on;go()};
+    if(!near)new IntersectionObserver(e=>{near=e[0].isIntersecting;go()},{threshold:.25}).observe(box);
+    go();
+  });
+  if(anim){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.1});document.querySelectorAll('.rv').forEach(el=>io.observe(el))}
+})();
+</script>
 
 </body>
 </html>

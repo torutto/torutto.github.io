@@ -7,7 +7,7 @@
 <meta name="description" content="トルット（TORUTTO）を紹介してくださる方のための、紹介文・基本情報・アイコン・ロゴ・映像の静止画です。">
 <link rel="canonical" href="https://torutto.github.io/press/">
 <meta name="color-scheme" content="light">
-<meta name="theme-color" content="#E8E8EA">
+<meta name="theme-color" content="#FBF8F4">
 <meta name="format-detection" content="telephone=no">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta property="og:type" content="website">
@@ -24,15 +24,19 @@
 <link rel="icon" href="../favicon.svg?v=c53edf8c" type="image/svg+xml">
 <link rel="icon" href="../favicon-32.png?v=c53edf8c" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=c53edf8c">
-<link rel="preload" href="../fonts/MPLUSRounded1c-Regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../fonts/MPLUSRounded1c-Black.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=ea179dc8">
+<link rel="preload" href="../fonts/site-Medium.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/site-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/site-Black.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=832adbcb">
 </head>
 <body>
+<script>
+if(!window.TORUTTO_STILL&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window)document.documentElement.classList.add('anim');
+</script>
 <a class="skip-link" href="#main">本文へ移動</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="../"><img class="brand-wordmark" src="../assets/wordmark.svg?v=c53edf8c" width="1452" height="232" alt="TORUTTO"></a>
+    <a class="brand" href="../"><picture><source type="image/avif" srcset="../media/slot-top-icon-256.avif 256w" sizes="42px"><img class="media" src="../media/slot-top-icon-256.jpg" srcset="../media/slot-top-icon-256.jpg 256w" sizes="42px" width="256" height="256" alt="" fetchpriority="high" decoding="async"></picture><b>TORUTTO<small>トルット</small></b></a>
     <nav class="site-nav" aria-label="おもな案内">
       <ul>
         <li><a href="../plus/">TORUTTO+</a></li>
@@ -42,119 +46,149 @@
   </div>
 </header>
 <main id="main">
-<section class="page-head" aria-labelledby="page-title">
-  <div class="wrap narrow">
-    <h1 id="page-title">プレスキット</h1>
-    <p class="lead">トルットを紹介してくださる方のための資料です。<wbr>ここにある文章と画像は、トルットの紹介のためにお使いいただけます。</p>
-    <p><a class="button" href="../press-kit.zip" download>資料をまとめてダウンロード（ZIP）</a></p>
+<section class="head" aria-labelledby="page-title">
+  <div class="wrap"><div class="head-in">
+    <div class="head-pic"><picture><source type="image/avif" srcset="../media/slot-torun-atelier-480.avif 480w, ../media/slot-torun-atelier-960.avif 960w, ../media/slot-torun-atelier-1440.avif 1440w, ../media/slot-torun-atelier-1512.avif 1512w" sizes="(min-width: 900px) 520px, 100vw"><img class="media" src="../media/slot-torun-atelier-960.jpg" srcset="../media/slot-torun-atelier-480.jpg 480w, ../media/slot-torun-atelier-960.jpg 960w, ../media/slot-torun-atelier-1440.jpg 1440w, ../media/slot-torun-atelier-1512.jpg 1512w" sizes="(min-width: 900px) 520px, 100vw" width="1512" height="1800" alt="アトリエの床に絵を並べて、選んでいるトルン" fetchpriority="high" decoding="async"></picture></div>
+    <div class="head-text">
+      <h1 id="page-title">プレスキット</h1>
+      <p class="sub">TORUTTO<wbr>（トルット）<wbr>を<wbr>紹介して<wbr>くださる方向けの<wbr>資料です。<wbr>この<wbr>ページの<wbr>文章と<wbr>画像は、<wbr>本アプリの<wbr>紹介に<wbr>お使いいただけます。</p>
+      <p><a class="cta" href="../press-kit.zip" download><span class="p">資料をまとめて</span><span class="p">ダウンロード<wbr>（ZIP）</span></a></p>
+    </div>
+  </div></div>
+</section>
+
+<div class="wrap"><nav class="toc" aria-label="このページの中身">
+  <ul><li><a href="#assets-title">アイコンと<wbr>ロゴ</a></li><li><a href="#screens-title">アプリの<wbr>画面</a></li><li><a href="#stills-title">映像の<wbr>静止画</a></li><li><a href="#intro-title">紹介文</a></li><li><a href="#facts-title">基本の<wbr>情報</a></li><li><a href="#press-contact-title">連絡先</a></li></ul>
+</nav></div>
+
+<section class="band" aria-labelledby="assets-title">
+  <div class="wrap">
+    <h2 id="assets-title">アイコンと<wbr>ロゴ</h2>
+    <p class="intro">色や縦横の<wbr>比率を<wbr>変えたり、<wbr>影を<wbr>付けたり、<wbr>傾けたりせずに<wbr>お使いください。</p>
+    <ul class="download-grid brand-grid"><li><div class="thumb icon"><img src="../press/torutto-icon-512.png" alt="" loading="lazy"></div><p class="label">アイコン</p><p class="links"><a href="../press/torutto-icon-1024.png" download aria-label="アイコン PNG 1024">PNG 1024</a><a href="../press/torutto-icon-512.png" download aria-label="アイコン PNG 512">PNG 512</a><a href="../press/torutto-icon.svg" download aria-label="アイコン SVG">SVG</a></p></li><li><div class="thumb light"><img src="../press/torutto-logo.svg" alt="" loading="lazy"></div><p class="label">ロゴ<wbr>（明るい地）</p><p class="links"><a href="../press/torutto-logo.png" download aria-label="ロゴ（明るい地） PNG">PNG</a><a href="../press/torutto-logo.svg" download aria-label="ロゴ（明るい地） SVG">SVG</a><a href="../press/torutto-logo.pdf" download aria-label="ロゴ（明るい地） PDF">PDF</a></p></li><li><div class="thumb dark"><img src="../press/torutto-logo-dark.svg" alt="" loading="lazy"></div><p class="label">ロゴ<wbr>（暗い地）</p><p class="links"><a href="../press/torutto-logo-dark.png" download aria-label="ロゴ（暗い地） PNG">PNG</a><a href="../press/torutto-logo-dark.svg" download aria-label="ロゴ（暗い地） SVG">SVG</a><a href="../press/torutto-logo-dark.pdf" download aria-label="ロゴ（暗い地） PDF">PDF</a></p></li><li><div class="thumb light"><img src="../press/torutto-plus-logo.svg" alt="" loading="lazy"></div><p class="label">TORUTTO+・<wbr>明るい背景用</p><p class="links"><a href="../press/torutto-plus-logo.png" download aria-label="TORUTTO+・明るい背景用 PNG">PNG</a><a href="../press/torutto-plus-logo.svg" download aria-label="TORUTTO+・明るい背景用 SVG">SVG</a><a href="../press/torutto-plus-logo.pdf" download aria-label="TORUTTO+・明るい背景用 PDF">PDF</a></p></li><li><div class="thumb dark"><img src="../press/torutto-plus-logo-dark.svg" alt="" loading="lazy"></div><p class="label">TORUTTO+・<wbr>暗い背景用</p><p class="links"><a href="../press/torutto-plus-logo-dark.png" download aria-label="TORUTTO+・暗い背景用 PNG">PNG</a><a href="../press/torutto-plus-logo-dark.svg" download aria-label="TORUTTO+・暗い背景用 SVG">SVG</a><a href="../press/torutto-plus-logo-dark.pdf" download aria-label="TORUTTO+・暗い背景用 PDF">PDF</a></p></li></ul>
   </div>
 </section>
 
-<section class="section" aria-labelledby="intro-title">
-  <div class="wrap narrow">
+<section class="band" aria-labelledby="screens-title">
+  <div class="wrap">
+    <h2 id="screens-title">アプリの<wbr>画面</h2>
+    <ul class="download-grid screens"><li><div class="phone"><picture><source type="image/avif" srcset="../media/slot-screen-capture-480.avif 480w, ../media/slot-screen-capture-960.avif 960w, ../media/slot-screen-capture-1179.avif 1179w" sizes="(min-width: 900px) 220px, 42vw"><img src="../media/slot-screen-capture-960.jpg" srcset="../media/slot-screen-capture-480.jpg 480w, ../media/slot-screen-capture-960.jpg 960w, ../media/slot-screen-capture-1179.jpg 1179w" sizes="(min-width: 900px) 220px, 42vw" width="1179" height="2556" alt="TORUTTOの撮影画面" loading="lazy" decoding="async"></picture></div><p class="label">撮影</p><p class="links"><a href="../press/torutto-screen-capture.png" download aria-label="撮影 PNG">PNG</a></p></li><li><div class="phone"><picture><source type="image/avif" srcset="../media/slot-screen-adjust-480.avif 480w, ../media/slot-screen-adjust-960.avif 960w, ../media/slot-screen-adjust-1179.avif 1179w" sizes="(min-width: 900px) 220px, 42vw"><img src="../media/slot-screen-adjust-960.jpg" srcset="../media/slot-screen-adjust-480.jpg 480w, ../media/slot-screen-adjust-960.jpg 960w, ../media/slot-screen-adjust-1179.jpg 1179w" sizes="(min-width: 900px) 220px, 42vw" width="1179" height="2556" alt="TORUTTOで、撮った順に並んだクリップに日付と場所の札とコメントがのった画面" loading="lazy" decoding="async"></picture></div><p class="label">調整</p><p class="links"><a href="../press/torutto-screen-adjust.png" download aria-label="調整 PNG">PNG</a></p></li><li><div class="phone"><picture><source type="image/avif" srcset="../media/slot-screen-privacy-480.avif 480w, ../media/slot-screen-privacy-960.avif 960w, ../media/slot-screen-privacy-1179.avif 1179w" sizes="(min-width: 900px) 220px, 42vw"><img src="../media/slot-screen-privacy-960.jpg" srcset="../media/slot-screen-privacy-480.jpg 480w, ../media/slot-screen-privacy-960.jpg 960w, ../media/slot-screen-privacy-1179.jpg 1179w" sizes="(min-width: 900px) 220px, 42vw" width="1179" height="2556" alt="TORUTTOで映り込みを隠す画面。範囲を指で囲み、すりガラスかモザイクを選ぶ。顔を自動で隠すこともできる" loading="lazy" decoding="async"></picture></div><p class="label">映り込みを<wbr>隠す</p><p class="links"><a href="../press/torutto-screen-privacy.png" download aria-label="映り込みを隠す PNG">PNG</a></p></li><li><div class="phone"><picture><source type="image/avif" srcset="../media/slot-screen-import-480.avif 480w, ../media/slot-screen-import-960.avif 960w, ../media/slot-screen-import-1179.avif 1179w" sizes="(min-width: 900px) 220px, 42vw"><img src="../media/slot-screen-import-960.jpg" srcset="../media/slot-screen-import-480.jpg 480w, ../media/slot-screen-import-960.jpg 960w, ../media/slot-screen-import-1179.jpg 1179w" sizes="(min-width: 900px) 220px, 42vw" width="1179" height="2556" alt="TORUTTOで写真アプリの動画を取り込む画面" loading="lazy" decoding="async"></picture></div><p class="label">取り込み</p><p class="links"><a href="../press/torutto-screen-import.png" download aria-label="取り込み PNG">PNG</a></p></li></ul>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="stills-title">
+  <div class="wrap">
+    <h2 id="stills-title">映像の<wbr>静止画</h2>
+    <p class="intro">開発者が<wbr>撮った<wbr>映像から書き出した<wbr>静止画です<wbr>（1920×1080）。</p>
+    <ul class="download-grid stills"><li><div class="media"><picture><source type="image/avif" srcset="../media/sakura-480.avif 480w, ../media/sakura-960.avif 960w, ../media/sakura-1440.avif 1440w, ../media/sakura-1920.avif 1920w" sizes="(min-width: 900px) 360px, 45vw"><img src="../media/sakura-960.jpg" srcset="../media/sakura-480.jpg 480w, ../media/sakura-960.jpg 960w, ../media/sakura-1440.jpg 1440w, ../media/sakura-1920.jpg 1920w" sizes="(min-width: 900px) 360px, 45vw" width="1920" height="1080" alt="" loading="lazy" decoding="async"></picture></div><p class="label">青空に<wbr>咲く桜</p><p class="links"><a href="../press/torutto-still-01.jpg" download aria-label="青空に咲く桜 JPEG 1920×1080">JPEG 1920×1080</a></p></li><li><div class="media"><picture><source type="image/avif" srcset="../media/lake-480.avif 480w, ../media/lake-960.avif 960w, ../media/lake-1440.avif 1440w, ../media/lake-1920.avif 1920w" sizes="(min-width: 900px) 360px, 45vw"><img src="../media/lake-960.jpg" srcset="../media/lake-480.jpg 480w, ../media/lake-960.jpg 960w, ../media/lake-1440.jpg 1440w, ../media/lake-1920.jpg 1920w" sizes="(min-width: 900px) 360px, 45vw" width="1920" height="1080" alt="" loading="lazy" decoding="async"></picture></div><p class="label">晴れた<wbr>湖のほとりに<wbr>並ぶ、<wbr>水色の<wbr>貸しボート</p><p class="links"><a href="../press/torutto-still-02.jpg" download aria-label="晴れた湖のほとりに並ぶ、水色の貸しボート JPEG 1920×1080">JPEG 1920×1080</a></p></li><li><div class="media"><picture><source type="image/avif" srcset="../media/sunset-480.avif 480w, ../media/sunset-960.avif 960w, ../media/sunset-1440.avif 1440w, ../media/sunset-1920.avif 1920w" sizes="(min-width: 900px) 360px, 45vw"><img src="../media/sunset-960.jpg" srcset="../media/sunset-480.jpg 480w, ../media/sunset-960.jpg 960w, ../media/sunset-1440.jpg 1440w, ../media/sunset-1920.jpg 1920w" sizes="(min-width: 900px) 360px, 45vw" width="1920" height="1080" alt="" loading="lazy" decoding="async"></picture></div><p class="label">街の<wbr>夕焼けと、<wbr>明かりのついた<wbr>建物</p><p class="links"><a href="../press/torutto-still-03.jpg" download aria-label="街の夕焼けと、明かりのついた建物 JPEG 1920×1080">JPEG 1920×1080</a></p></li><li><div class="media"><picture><source type="image/avif" srcset="../media/cat-480.avif 480w, ../media/cat-960.avif 960w, ../media/cat-1440.avif 1440w, ../media/cat-1920.avif 1920w" sizes="(min-width: 900px) 360px, 45vw"><img src="../media/cat-960.jpg" srcset="../media/cat-480.jpg 480w, ../media/cat-960.jpg 960w, ../media/cat-1440.jpg 1440w, ../media/cat-1920.jpg 1920w" sizes="(min-width: 900px) 360px, 45vw" width="1920" height="1080" alt="" loading="lazy" decoding="async"></picture></div><p class="label">なでられて<wbr>目を<wbr>細める猫</p><p class="links"><a href="../press/torutto-still-04.jpg" download aria-label="なでられて目を細める猫 JPEG 1920×1080">JPEG 1920×1080</a></p></li><li><div class="media"><picture><source type="image/avif" srcset="../media/gohan-480.avif 480w, ../media/gohan-960.avif 960w, ../media/gohan-1440.avif 1440w, ../media/gohan-1920.avif 1920w" sizes="(min-width: 900px) 360px, 45vw"><img src="../media/gohan-960.jpg" srcset="../media/gohan-480.jpg 480w, ../media/gohan-960.jpg 960w, ../media/gohan-1440.jpg 1440w, ../media/gohan-1920.jpg 1920w" sizes="(min-width: 900px) 360px, 45vw" width="1920" height="1080" alt="" loading="lazy" decoding="async"></picture></div><p class="label">器に<wbr>盛られた、<wbr>卵とじのかつ丼</p><p class="links"><a href="../press/torutto-still-05.jpg" download aria-label="器に盛られた、卵とじのかつ丼 JPEG 1920×1080">JPEG 1920×1080</a></p></li><li><div class="media"><picture><source type="image/avif" srcset="../media/river-480.avif 480w, ../media/river-960.avif 960w, ../media/river-1440.avif 1440w, ../media/river-1920.avif 1920w" sizes="(min-width: 900px) 360px, 45vw"><img src="../media/river-960.jpg" srcset="../media/river-480.jpg 480w, ../media/river-960.jpg 960w, ../media/river-1440.jpg 1440w, ../media/river-1920.jpg 1920w" sizes="(min-width: 900px) 360px, 45vw" width="1920" height="1080" alt="" loading="lazy" decoding="async"></picture></div><p class="label">晴れた<wbr>日の<wbr>川辺</p><p class="links"><a href="../press/torutto-still-06.jpg" download aria-label="晴れた日の川辺 JPEG 1920×1080">JPEG 1920×1080</a></p></li></ul>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="intro-title">
+  <div class="wrap">
     <h2 id="intro-title">紹介文</h2>
+    <div class="blurbs">
     <div class="blurb">
       <h3>ひとこと</h3>
-      <p>撮るだけで、見返したくなる一本のVlogに。</p>
+      <p>撮るだけで<wbr>Vlogになるカメラアプリ。</p>
     </div>
     <div class="blurb">
       <h3>一文</h3>
-      <p>TORUTTO（トルット）は、長回しもショートも撮った順のまま、オープニングからエンディングまで入った一本のVlogに仕上げるiPhoneのカメラアプリです。</p>
+      <p>TORUTTO<wbr>（トルット）<wbr>は、<wbr>撮った<wbr>動画が<wbr>撮影順に<wbr>自動でつながり、<wbr>オープニングからエンディングまで<wbr>入った<wbr>一本の<wbr>VlogになるiPhoneカメラアプリです。</p>
     </div>
     <div class="blurb">
       <h3>100字</h3>
-      <p>TORUTTO（トルット）は、撮った順のまま横でも縦でも一本のVlogに仕上げるiPhoneのカメラアプリです。テーマを選ぶだけで仕上がりがそろい、無料でも1080p・10分までの一本をロゴなしで書き出せます。</p>
+      <p>TORUTTO<wbr>（トルット）<wbr>は、<wbr>撮った<wbr>動画が<wbr>順番につながり、<wbr>横・<wbr>縦の<wbr>VlogになるiPhoneカメラアプリです。<wbr>テーマを<wbr>選ぶだけで<wbr>見た<wbr>目がそろい、<wbr>無料でも<wbr>1080p・<wbr>10分まで<wbr>ロゴなしで<wbr>書き出せます。</p>
     </div>
     <div class="blurb">
       <h3>300字</h3>
-      <p>TORUTTO（トルット）は、日常Vlogを残したいのに、編集が面倒で続かなかった人のためのiPhoneカメラアプリです。横に持てば横16:9、縦に持てば縦9:16で撮影でき、書き出しの画面比率も横・縦から選べます。長回しは止めるまで、ショートは3・5・10・15秒で軽快に撮れ、撮った順のまま色と文字と音を重ねた一本のVlogに仕上がります。テーマは5種類、標準のほかに7つの色、さらにフィルム表現も用意しました。元のクリップは書き換えません。撮った動画はこのiPhoneの中だけに保存され、字幕も顔解析も端末内で完結。アカウント登録も広告もなく、無料でも1080p・10分までロゴなしで書き出せます。</p>
+      <p>TORUTTO<wbr>（トルット）<wbr>は、<wbr>編集が<wbr>面倒で<wbr>日常Vlogが<wbr>続かなかった<wbr>人向けの<wbr>iPhoneカメラアプリです。<wbr>撮った<wbr>動画は<wbr>撮影順に<wbr>自動でつながり、<wbr>5種類の<wbr>テーマを<wbr>選ぶと<wbr>文字や動き、<wbr>オープニングからエンディングまでそろいます。<wbr>長回し<wbr>（止めるまで<wbr>録画）<wbr>と<wbr>ショート<wbr>（3・<wbr>5・<wbr>10・<wbr>15秒）<wbr>で<wbr>撮れ、<wbr>横16:9・<wbr>縦9:16の<wbr>撮影と<wbr>横・<wbr>縦の<wbr>書き出しに<wbr>対応します。<wbr>標準のほか7つの<wbr>色と<wbr>フィルム表現が<wbr>使え、<wbr>音も<wbr>重ねられます。<wbr>元の<wbr>動画は<wbr>書き換えません。<wbr>撮った<wbr>動画は<wbr>iPhoneの<wbr>中だけに<wbr>保存され、<wbr>字幕作成や顔解析も<wbr>端末内で<wbr>完結します。<wbr>アカウント登録や広告はなく、<wbr>無料でも<wbr>1080p・<wbr>10分まで<wbr>ロゴなしで<wbr>書き出せます。</p>
+    </div>
     </div>
   </div>
 </section>
 
-<section class="section" aria-labelledby="facts-title">
-  <div class="wrap narrow">
-    <h2 id="facts-title">基本の情報</h2>
+<section class="band" aria-labelledby="facts-title">
+  <div class="wrap">
+    <h2 id="facts-title">基本の<wbr>情報</h2>
     <dl class="facts">
-      <div><dt>名前</dt><dd>TORUTTO（トルット）</dd></div>
-      <div><dt>種類</dt><dd>iPhoneのカメラアプリ（横・縦のVlog）</dd></div>
-      <div><dt>撮り方</dt><dd>長回し（止めるまで録画）と、ショート（3・5・10・15秒で自動停止）の2つの撮影モード</dd></div>
-      <div><dt>対応</dt><dd>iOS 26以上のiPhone</dd></div>
-      <div><dt>配信</dt><dd>日本のApp Store</dd></div>
-      <div><dt>言語</dt><dd>日本語・英語（iPhoneの言語が日本語なら日本語、それ以外は英語）</dd></div>
-      <div><dt>価格</dt><dd>本体は無料。TORUTTO+（買い切り）は<span class="nowrap">980円</span></dd></div>
-      <div><dt>無料でできること</dt><dd>撮影から書き出し・完成まで全部。1080p・10分までの書き出し。完成動画にロゴは入りません</dd></div>
-      <div><dt>テーマ</dt><dd>スタンダード・記録・フィルム・映画・旅のしおりの5種類。選ぶだけで、書体やラベルのスタイル、オープニングとエンディングの形が一度にそろいます（映画と旅のしおりはTORUTTO+）</dd></div>
-      <div><dt>色とフィルム表現</dt><dd>標準のほかに7つの色（青磁・常磐・若葉・黄昏・浅葱・翡翠・平成）、さらに8mm・16mm・35mm・65mmのフィルム表現。Apple Logのクリップにも対応しています</dd></div>
-      <div><dt>TORUTTO+で増えること</dt><dd>4Kでの書き出し、10分を超える書き出し（上限なし）、カスタムLUT（.cube）の読み込み、テーマ「映画」「旅のしおり」</dd></div>
-      <div><dt>プライバシー</dt><dd>アカウント登録なし。撮った動画はこのiPhoneの中だけに保存されます。広告・トラッキングなし</dd></div>
+      <div><dt>名前</dt><dd>TORUTTO<wbr>（トルット）</dd></div>
+      <div><dt>種類</dt><dd>iPhoneの<wbr>カメラアプリ<wbr>（横・<wbr>縦の<wbr>Vlog）</dd></div>
+      <div><dt>撮り方</dt><dd>長回し<wbr>（止めるまで<wbr>録画）<wbr>と<wbr>ショート<wbr>（3・<wbr>5・<wbr>10・<wbr>15秒で<wbr>自動停止）<wbr>の<wbr>2種類</dd></div>
+      <div><dt>対応</dt><dd>iOS 26以上の<wbr>iPhone</dd></div>
+      <div><dt>配信</dt><dd>日本の<wbr>App Store</dd></div>
+      <div><dt>言語</dt><dd>日本語・<wbr>英語<wbr>（iPhoneの<wbr>言語が<wbr>日本語なら日本語、<wbr>それ以外は<wbr>英語）</dd></div>
+      <div><dt>価格</dt><dd>本体は<wbr>無料<wbr>（月額なし）。<wbr>買い切り版<wbr>「TORUTTO+」は <span class="nowrap">980円</span></dd></div>
+      <div><dt>無料でできること</dt><dd>撮影から書き出しまで<wbr>全部。<wbr>1080p<wbr>（フルHD）<wbr>・<wbr>10分まで、<wbr>ロゴなしで<wbr>書き出せます</dd></div>
+      <div><dt>テーマ</dt><dd>「スタンダード」<wbr>「記録」<wbr>「フィルム」<wbr>「映画」<wbr>「旅のしおり」の<wbr>5種類。<wbr>選ぶだけで<wbr>書体やラベル、<wbr>オープニングと<wbr>エンディングがまとめて<wbr>決まります<wbr>（「映画」<wbr>「旅のしおり」は<wbr>TORUTTO+）</dd></div>
+      <div><dt>色と<wbr>フィルム表現</dt><dd>標準のほか7つの<wbr>色<wbr>（青磁・<wbr>常磐・<wbr>若葉・<wbr>黄昏・<wbr>浅葱・<wbr>翡翠・<wbr>平成）<wbr>と、<wbr>8mm・<wbr>16mm・<wbr>35mm・<wbr>65mmの<wbr>フィルム表現。<wbr>Apple Log<wbr>（色調整向けの<wbr>撮影形式）<wbr>の<wbr>動画にも<wbr>対応</dd></div>
+      <div><dt>TORUTTO+で<wbr>増えること</dt><dd>4Kでの<wbr>書き出し、<wbr>10分を<wbr>超える書き出し<wbr>（時間の<wbr>上限なし）、<wbr>自分の<wbr>LUT<wbr>（.cube形式の<wbr>色調整ファイル）<wbr>の<wbr>読み込み、<wbr>テーマ<wbr>「映画」<wbr>「旅のしおり」</dd></div>
+      <div><dt>プライバシー</dt><dd>アカウント登録なし。<wbr>撮った<wbr>動画は<wbr>iPhoneの<wbr>中だけに<wbr>保存。<wbr>広告やトラッキング<wbr>（行動追跡）<wbr>なし</dd></div>
       <div><dt>発売日</dt><dd>近日公開</dd></div>
       <div><dt>運営者</dt><dd>Junpei Hamada</dd></div>
     </dl>
   </div>
 </section>
 
-<section class="section" aria-labelledby="assets-title">
-  <div class="wrap">
-    <div class="narrow-left">
-      <h2 id="assets-title">アイコンとロゴ</h2>
-      <p>色や比率を変えたり、影をつけたり、傾けたりせずにお使いください。</p>
-    </div>
-    <ul class="download-grid icon-download"><li><div class="thumb light"><img src="../press/torutto-icon-512.png" alt="" loading="lazy"></div><p class="label">アイコン</p><p class="links"><a href="../press/torutto-icon-1024.png" download>PNG 1024</a><a href="../press/torutto-icon-512.png" download>PNG 512</a><a href="../press/torutto-icon.svg" download>SVG</a></p></li></ul><ul class="download-grid"><li><div class="thumb light logo"><img src="../press/torutto-logo.svg" alt="" loading="lazy"></div><p class="label">ロゴ（明るい地）</p><p class="links"><a href="../press/torutto-logo.svg" download>SVG</a><a href="../press/torutto-logo.png" download>PNG</a><a href="../press/torutto-logo.pdf" download>PDF</a></p></li><li><div class="thumb dark logo"><img src="../press/torutto-logo-dark.svg" alt="" loading="lazy"></div><p class="label">ロゴ（暗い地）</p><p class="links"><a href="../press/torutto-logo-dark.svg" download>SVG</a><a href="../press/torutto-logo-dark.png" download>PNG</a><a href="../press/torutto-logo-dark.pdf" download>PDF</a></p></li><li><div class="thumb light logo"><img src="../press/torutto-plus-logo.svg" alt="" loading="lazy"></div><p class="label">TORUTTO+・明るい背景用</p><p class="links"><a href="../press/torutto-plus-logo.svg" download>SVG</a><a href="../press/torutto-plus-logo.png" download>PNG</a><a href="../press/torutto-plus-logo.pdf" download>PDF</a></p></li><li><div class="thumb dark logo"><img src="../press/torutto-plus-logo-dark.svg" alt="" loading="lazy"></div><p class="label">TORUTTO+・暗い背景用</p><p class="links"><a href="../press/torutto-plus-logo-dark.svg" download>SVG</a><a href="../press/torutto-plus-logo-dark.png" download>PNG</a><a href="../press/torutto-plus-logo-dark.pdf" download>PDF</a></p></li></ul>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="stills-title">
-  <div class="wrap">
-    <div class="narrow-left">
-      <h2 id="stills-title">映像の静止画</h2>
-      <p>開発者が撮った映像から書き出した静止画です（1920×1080）。</p>
-    </div>
-    <ul class="download-grid"><li><div class="media"><picture><source type="image/avif" srcset="../media/sakura-480.avif 480w, ../media/sakura-960.avif 960w, ../media/sakura-1440.avif 1440w, ../media/sakura-1920.avif 1920w" sizes="(min-width: 1120px) 360px, (min-width: 720px) 45vw, 100vw"><img src="../media/sakura-960.jpg" srcset="../media/sakura-480.jpg 480w, ../media/sakura-960.jpg 960w, ../media/sakura-1440.jpg 1440w, ../media/sakura-1920.jpg 1920w" sizes="(min-width: 1120px) 360px, (min-width: 720px) 45vw, 100vw" width="1920" height="1080" alt="青空に咲く桜" loading="lazy" decoding="async"></picture></div><p class="links"><a href="../press/torutto-still-01.jpg" download>JPEG 1920×1080</a></p></li><li><div class="media"><picture><source type="image/avif" srcset="../media/lake-480.avif 480w, ../media/lake-960.avif 960w, ../media/lake-1440.avif 1440w, ../media/lake-1920.avif 1920w" sizes="(min-width: 1120px) 360px, (min-width: 720px) 45vw, 100vw"><img src="../media/lake-960.jpg" srcset="../media/lake-480.jpg 480w, ../media/lake-960.jpg 960w, ../media/lake-1440.jpg 1440w, ../media/lake-1920.jpg 1920w" sizes="(min-width: 1120px) 360px, (min-width: 720px) 45vw, 100vw" width="1920" height="1080" alt="晴れた湖のほとりに並ぶ、水色の貸しボート" loading="lazy" decoding="async"></picture></div><p class="links"><a href="../press/torutto-still-02.jpg" download>JPEG 1920×1080</a></p></li><li><div class="media"><picture><source type="image/avif" srcset="../media/sunset-480.avif 480w, ../media/sunset-960.avif 960w, ../media/sunset-1440.avif 1440w, ../media/sunset-1920.avif 1920w" sizes="(min-width: 1120px) 360px, (min-width: 720px) 45vw, 100vw"><img src="../media/sunset-960.jpg" srcset="../media/sunset-480.jpg 480w, ../media/sunset-960.jpg 960w, ../media/sunset-1440.jpg 1440w, ../media/sunset-1920.jpg 1920w" sizes="(min-width: 1120px) 360px, (min-width: 720px) 45vw, 100vw" width="1920" height="1080" alt="街の夕焼けと、明かりのついた建物" loading="lazy" decoding="async"></picture></div><p class="links"><a href="../press/torutto-still-03.jpg" download>JPEG 1920×1080</a></p></li><li><div class="media"><picture><source type="image/avif" srcset="../media/cat-480.avif 480w, ../media/cat-960.avif 960w, ../media/cat-1440.avif 1440w, ../media/cat-1920.avif 1920w" sizes="(min-width: 1120px) 360px, (min-width: 720px) 45vw, 100vw"><img src="../media/cat-960.jpg" srcset="../media/cat-480.jpg 480w, ../media/cat-960.jpg 960w, ../media/cat-1440.jpg 1440w, ../media/cat-1920.jpg 1920w" sizes="(min-width: 1120px) 360px, (min-width: 720px) 45vw, 100vw" width="1920" height="1080" alt="なでられて目を細める猫" loading="lazy" decoding="async"></picture></div><p class="links"><a href="../press/torutto-still-04.jpg" download>JPEG 1920×1080</a></p></li><li><div class="media"><picture><source type="image/avif" srcset="../media/gohan-480.avif 480w, ../media/gohan-960.avif 960w, ../media/gohan-1440.avif 1440w, ../media/gohan-1920.avif 1920w" sizes="(min-width: 1120px) 360px, (min-width: 720px) 45vw, 100vw"><img src="../media/gohan-960.jpg" srcset="../media/gohan-480.jpg 480w, ../media/gohan-960.jpg 960w, ../media/gohan-1440.jpg 1440w, ../media/gohan-1920.jpg 1920w" sizes="(min-width: 1120px) 360px, (min-width: 720px) 45vw, 100vw" width="1920" height="1080" alt="器に盛られた、卵とじのかつ丼" loading="lazy" decoding="async"></picture></div><p class="links"><a href="../press/torutto-still-05.jpg" download>JPEG 1920×1080</a></p></li><li><div class="media"><picture><source type="image/avif" srcset="../media/river-480.avif 480w, ../media/river-960.avif 960w, ../media/river-1440.avif 1440w, ../media/river-1920.avif 1920w" sizes="(min-width: 1120px) 360px, (min-width: 720px) 45vw, 100vw"><img src="../media/river-960.jpg" srcset="../media/river-480.jpg 480w, ../media/river-960.jpg 960w, ../media/river-1440.jpg 1440w, ../media/river-1920.jpg 1920w" sizes="(min-width: 1120px) 360px, (min-width: 720px) 45vw, 100vw" width="1920" height="1080" alt="晴れた日の川辺" loading="lazy" decoding="async"></picture></div><p class="links"><a href="../press/torutto-still-06.jpg" download>JPEG 1920×1080</a></p></li></ul>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="screens-title">
-  <div class="wrap">
-    <div class="narrow-left">
-      <h2 id="screens-title">アプリの画面</h2>
-    </div>
-    <ul class="download-grid"><li><div class="media screen"><picture><source type="image/avif" srcset="../media/slot-screen-capture-480.avif 480w, ../media/slot-screen-capture-960.avif 960w, ../media/slot-screen-capture-1179.avif 1179w" sizes="(min-width: 1120px) 360px, 100vw"><img src="../media/slot-screen-capture-960.jpg" srcset="../media/slot-screen-capture-480.jpg 480w, ../media/slot-screen-capture-960.jpg 960w, ../media/slot-screen-capture-1179.jpg 1179w" sizes="(min-width: 1120px) 360px, 100vw" width="1179" height="2556" alt="TORUTTOの撮影画面" loading="lazy" decoding="async"></picture></div><p class="links"><a href="../press/torutto-screen-capture.png" download>画像</a></p></li><li><div class="media screen"><picture><source type="image/avif" srcset="../media/slot-screen-import-480.avif 480w, ../media/slot-screen-import-960.avif 960w, ../media/slot-screen-import-1179.avif 1179w" sizes="(min-width: 1120px) 360px, 100vw"><img src="../media/slot-screen-import-960.jpg" srcset="../media/slot-screen-import-480.jpg 480w, ../media/slot-screen-import-960.jpg 960w, ../media/slot-screen-import-1179.jpg 1179w" sizes="(min-width: 1120px) 360px, 100vw" width="1179" height="2556" alt="TORUTTOで写真アプリの動画を取り込む画面" loading="lazy" decoding="async"></picture></div><p class="links"><a href="../press/torutto-screen-import.png" download>画像</a></p></li><li><div class="media screen"><picture><source type="image/avif" srcset="../media/slot-screen-adjust-480.avif 480w, ../media/slot-screen-adjust-960.avif 960w, ../media/slot-screen-adjust-1179.avif 1179w" sizes="(min-width: 1120px) 360px, 100vw"><img src="../media/slot-screen-adjust-960.jpg" srcset="../media/slot-screen-adjust-480.jpg 480w, ../media/slot-screen-adjust-960.jpg 960w, ../media/slot-screen-adjust-1179.jpg 1179w" sizes="(min-width: 1120px) 360px, 100vw" width="1179" height="2556" alt="TORUTTOで、撮った順に並んだクリップに日付と場所の札とコメントがのった画面" loading="lazy" decoding="async"></picture></div><p class="links"><a href="../press/torutto-screen-adjust.png" download>画像</a></p></li><li><div class="media screen"><picture><source type="image/avif" srcset="../media/slot-screen-privacy-480.avif 480w, ../media/slot-screen-privacy-960.avif 960w, ../media/slot-screen-privacy-1179.avif 1179w" sizes="(min-width: 1120px) 360px, 100vw"><img src="../media/slot-screen-privacy-960.jpg" srcset="../media/slot-screen-privacy-480.jpg 480w, ../media/slot-screen-privacy-960.jpg 960w, ../media/slot-screen-privacy-1179.jpg 1179w" sizes="(min-width: 1120px) 360px, 100vw" width="1179" height="2556" alt="TORUTTOで映り込みを隠す画面。範囲を指で囲み、すりガラスかモザイクを選ぶ。顔を自動で隠すこともできる" loading="lazy" decoding="async"></picture></div><p class="links"><a href="../press/torutto-screen-privacy.png" download>画像</a></p></li><li><div class="media screen"><picture><source type="image/avif" srcset="../media/slot-screen-finish-480.avif 480w, ../media/slot-screen-finish-960.avif 960w, ../media/slot-screen-finish-1179.avif 1179w" sizes="(min-width: 1120px) 360px, 100vw"><img src="../media/slot-screen-finish-960.jpg" srcset="../media/slot-screen-finish-480.jpg 480w, ../media/slot-screen-finish-960.jpg 960w, ../media/slot-screen-finish-1179.jpg 1179w" sizes="(min-width: 1120px) 360px, 100vw" width="1179" height="2556" alt="TORUTTOの完成画面" loading="lazy" decoding="async"></picture></div><p class="links"><a href="../press/torutto-screen-finish.png" download>画像</a></p></li><li><div class="media screen"><picture><source type="image/avif" srcset="../media/slot-screen-list-480.avif 480w, ../media/slot-screen-list-960.avif 960w, ../media/slot-screen-list-1179.avif 1179w" sizes="(min-width: 1120px) 360px, 100vw"><img src="../media/slot-screen-list-960.jpg" srcset="../media/slot-screen-list-480.jpg 480w, ../media/slot-screen-list-960.jpg 960w, ../media/slot-screen-list-1179.jpg 1179w" sizes="(min-width: 1120px) 360px, 100vw" width="1179" height="2556" alt="TORUTTOのVlogの一覧画面" loading="lazy" decoding="async"></picture></div><p class="links"><a href="../press/torutto-screen-list.png" download>画像</a></p></li><li><div class="media screen"><picture><source type="image/avif" srcset="../media/slot-screen-finishing-480.avif 480w, ../media/slot-screen-finishing-960.avif 960w, ../media/slot-screen-finishing-1179.avif 1179w" sizes="(min-width: 1120px) 360px, 100vw"><img src="../media/slot-screen-finishing-960.jpg" srcset="../media/slot-screen-finishing-480.jpg 480w, ../media/slot-screen-finishing-960.jpg 960w, ../media/slot-screen-finishing-1179.jpg 1179w" sizes="(min-width: 1120px) 360px, 100vw" width="1179" height="2556" alt="TORUTTOでVlogを書き出し中の画面" loading="lazy" decoding="async"></picture></div><p class="links"><a href="../press/torutto-screen-finishing.png" download>画像</a></p></li></ul>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="press-contact-title">
-  <div class="wrap narrow">
+<section class="band" aria-labelledby="press-contact-title">
+  <div class="wrap"><div class="panel one">
     <h2 id="press-contact-title">連絡先</h2>
-    <p>取材やお問い合わせは、こちらへお送りください。</p>
-    <p class="contact-mail"><a href="mailto:torutto.support@gmail.com">torutto.support@gmail.com</a></p>
-  </div>
+    <p>取材やお問い合わせは、<wbr>こちらへお送りください。</p>
+    <p><a class="cta mail" href="mailto:torutto.support@gmail.com">torutto.support@gmail.com</a></p>
+  </div></div>
 </section>
 </main>
-<footer class="site-footer">
-  <div class="wrap">
-    <nav aria-label="TORUTTOの公式アカウント">
-      <ul>
-        <li><a href="https://www.youtube.com/@torutto_app">YouTube</a></li>
-        <li><a href="https://x.com/torutto_app">X</a></li>
-        <li><a href="https://note.com/torutto">note</a></li>
-      </ul>
-    </nav>
-    <nav aria-label="サイトの案内">
-      <ul>
-        <li><a href="../">トップ</a></li>
-        <li><a href="../plus/">TORUTTO+</a></li>
-        <li><a href="../support/">サポート</a></li>
-        <li><a href="../privacy/">プライバシーポリシー</a></li>
-        <li><a href="../terms/">利用規約</a></li>
-        <li><a href="../tokushoho/">特定商取引法に基づく表記</a></li>
-        <li><a href="../press/" aria-current="page">プレスキット</a></li>
-      </ul>
-    </nav>
-    <p>Apple、iPhone、iPadは、米国および他の国々で登録されたApple Inc.の商標です。App StoreはApple Inc.のサービスマークです。</p>
-    <p>© 2026 TORUTTO</p>
-  </div>
-</footer>
+<footer><div class="wrap">
+  <nav aria-label="サイトの案内">
+    <a href="../support/">よくある質問</a>
+    <a href="../plus/">TORUTTO+</a>
+    <a href="../privacy/">プライバシーポリシー</a>
+    <a href="../terms/">利用規約</a>
+    <a href="../tokushoho/">特定商取引法に基づく表記</a>
+    <a href="../press/" aria-current="page">プレスキット</a>
+    <a href="https://x.com/torutto_app">X</a>
+    <a href="https://www.youtube.com/@torutto_app">YouTube</a>
+    <a href="https://note.com/torutto">note</a>
+  </nav>
+  <p>© Junpei Hamada</p>
+  <p class="tm">Apple、iPhone、iPadは、米国および他の国々で登録されたApple Inc.の商標です。App StoreはApple Inc.のサービスマークです。</p>
+</div></footer>
+<script>
+// トップ以外のページの動き。ビルドがページの最後に埋め込む
+(()=>{
+  const anim=document.documentElement.classList.contains('anim');
+  // よくある質問: 行き先（#q-3 など）の答えを開いてから、そこへ動かす
+  const faq=[...document.querySelectorAll('.faq details')],all=document.querySelector('.open-all button');
+  if(faq.length){
+    const show=()=>{const el=location.hash.length>1&&document.getElementById(decodeURIComponent(location.hash.slice(1))),d=el&&el.closest('details');if(d){d.open=true;d.scrollIntoView()}};
+    addEventListener('hashchange',show);show();
+    // 「すべて開く」。閉じた答えをページ内検索で見つけられないブラウザでも、開けば探せる
+    const label=()=>{all.textContent=faq.every(d=>d.open)?'質問をすべて閉じる':'質問をすべて開く'};
+    all.parentNode.hidden=false;label();
+    all.onclick=()=>{const open=!faq.every(d=>d.open);faq.forEach(d=>{d.open=open})};
+    faq.forEach(d=>d.addEventListener('toggle',label));
+    if(!('onbeforematch' in document.body))addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='f')faq.forEach(d=>{d.open=true})});
+  }
+  // 左の行き先（広い画面）: いま読んでいる分類に印を付ける
+  const links=[...document.querySelectorAll('.faq-page .toc a')].map(a=>[a,document.getElementById(a.hash.slice(1))]).filter(x=>x[1]);
+  if(links.length){let q=0;const mark=()=>{q=0;let now=links[0];for(const x of links)if(x[1].getBoundingClientRect().top<innerHeight*.35)now=x;links.forEach(x=>x===now?x[0].setAttribute('aria-current','true'):x[0].removeAttribute('aria-current'))};addEventListener('scroll',()=>{q||(q=requestAnimationFrame(mark))},{passive:true});mark()}
+  // 紹介文のコピー（プレスキット）
+  document.querySelectorAll('.blurb').forEach(box=>{
+    if(!navigator.clipboard)return;const b=document.createElement('button'),name=box.querySelector('h3').textContent;b.type='button';b.className='copy';b.textContent='コピー';b.setAttribute('aria-label',name+'をコピー');
+    b.onclick=()=>navigator.clipboard.writeText(box.querySelector('p').textContent).then(()=>{b.textContent='コピーしました';setTimeout(()=>{b.textContent='コピー'},2000)}).catch(()=>{});box.append(b);
+  });
+  // 動画: 見えている間だけ流す。動きを減らす設定では止まった絵のまま、ボタンを押したときだけ流す
+  document.querySelectorAll('[data-videos]').forEach(box=>{
+    const vs=[...box.querySelectorAll('video')],b=box.querySelector('button');let on=anim,near=!('IntersectionObserver' in window);
+    const go=()=>{vs.forEach(v=>{on&&near?v.play().catch(e=>{if(on&&e.name==='NotAllowedError'){on=false;go()}}):v.pause()});b.querySelector('[data-pause]').toggleAttribute('hidden',!on);b.querySelector('[data-play]').toggleAttribute('hidden',on);b.setAttribute('aria-label',on?'動画を止める':'動画を再生')};
+    vs.forEach(v=>v.addEventListener('playing',()=>v.classList.add('on')));
+    b.hidden=false;b.onclick=()=>{on=!on;go()};
+    if(!near)new IntersectionObserver(e=>{near=e[0].isIntersecting;go()},{threshold:.25}).observe(box);
+    go();
+  });
+  if(anim){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.1});document.querySelectorAll('.rv').forEach(el=>io.observe(el))}
+})();
+</script>
 
 </body>
 </html>
