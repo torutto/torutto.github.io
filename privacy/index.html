@@ -27,7 +27,7 @@
 <link rel="preload" href="../fonts/site-Medium.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/site-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/site-Black.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=5ea39519">
+<link rel="stylesheet" href="../assets/site.css?v=e9c68d7a">
 </head>
 <body>
 <script>
@@ -148,6 +148,9 @@ if(!window.TORUTTO_STILL&&!matchMedia('(prefers-reduced-motion: reduce)').matche
     if(!near)new IntersectionObserver(e=>{near=e[0].isIntersecting;go()},{threshold:.25}).observe(box);
     go();
   });
+  // トルンの絵。見えている間だけ動き、3回でおやすみ（トップと同じ）
+  if(anim)document.querySelectorAll('.tor').forEach(v=>{let n=3;v.addEventListener('playing',()=>v.classList.add('on'));v.onended=()=>{if(--n>0){v.currentTime=0;v.play().catch(()=>{})}};
+    new IntersectionObserver(e=>{e[0].isIntersecting?n>0&&v.play().catch(()=>{}):v.pause()},{threshold:.4}).observe(v.parentNode)});
   if(anim){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.1});document.querySelectorAll('.rv').forEach(el=>io.observe(el))}
 })();
 </script>

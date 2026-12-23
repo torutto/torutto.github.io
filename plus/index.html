@@ -27,7 +27,7 @@
 <link rel="preload" href="../fonts/site-Medium.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/site-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/site-Black.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=5ea39519">
+<link rel="stylesheet" href="../assets/site.css?v=e9c68d7a">
 </head>
 <body>
 <script>
@@ -47,7 +47,11 @@ if(!window.TORUTTO_STILL&&!matchMedia('(prefers-reduced-motion: reduce)').matche
 </header>
 <main id="main">
 <section class="hero" aria-labelledby="page-title">
-  <picture><source type="image/avif" srcset="../media/slot-torun-sunset-480.avif 480w, ../media/slot-torun-sunset-960.avif 960w, ../media/slot-torun-sunset-1440.avif 1440w, ../media/slot-torun-sunset-1512.avif 1512w" sizes="(min-width: 900px) 62vw, 100vw"><img class="hero-pic" src="../media/slot-torun-sunset-960.jpg" srcset="../media/slot-torun-sunset-480.jpg 480w, ../media/slot-torun-sunset-960.jpg 960w, ../media/slot-torun-sunset-1440.jpg 1440w, ../media/slot-torun-sunset-1512.jpg 1512w" sizes="(min-width: 900px) 62vw, 100vw" width="1512" height="1780" alt="夕焼けの町を見下ろす丘で、iPhoneを構えるオレンジ色の粘土のトルン" fetchpriority="high" decoding="async"></picture>
+  <div class="hero-pic" data-videos>
+    <picture><source type="image/avif" srcset="../media/slot-torun-sunset-480.avif 480w, ../media/slot-torun-sunset-960.avif 960w, ../media/slot-torun-sunset-1440.avif 1440w, ../media/slot-torun-sunset-1512.avif 1512w" sizes="(min-width: 900px) 62vw, 100vw"><img class="media" src="../media/slot-torun-sunset-960.jpg" srcset="../media/slot-torun-sunset-480.jpg 480w, ../media/slot-torun-sunset-960.jpg 960w, ../media/slot-torun-sunset-1440.jpg 1440w, ../media/slot-torun-sunset-1512.jpg 1512w" sizes="(min-width: 900px) 62vw, 100vw" width="1512" height="1780" alt="夕焼けの町を見下ろす丘で、iPhoneを構えるオレンジ色の粘土のトルン" fetchpriority="high" decoding="async"></picture>
+    <video class="mov" muted loop playsinline preload="none" src="../slots/torun-sunset.mp4" aria-hidden="true"></video>
+    <button type="button" class="hush" hidden aria-label="動画を再生"><svg viewBox="0 0 24 24" data-pause hidden><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg><svg viewBox="0 0 24 24" data-play><path d="M8 5v14l11-7z"/></svg></button>
+  </div>
   <div class="hero-text">
     <p class="kana">トルットプラス</p>
     <h1 id="page-title" class="wordmark"><img src="../assets/wordmark-plus.svg?v=c53edf8c" width="1636" height="232" alt="TORUTTO+"></h1>
@@ -83,7 +87,7 @@ if(!window.TORUTTO_STILL&&!matchMedia('(prefers-reduced-motion: reduce)').matche
 
 <section class="free" aria-labelledby="free-title">
   <div class="wrap duo">
-    <div class="duo-pic rv"><picture><source type="image/avif" srcset="../media/slot-torun-cafe-480.avif 480w, ../media/slot-torun-cafe-960.avif 960w, ../media/slot-torun-cafe-1440.avif 1440w, ../media/slot-torun-cafe-1512.avif 1512w" sizes="(min-width: 900px) 520px, 100vw"><img class="media" src="../media/slot-torun-cafe-960.jpg" srcset="../media/slot-torun-cafe-480.jpg 480w, ../media/slot-torun-cafe-960.jpg 960w, ../media/slot-torun-cafe-1440.jpg 1440w, ../media/slot-torun-cafe-1512.jpg 1512w" sizes="(min-width: 900px) 520px, 100vw" width="1512" height="1800" alt="カフェの席で、カフェラテとクロワッサンをiPhoneで撮るトルン" loading="lazy" decoding="async"></picture></div>
+    <div class="duo-pic rv"><picture><source type="image/avif" srcset="../media/slot-torun-cafe-480.avif 480w, ../media/slot-torun-cafe-960.avif 960w, ../media/slot-torun-cafe-1440.avif 1440w, ../media/slot-torun-cafe-1512.avif 1512w" sizes="(min-width: 900px) 520px, 100vw"><img class="media" src="../media/slot-torun-cafe-960.jpg" srcset="../media/slot-torun-cafe-480.jpg 480w, ../media/slot-torun-cafe-960.jpg 960w, ../media/slot-torun-cafe-1440.jpg 1440w, ../media/slot-torun-cafe-1512.jpg 1512w" sizes="(min-width: 900px) 520px, 100vw" width="1512" height="1800" alt="カフェの席で、カフェラテとクロワッサンをiPhoneで撮るトルン" loading="lazy" decoding="async"></picture><video class="mov tor" muted playsinline preload="none" src="../slots/torun-cafe.mp4" aria-hidden="true"></video></div>
     <div class="duo-text rv">
       <h2 id="free-title"><span class="p">無料でも、</span><span class="p">ロゴなしで</span><span class="p">何本でも<wbr>作れる。</span></h2>
       <p>TORUTTO+を<wbr>買わなくても、<wbr>撮影から<wbr>書き出しまで<wbr>無料で<wbr>使えます。<wbr>1080p・<wbr>10分まで<wbr>書き出せて、<wbr>完成した<wbr>動画に<wbr>ロゴ<wbr>（透かし）<wbr>は<wbr>入りません。</p>
@@ -110,7 +114,7 @@ if(!window.TORUTTO_STILL&&!matchMedia('(prefers-reduced-motion: reduce)').matche
 
 <section class="last" aria-labelledby="closing-title">
   <div class="wrap"><div class="last-in">
-    <div class="rest-pic"><picture><source type="image/avif" srcset="../media/slot-top-hero-480.avif 480w, ../media/slot-top-hero-960.avif 960w, ../media/slot-top-hero-1440.avif 1440w, ../media/slot-top-hero-1920.avif 1920w" sizes="(min-width: 900px) 1040px, 178vw"><img class="media" src="../media/slot-top-hero-960.jpg" srcset="../media/slot-top-hero-480.jpg 480w, ../media/slot-top-hero-960.jpg 960w, ../media/slot-top-hero-1440.jpg 1440w, ../media/slot-top-hero-1920.jpg 1920w" sizes="(min-width: 900px) 1040px, 178vw" width="1920" height="1080" alt="海辺で貝がらを撮るトルンと、その横で眠るねこのトルン" loading="lazy" decoding="async"></picture></div>
+    <div class="rest-pic"><picture><source type="image/avif" srcset="../media/slot-top-hero-480.avif 480w, ../media/slot-top-hero-960.avif 960w, ../media/slot-top-hero-1440.avif 1440w, ../media/slot-top-hero-1920.avif 1920w" sizes="(min-width: 900px) 1040px, 178vw"><img class="media" src="../media/slot-top-hero-960.jpg" srcset="../media/slot-top-hero-480.jpg 480w, ../media/slot-top-hero-960.jpg 960w, ../media/slot-top-hero-1440.jpg 1440w, ../media/slot-top-hero-1920.jpg 1920w" sizes="(min-width: 900px) 1040px, 178vw" width="1920" height="1080" alt="海辺で貝がらを撮るトルンと、その横で眠るねこのトルン" loading="lazy" decoding="async"></picture><video class="mov tor" muted playsinline preload="none" src="../slots/top-hero.mp4" aria-hidden="true"></video></div>
     <div class="last-text">
       <h2 id="closing-title"><span class="p">撮ると、</span><span class="p">一本になる。</span></h2>
       <a class="cta" href="https://testflight.apple.com/join/PF4GSY1x">公開前のテストに参加</a>
@@ -171,6 +175,9 @@ if(!window.TORUTTO_STILL&&!matchMedia('(prefers-reduced-motion: reduce)').matche
     if(!near)new IntersectionObserver(e=>{near=e[0].isIntersecting;go()},{threshold:.25}).observe(box);
     go();
   });
+  // トルンの絵。見えている間だけ動き、3回でおやすみ（トップと同じ）
+  if(anim)document.querySelectorAll('.tor').forEach(v=>{let n=3;v.addEventListener('playing',()=>v.classList.add('on'));v.onended=()=>{if(--n>0){v.currentTime=0;v.play().catch(()=>{})}};
+    new IntersectionObserver(e=>{e[0].isIntersecting?n>0&&v.play().catch(()=>{}):v.pause()},{threshold:.4}).observe(v.parentNode)});
   if(anim){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.1});document.querySelectorAll('.rv').forEach(el=>io.observe(el))}
 })();
 </script>
