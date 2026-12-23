@@ -160,9 +160,12 @@ h1{font-size:clamp(42px,11.6vw,54px);line-height:1.2}
 }
 
 footer{border-top:1px solid var(--line);padding:32px 0 48px;font-size:13px;color:var(--sub);text-align:center}
-footer nav{display:flex;flex-wrap:wrap;gap:2px 20px;justify-content:center}
-footer nav a{text-decoration:none;padding:8px 0}
-footer nav a:hover{text-decoration:underline}
+/* 上の段は大きく（TORUTTO+・よくある質問）、下の段は小さく（規約など）。どちらも指で押せる高さ44px */
+footer nav,footer nav div{display:flex;flex-wrap:wrap;gap:0 22px;justify-content:center}
+footer nav{font-size:12.5px}
+footer nav a{display:flex;align-items:center;min-height:44px;color:inherit;text-decoration:none}
+footer nav .bold{flex:0 0 100%;gap:0 36px;margin-bottom:10px;color:var(--ink);font-size:18px;font-weight:800}
+footer nav a:hover{text-decoration:underline;text-underline-offset:.3em}
 footer p{margin-top:14px}
 footer .tm{font-size:11.5px;max-width:640px;margin-inline:auto}
 
