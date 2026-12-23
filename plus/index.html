@@ -27,7 +27,7 @@
 <link rel="preload" href="../fonts/site-Medium.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/site-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/site-Black.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=e9c68d7a">
+<link rel="stylesheet" href="../assets/site.css?v=3d8de5a4">
 </head>
 <body>
 <script>
@@ -50,7 +50,6 @@ if(!window.TORUTTO_STILL&&!matchMedia('(prefers-reduced-motion: reduce)').matche
   <div class="hero-pic" data-videos>
     <picture><source type="image/avif" srcset="../media/slot-torun-sunset-480.avif 480w, ../media/slot-torun-sunset-960.avif 960w, ../media/slot-torun-sunset-1440.avif 1440w, ../media/slot-torun-sunset-1512.avif 1512w" sizes="(min-width: 900px) 62vw, 100vw"><img class="media" src="../media/slot-torun-sunset-960.jpg" srcset="../media/slot-torun-sunset-480.jpg 480w, ../media/slot-torun-sunset-960.jpg 960w, ../media/slot-torun-sunset-1440.jpg 1440w, ../media/slot-torun-sunset-1512.jpg 1512w" sizes="(min-width: 900px) 62vw, 100vw" width="1512" height="1780" alt="夕焼けの町を見下ろす丘で、iPhoneを構えるオレンジ色の粘土のトルン" fetchpriority="high" decoding="async"></picture>
     <video class="mov" muted loop playsinline preload="none" src="../slots/torun-sunset.mp4" aria-hidden="true"></video>
-    <button type="button" class="hush" hidden aria-label="動画を再生"><svg viewBox="0 0 24 24" data-pause hidden><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg><svg viewBox="0 0 24 24" data-play><path d="M8 5v14l11-7z"/></svg></button>
   </div>
   <div class="hero-text">
     <p class="kana">トルットプラス</p>
@@ -74,7 +73,6 @@ if(!window.TORUTTO_STILL&&!matchMedia('(prefers-reduced-motion: reduce)').matche
       <div class="pair" data-videos>
         <figure><div class="phone"><picture><source type="image/avif" srcset="../media/slot-theme-eiga-480.avif 480w, ../media/slot-theme-eiga-600.avif 600w" sizes="(min-width: 900px) 336px, 56vw"><img class="media" src="../media/slot-theme-eiga-600.jpg" srcset="../media/slot-theme-eiga-480.jpg 480w, ../media/slot-theme-eiga-600.jpg 600w" sizes="(min-width: 900px) 336px, 56vw" width="600" height="1067" alt="" loading="lazy" decoding="async"></picture><video muted loop playsinline preload="none" src="../slots/theme-eiga.mp4" aria-label="映画のテーマ。真ん中に明朝の文字、黒い画面に日付"></video></div><figcaption class="bold">映画</figcaption></figure>
         <figure><div class="phone"><picture><source type="image/avif" srcset="../media/slot-theme-tabi-route-480.avif 480w, ../media/slot-theme-tabi-route-540.avif 540w" sizes="(min-width: 900px) 336px, 56vw"><img class="media" src="../media/slot-theme-tabi-route-540.jpg" srcset="../media/slot-theme-tabi-route-480.jpg 480w, ../media/slot-theme-tabi-route-540.jpg 540w" sizes="(min-width: 900px) 336px, 56vw" width="540" height="960" alt="" loading="lazy" decoding="async"></picture><video muted loop playsinline preload="none" src="../slots/theme-tabi.mp4" aria-label="旅のしおりのテーマ。点線の道に行き先が並び、場所の名前と時刻が出る"></video></div><figcaption class="bold">旅のしおり</figcaption></figure>
-        <button type="button" class="hush" hidden aria-label="動画を再生"><svg viewBox="0 0 24 24" data-pause hidden><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg><svg viewBox="0 0 24 24" data-play><path d="M8 5v14l11-7z"/></svg></button>
       </div>
     </div>
     <ul class="cards">
@@ -126,6 +124,7 @@ if(!window.TORUTTO_STILL&&!matchMedia('(prefers-reduced-motion: reduce)').matche
 <footer><div class="wrap">
   <nav aria-label="サイトの案内">
     <div class="bold">
+      <a href="../features/">機能</a>
       <a href="../plus/" aria-current="page">TORUTTO+</a>
       <a href="../support/">よくある質問</a>
     </div>
@@ -166,14 +165,11 @@ if(!window.TORUTTO_STILL&&!matchMedia('(prefers-reduced-motion: reduce)').matche
     if(!navigator.clipboard)return;const b=document.createElement('button'),name=box.querySelector('h3').textContent;b.type='button';b.className='copy';b.textContent='コピー';b.setAttribute('aria-label',name+'をコピー');
     b.onclick=()=>navigator.clipboard.writeText(box.querySelector('p').textContent).then(()=>{b.textContent='コピーしました';setTimeout(()=>{b.textContent='コピー'},2000)}).catch(()=>{});box.append(b);
   });
-  // 動画: 見えている間だけ流す。動きを減らす設定では止まった絵のまま、ボタンを押したときだけ流す
-  document.querySelectorAll('[data-videos]').forEach(box=>{
-    const vs=[...box.querySelectorAll('video')],b=box.querySelector('button');let on=anim,near=!('IntersectionObserver' in window);
-    const go=()=>{vs.forEach(v=>{on&&near?v.play().catch(e=>{if(on&&e.name==='NotAllowedError'){on=false;go()}}):v.pause()});b.querySelector('[data-pause]').toggleAttribute('hidden',!on);b.querySelector('[data-play]').toggleAttribute('hidden',on);b.setAttribute('aria-label',on?'動画を止める':'動画を再生')};
+  // 動画: 見えている間だけ流す。動きを減らす設定では止まった絵のまま
+  if(anim)document.querySelectorAll('[data-videos]').forEach(box=>{
+    const vs=[...box.querySelectorAll('video')];
     vs.forEach(v=>v.addEventListener('playing',()=>v.classList.add('on')));
-    b.hidden=false;b.onclick=()=>{on=!on;go()};
-    if(!near)new IntersectionObserver(e=>{near=e[0].isIntersecting;go()},{threshold:.25}).observe(box);
-    go();
+    new IntersectionObserver(e=>vs.forEach(v=>{e[0].isIntersecting?v.play().catch(()=>{}):v.pause()}),{threshold:.25}).observe(box);
   });
   // トルンの絵。見えている間だけ動き、3回でおやすみ（トップと同じ）
   if(anim)document.querySelectorAll('.tor').forEach(v=>{let n=3;v.addEventListener('playing',()=>v.classList.add('on'));v.onended=()=>{if(--n>0){v.currentTime=0;v.play().catch(()=>{})}};

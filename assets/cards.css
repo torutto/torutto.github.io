@@ -1,0 +1,80 @@
+/* 機能のカード（src/features.json）。サイトの並びとSNSの画像（1080×1350）で同じ物を使う。
+   大きさはカードの幅に対する割合（cqw）なので、どの幅でも同じ見え方になる。 */
+.fcs{list-style:none;display:grid;gap:20px;margin-top:40px}
+.fc{container-type:inline-size;position:relative;display:flex;flex-direction:column;aspect-ratio:4/5;scroll-margin-top:24px;overflow:hidden;border-radius:28px;background:#fff}
+.fc:target{outline:3px solid var(--amber);outline-offset:4px}
+.fc h2,.fc p{margin:0 8.5cqw;word-break:auto-phrase;overflow-wrap:anywhere;text-wrap:pretty}
+.fc h2{margin-top:8.5cqw;font-size:8.1cqw;line-height:1.25}
+.fc .when{margin-top:2.6cqw;font-size:max(14px,4.7cqw);font-weight:800;line-height:1.65;color:var(--sub)}
+.fc .plus{position:absolute;right:8.5cqw;top:8.9cqw;padding:2.2cqw 3.4cqw;border-radius:99px;background:var(--peach);color:var(--ink);font-size:max(11px,3.4cqw);font-weight:800;line-height:1;white-space:nowrap}
+/* 画面の下はカードの端で切る。高さは文字の行数によらず決めておき、余りを外へ出す */
+.fc .shot{flex:none;height:94cqw;margin:6.5cqw 10.5cqw 0;border-radius:6cqw 6cqw 0 0;overflow:hidden;background:var(--sand);box-shadow:0 0 0 1.4cqw #1b1613,0 4cqw 12cqw rgba(60,35,10,.16)}
+.fc .shot img{width:100%;transform:translateY(calc(-100%*var(--y,0)))}
+/* 映像とApple Watchは、切らずに全体を見せる */
+.fc .wide,.fc .tall,.fc .watch{height:auto;box-shadow:0 4cqw 12cqw rgba(60,35,10,.16)}
+.fc .wide{margin:auto 8.5cqw;aspect-ratio:16/9;border-radius:4cqw}
+.fc .tall{align-self:center;width:38cqw;margin:6.5cqw 0 0;aspect-ratio:9/16;border-radius:5cqw}
+.fc .watch{align-self:center;width:52cqw;margin:auto 0;aspect-ratio:416/496;border-radius:13cqw;box-shadow:0 0 0 2.4cqw #1b1613,0 4cqw 12cqw rgba(60,35,10,.16)}
+/* 画面が1枚だけの間は、そのカードを大きく見せる */
+.wrap .fc:only-child{background:var(--peach)}
+.wrap .fc:only-child .plus{background:#fff}
+@media (max-width:639px){.wrap .fc:only-child{aspect-ratio:auto}.wrap .fc:only-child .tall{width:62cqw;margin-bottom:9cqw}}
+/* 列に余る分は、先頭のカードを広げて埋める（画面が何枚でも、並びに穴を作らない）。1段ぶんに広げたら、文字を左、画面を右に置く */
+@media (min-width:640px){
+  .fcs{grid-template-columns:repeat(2,1fr)}
+  .wrap .fc:first-child:nth-last-child(2n+1){grid-column:span 2;aspect-ratio:2/1}
+}
+@media (min-width:1000px){
+  .fcs{grid-template-columns:repeat(6,1fr);gap:24px;margin-top:60px}
+  .wrap .fc,.wrap .fc:first-child:nth-last-child(2n+1){grid-column:span 2;aspect-ratio:4/5}
+  .wrap .fc:first-child:nth-last-child(3n+2),.wrap .fc:first-child:nth-last-child(3n+2)+.fc{grid-column:span 3}
+  .wrap .fc:first-child:nth-last-child(3n+1){grid-column:span 6;aspect-ratio:2/1;border-radius:40px}
+}
+@container (min-width:592px){
+  .wrap .fc h2,.wrap .fc .when{width:48cqw;margin-left:6cqw}
+  .wrap .fc h2{margin-top:auto;font-size:5cqw}
+  .wrap .fc .when{margin-top:1.6cqw;margin-bottom:auto;font-size:max(14px,1.8cqw)}
+  .wrap .fc .plus{position:static;display:inline-block;margin-left:1cqw;padding:.8cqw 1.3cqw;font-size:max(11px,1.3cqw);vertical-align:middle}
+  .wrap .fc .tall,.wrap .fc .wide{box-shadow:0 1.6cqw 4cqw rgba(60,35,10,.16)}
+  .wrap .fc .shot{position:absolute;right:8cqw;top:4.5cqw;width:32cqw;height:auto;aspect-ratio:1179/2556;margin:0;border-radius:3cqw}
+  .wrap .fc .tall{width:23cqw;aspect-ratio:9/16;right:12cqw;border-radius:2.6cqw}
+  .wrap .fc .wide{top:13.5cqw;right:5cqw;width:41cqw;aspect-ratio:16/9;border-radius:2cqw}
+  .wrap .fc .watch{top:9cqw;right:12cqw;width:27cqw;aspect-ratio:416/496;border-radius:7cqw}
+}
+
+/* 画面がまだ無い機能。文字だけで仕上がったカードにする（どの幅でも、丸角のカード1枚に1機能） */
+.fts{list-style:none;display:grid;gap:12px;margin-top:12px}
+.ft{padding:22px 24px 23px;border-radius:28px;background:#fff;scroll-margin-top:24px}
+.ft:target{outline:3px solid var(--amber);outline-offset:4px}
+.ft h2{font-size:23px;line-height:1.3}
+.ft p{margin-top:8px;font-size:15px;font-weight:500;line-height:1.7;color:var(--sub);word-break:auto-phrase;text-wrap:pretty}
+/* 画面が後から入る知らせ。機能より目立たせず、並びの最後に置く */
+.soon{position:relative;display:flex;align-items:center;justify-content:flex-end;min-height:168px;overflow:hidden;border-radius:28px;background:#fff}
+.soon img{position:absolute;left:0;top:0;width:calc(100% - 156px);height:100%;object-fit:cover;object-position:66% 78%}
+.soon p{width:156px;padding-left:20px;font-size:16px;line-height:1.55}
+.soon .p{display:block}
+@media (min-width:640px){
+  .fts{grid-template-columns:repeat(2,1fr);gap:20px;margin-top:20px}
+  .soon:nth-child(2n+1){grid-column:span 2;min-height:320px}
+}
+@media (min-width:1000px){
+  .fts{grid-template-columns:repeat(3,1fr);gap:24px;margin-top:24px}
+  .ft{padding:36px 32px 38px;border-radius:32px}
+  .ft h2{font-size:clamp(21px,2.1vw,27px)}
+  .ft p{margin-top:12px;font-size:16px}
+  /* 最後の段に余る列の分だけ広げる */
+  .soon,.soon:nth-child(2n+1){grid-column:auto;min-height:176px;border-radius:32px}
+  .soon:nth-child(3n+2){grid-column:span 2;min-height:320px}
+  .soon:nth-child(3n+2) img,.soon:nth-child(3n+1) img{object-position:50% 72%}
+  .soon:nth-child(3n+1){grid-column:span 3;min-height:480px}
+}
+
+/* SNSの画像 */
+.sns{width:1080px;height:1350px;overflow:hidden}
+.sns .fcs{display:block;margin:0}.sns .fc{width:1080px;border-radius:0}
+
+/* ページの見出し */
+.fc-head{padding-top:44px}
+@media (max-width:359px){.fc-head h1{font-size:36px}}
+.fc-head .sub{margin-top:14px;text-wrap:balance}
+@media (min-width:900px){.fc-head{padding-top:72px}}
