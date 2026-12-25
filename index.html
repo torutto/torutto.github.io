@@ -28,7 +28,7 @@
 <link rel="preload" href="fonts/top-Medium.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/top-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/top-Black.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/top.css?v=915be57c">
+<link rel="stylesheet" href="assets/top.css?v=f9513147">
 </head>
 <body>
 <script>
@@ -38,6 +38,7 @@ if(!window.TORUTTO_STILL&&!matchMedia('(prefers-reduced-motion: reduce)').matche
 
 <section class="hero" aria-labelledby="t1">
   <div class="brand"><picture><source type="image/avif" srcset="media/slot-top-icon-256.avif 256w" sizes="42px"><img class="media" src="media/slot-top-icon-256.jpg" srcset="media/slot-top-icon-256.jpg 256w" sizes="42px" width="256" height="256" alt="" fetchpriority="high" decoding="async"></picture><b>TORUTTO<small>トルット</small></b></div>
+  <nav class="site-nav" aria-label="おもな案内"><a href="plus/">TORUTTO+</a><a href="support/">よくある質問</a></nav>
   <picture><source type="image/avif" srcset="media/slot-top-hero-480.avif 480w, media/slot-top-hero-960.avif 960w, media/slot-top-hero-1440.avif 1440w, media/slot-top-hero-1920.avif 1920w" sizes="(min-width: 900px) 100vw, 178vw"><img class="hero-pic" src="media/slot-top-hero-960.jpg" srcset="media/slot-top-hero-480.jpg 480w, media/slot-top-hero-960.jpg 960w, media/slot-top-hero-1440.jpg 1440w, media/slot-top-hero-1920.jpg 1920w" sizes="(min-width: 900px) 100vw, 178vw" width="1920" height="1080" alt="海辺で、貝がらをiPhoneで撮るオレンジ色の粘土のトルンと、その横で眠るねこのトルン" fetchpriority="high" decoding="async"></picture>
   <video class="hero-pic hero-mov" muted loop playsinline preload="none" src="slots/top-hero.mp4" aria-hidden="true"></video>
   <div class="hero-text">
@@ -70,6 +71,7 @@ if(!window.TORUTTO_STILL&&!matchMedia('(prefers-reduced-motion: reduce)').matche
         </div>
       </div>
     </div>
+    <p class="cap">コメントなしでもVlogになります。</p>
   </div></div>
 </section>
 
@@ -91,11 +93,10 @@ if(!window.TORUTTO_STILL&&!matchMedia('(prefers-reduced-motion: reduce)').matche
           <div class="look-one"><picture><source type="image/avif" srcset="media/slot-theme-tabi-480.avif 480w, media/slot-theme-tabi-600.avif 600w" sizes="240px"><img class="media" src="media/slot-theme-tabi-600.jpg" srcset="media/slot-theme-tabi-480.jpg 480w, media/slot-theme-tabi-600.jpg 600w" sizes="240px" width="600" height="1067" alt="" loading="lazy" decoding="async"></picture><video muted playsinline preload="none" src="slots/theme-tabi.mp4" aria-label="旅のしおりのテーマ。場所の名前と時刻"></video></div>
         </div>
         <div class="picks" role="group" aria-label="テーマを切り替える"><button type="button" aria-pressed="true">記録</button><button type="button" aria-pressed="false">映画</button><button type="button" aria-pressed="false">旅のしおり</button></div></div>
-        <div class="txt"><span class="num" aria-hidden="true">2</span><h3><span class="p">テーマを</span><span class="p">選ぶ</span></h3><p><span class="p">文字も動きも、</span><span class="p">まとめて決まる。</span></p></div></li>
+        <div class="txt"><span class="num" aria-hidden="true">2</span><h3><span class="p">テーマを</span><span class="p">選ぶ</span></h3><p><span class="p">文字も動きも、</span><span class="p">まとめて決まる。</span></p><p class="plan"><span class="p">「スタンダード」「記録」</span><span class="p">「フィルム」は無料です。</span><br><span class="p">「映画」「旅のしおり」は</span><span class="p">買い切りのTORUTTO+で使えます。</span></p></div></li>
       <li class="step rv" style="--d:.2s"><div class="pic"><div class="phone"><picture><source type="image/avif" srcset="media/slot-step-finish-480.avif 480w, media/slot-step-finish-780.avif 780w" sizes="250px"><img class="media" src="media/slot-step-finish-780.jpg" srcset="media/slot-step-finish-480.jpg 480w, media/slot-step-finish-780.jpg 780w" sizes="250px" width="780" height="1691" alt="完成したVlogと「共有する」ボタンの画面" loading="lazy" decoding="async"></picture></div></div>
         <div class="txt"><span class="num" aria-hidden="true">3</span><h3><span class="p">でき</span><span class="p">あがり</span></h3><p><span class="p">そのまま、</span><span class="p">家族や友だちへ。</span></p></div></li>
     </ol>
-    <p class="note"><span class="p">「映画」「旅のしおり」は、</span><span class="p">買い切りのTORUTTO+で使えます。</span></p>
   </div>
 </section>
 
@@ -116,7 +117,7 @@ if(!window.TORUTTO_STILL&&!matchMedia('(prefers-reduced-motion: reduce)').matche
     <div class="last-text">
       <h2 id="t4"><span class="p">あとは、</span><span class="p">撮るだけ。</span></h2>
       <ul>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#FF7A28"/><path d="M7 12.500l3.300 3.300L17 9" fill="none" stroke="#fff" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></svg>無料で最後まで作れる</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#FF7A28"/><path d="M7 12.500l3.300 3.300L17 9" fill="none" stroke="#fff" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></svg><span>無料で最後まで作れる<small>1080p・10分まで無料</small></span></li>
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#FF7A28"/><path d="M7 12.500l3.300 3.300L17 9" fill="none" stroke="#fff" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></svg>完成動画にロゴなし</li>
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#FF7A28"/><path d="M7 12.500l3.300 3.300L17 9" fill="none" stroke="#fff" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></svg>撮った動画はiPhoneの中だけ</li>
       </ul>
