@@ -158,6 +158,32 @@ h1{font-size:clamp(42px,11.6vw,54px);line-height:1.2}
 @media (max-width:359px){.more a{gap:10px;padding:36px 20px}.more h2{font-size:23px}.more svg{width:44px;height:44px;padding:11px}}
 @media (min-width:900px){.more{padding-top:170px}.more a{padding:72px 64px;border-radius:40px}.more svg{width:76px;height:76px;padding:20px}}
 
+/* 4 撮ったあと。広い画面では見出しが左に留まり、右を3つが流れる */
+.after{padding:120px 0 0}
+.after h2{text-align:center}
+.after ul{list-style:none;display:grid;gap:60px;max-width:600px;margin:40px auto 0}
+.cuts{position:relative;aspect-ratio:1/1.17;border-radius:28px;background:var(--sand);overflow:hidden}
+.cuts.peach{background:var(--peach)}
+.cut{position:absolute;left:7%;top:6.5%;width:74%;aspect-ratio:10/9;object-fit:cover;border-radius:20px;background:#fff;box-shadow:0 18px 40px rgba(60,35,10,.14)}
+.cut.front{left:auto;right:7%;top:auto;bottom:6.5%;width:66%;aspect-ratio:6/5}
+.cuts.talk{aspect-ratio:16/9}
+.talk .cut{inset:0;width:100%;height:100%;aspect-ratio:auto;border-radius:0;background:none;box-shadow:none}
+.after h3{font-size:28px;line-height:1.35;margin-top:22px}
+.after li p{font-size:16.5px;color:var(--sub);margin-top:6px}
+.motion .after .front{transform:translateY(36px);transition:transform 1.1s .15s var(--ease)}
+.motion .after .in .front{transform:none}
+@media (min-width:900px){
+  .after{padding-top:170px}
+  .after .wrap{display:grid;grid-template-columns:5fr 6fr;gap:clamp(32px,5vw,72px);align-items:start}
+  .after h2{position:sticky;top:calc(50vh - 1.9em);text-align:left}
+  .after ul{gap:96px;max-width:none;margin:0}
+  .cuts{aspect-ratio:1/.96;border-radius:32px}
+  .cut{left:6%;top:7%;width:64%;border-radius:24px}
+  .cut.front{right:6%;bottom:7%;width:52%}
+  .after h3{font-size:30px;margin-top:26px}
+  .after li p{font-size:18px}
+}
+
 /* ほかのページへ。上の機能のカードと、すき間をそろえて1つの並びにする。絵は各ページの頭と同じ */
 .links{padding-top:14px}
 .links-in{display:grid;grid-template-columns:1fr 1fr;gap:14px}
@@ -176,7 +202,7 @@ h1{font-size:clamp(42px,11.6vw,54px);line-height:1.2}
   .links span{padding:26px 32px;font-size:26px}
   .links svg{width:48px;height:48px;padding:12px}
 }
-/* 4 使ってみよう */
+/* 5 使ってみよう */
 .last{padding:120px 0 88px}
 .last-in{border-radius:32px;overflow:hidden;background:#F3EEE6;text-align:center}
 .rest-pic{position:relative;aspect-ratio:1/.86}

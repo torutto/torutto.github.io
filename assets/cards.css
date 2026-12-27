@@ -3,7 +3,8 @@
 .fcs{list-style:none;display:grid;gap:20px;margin-top:40px}
 .fc{container-type:inline-size;position:relative;display:flex;flex-direction:column;aspect-ratio:4/5;scroll-margin-top:24px;overflow:hidden;border-radius:28px;background:#fff}
 .fc:target{outline:3px solid var(--amber);outline-offset:4px}
-.fc h2,.fc p{margin:0 8.5cqw;word-break:auto-phrase;overflow-wrap:anywhere;text-wrap:pretty}
+/* 折る所はビルドが入れた<wbr>だけにする（auto-phraseはSafariで効かず、語の途中で折れる） */
+.fc h2,.fc p{margin:0 8.5cqw;word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty}
 .fc h2{margin-top:8.5cqw;font-size:8.1cqw;line-height:1.25}
 .fc .when{margin-top:2.6cqw;font-size:max(14px,4.7cqw);font-weight:800;line-height:1.65;color:var(--sub)}
 .fc .plus{position:absolute;right:8.5cqw;top:8.9cqw;padding:2.2cqw 3.4cqw;border-radius:99px;background:var(--peach);color:var(--ink);font-size:max(11px,3.4cqw);font-weight:800;line-height:1;white-space:nowrap}
@@ -47,7 +48,7 @@
 .ft{padding:22px 24px 23px;border-radius:28px;background:#fff;scroll-margin-top:24px}
 .ft:target{outline:3px solid var(--amber);outline-offset:4px}
 .ft h2{font-size:23px;line-height:1.3}
-.ft p{margin-top:8px;font-size:15px;font-weight:500;line-height:1.7;color:var(--sub);word-break:auto-phrase;text-wrap:pretty}
+.ft p{margin-top:8px;font-size:15px;font-weight:500;line-height:1.7;color:var(--sub);word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty}
 /* 画面が後から入る知らせ。機能より目立たせず、並びの最後に置く */
 .soon{position:relative;display:flex;align-items:center;justify-content:flex-end;min-height:168px;overflow:hidden;border-radius:28px;background:#fff}
 .soon img{position:absolute;left:0;top:0;width:calc(100% - 156px);height:100%;object-fit:cover;object-position:66% 78%}
